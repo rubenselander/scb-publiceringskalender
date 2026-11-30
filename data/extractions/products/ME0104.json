@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/ME0104",
     "response_url": "https://www.scb.se/ME0104",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/",
-    "fetched_at": "2026-11-23T03:30:58.474953Z",
+    "fetched_at": "2026-11-30T03:33:16.592631Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "58ed5a642c782c1eae37bb651cb4d321c8eb6a74d2c67e463be8a48e3d1193d6",
+    "content_sha256": "f36b39da72a5d6c5c3c563d50a5b1f8312dce42f701ad93aa4f6706075ae7ace",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/me0104",
   "summary": "Statistiken visar röstberättigade, röstande, röster efter parti, personrösternas fördelning och mandatfördelning för val till riksdag, regionfullmäktige och kommunfullmäktige.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-11-23",
-  "next_publication_date": "2026-11-23",
+  "next_publication_text": "Nästa publicering: Ingen planerad",
+  "next_publication_date": null,
   "responsible_agency": null,
   "notices": [
     "Excelfilen Preliminärt röstberättigade i 2026 års val till riksdagen och kummunfullmäktige har uppdaterats 2026-03-04. I den ordinarie publiceringen saknades uppgifter om andel röstberättigade redovisat efter ålder i tabell 4b i ett antal kommuner."
@@ -38,16 +38,10 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-11-23",
+        "Nästa publicering: Ingen planerad",
         "Statistiken visar röstberättigade, röstande, röster efter parti, personrösternas fördelning och mandatfördelning för val till riksdag, regionfullmäktige och kommunfullmäktige."
       ],
-      "links": [
-        {
-          "text": "Nästa publicering: 2026-11-23",
-          "href": "/hitta-statistik/publiceringskalendern/?prodKod=ME0104&period=Forward1Year",
-          "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=ME0104&period=Forward1Year"
-        }
-      ],
+      "links": [],
       "table_headers": [],
       "table_rows": []
     },
@@ -80,14 +74,14 @@
         }
       ],
       "paragraphs": [
-        "2026-06-18",
-        "Om det var val i maj 2026 skulle 20 procent inte veta vilket parti de skulle rösta på. 15 procent av väljarna sympatiserar inte med något parti. Sverigedemokraternas väljare är mest säkra på sitt val av parti."
+        "2026-11-23",
+        "I valen 2026 fick lokala partier mandat i 149 kommuner och i nio regioner. Detta var en ökning i jämförelse med valet 2022, då lokala partier kom in i 142 kommuner och åtta regioner. I kommunfullmäktige ökade de lokala partiernas sammanlagda antal mandat från 571 till 655 och i regionfullmäktige från 53 till 62 mandat."
       ],
       "links": [
         {
-          "text": "Många osäkra på partivalet vid mandatperiodens slut",
-          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/statistiknyhet/mandatperoiden-2022-2026/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/statistiknyhet/mandatperoiden-2022-2026/"
+          "text": "Fler mandat för lokala partier i kommuner och regioner",
+          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/statistiknyhet/valresultat-i-2026-ars-allmanna-val/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/statistiknyhet/valresultat-i-2026-ars-allmanna-val/"
         },
         {
           "text": "Alla statistiknyheter för denna statistik",
@@ -182,7 +176,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Huvudresultat 2022 – Riksdagsval",
+          "text": "Huvudresultat 2026 – Riksdagsval",
           "href": "javascript:void(0)",
           "url": "javascript:void(0)"
         }
@@ -206,29 +200,24 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Riksdagsvalet 2022 efter valdistrikt. Röstberättigade, röstande och giltiga valsedlars fördelning efter partier",
-          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--riksdagsval/riksdagsvalet-2022-efter-valdistrikt.-rostberattigade-rostande-och-giltiga-valsedlars-fordelning-efter-partier",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--riksdagsval/riksdagsvalet-2022-efter-valdistrikt.-rostberattigade-rostande-och-giltiga-valsedlars-fordelning-efter-partier"
+          "text": "Riksdagsvalet 2026 efter valdistrikt. Röstberättigade, röstande och giltiga valsedlars fördelning efter partier",
+          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2026--riksdagsval/riksdagsvalet-2026-efter-valdistrikt.-rostberattigade-rostande-och-giltiga-valsedlars-fordelning-efter-partier",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2026--riksdagsval/riksdagsvalet-2026-efter-valdistrikt.-rostberattigade-rostande-och-giltiga-valsedlars-fordelning-efter-partier"
         },
         {
-          "text": "Riksdagsvalen 2018 och 2022. Giltiga valsedlars fördelning efter parti. Partier med mer än 0,1 procent av totala antalet giltiga röster. Antal och procent",
-          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--riksdagsval/riksdagsvalen-2018-och-2022.-giltiga-valsedlars-fordelning-efter-parti.-partier-med-mer-an-01-procent-av-totala-antalet-giltiga-roster.-antal-och-procent",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--riksdagsval/riksdagsvalen-2018-och-2022.-giltiga-valsedlars-fordelning-efter-parti.-partier-med-mer-an-01-procent-av-totala-antalet-giltiga-roster.-antal-och-procent"
+          "text": "Riksdagsvalen 2022 och 2026. Giltiga valsedlars fördelning efter parti. Partier med mer än 0,1 procent av totala antalet giltiga röster. Antal och procent",
+          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2026--riksdagsval/riksdagsvalen-2022-och-2026.-giltiga-valsedlars-fordelning-efter-parti.-partier-med-mer-an-01-procent-av-totala-antalet-giltiga-roster.-antal-och-procent",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2026--riksdagsval/riksdagsvalen-2022-och-2026.-giltiga-valsedlars-fordelning-efter-parti.-partier-med-mer-an-01-procent-av-totala-antalet-giltiga-roster.-antal-och-procent"
         },
         {
-          "text": "Riksdagsvalet 2022 per valkrets. I vallokal ej räknade förtidsröster med fördelning efter partier",
-          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--riksdagsval/riksdagsvalet-2022-per-valkrets.-i-vallokal-ej-raknade-fortidsroster-med-fordelning-efter-partier",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--riksdagsval/riksdagsvalet-2022-per-valkrets.-i-vallokal-ej-raknade-fortidsroster-med-fordelning-efter-partier"
+          "text": "Riksdagsvalet 2026 per valkrets. I vallokal ej räknade förtidsröster med fördelning efter partier",
+          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2026--riksdagsval/riksdagsvalet-2026-per-valkrets.-i-vallokal-ej-raknade-fortidsroster-med-fordelning-efter-partier",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2026--riksdagsval/riksdagsvalet-2026-per-valkrets.-i-vallokal-ej-raknade-fortidsroster-med-fordelning-efter-partier"
         },
         {
-          "text": "Riksdagsvalet 2022 efter valkrets. Röstberättigade 2022 samt förändring från 2018. Förstagångsväljare och totalt",
-          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--riksdagsval/riksdagsvalet-2022-efter-valkrets.-rostberattigade-2022-samt-forandring-fran-2018.-forstagangsvaljare-och-totalt",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--riksdagsval/riksdagsvalet-2022-efter-valkrets.-rostberattigade-2022-samt-forandring-fran-2018.-forstagangsvaljare-och-totalt"
-        },
-        {
-          "text": "Riksdagsvalet 2022 efter kommun. Röstberättigade efter kön. Förstagångsväljare och totalt. Svenska medborgare i Sverige och i utlandet",
-          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--riksdagsval/riksdagsvalet-2022-efter-kommun.-rostberattigade-efter-kon.-forstagangsvaljare-och-totalt.-svenska-medborgare-i-sverige-och-i-utlandet",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--riksdagsval/riksdagsvalet-2022-efter-kommun.-rostberattigade-efter-kon.-forstagangsvaljare-och-totalt.-svenska-medborgare-i-sverige-och-i-utlandet"
+          "text": "Riksdagsvalet 2026 efter kommun. Röstberättigade efter kön. Förstagångsväljare och totalt. Svenska medborgare i Sverige och i utlandet",
+          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2026--riksdagsval/riksdagsvalet-2026-efter-kommun.-rostberattigade-efter-kon.-forstagangsvaljare-och-totalt.-svenska-medborgare-i-sverige-och-i-utlandet",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2026--riksdagsval/riksdagsvalet-2026-efter-kommun.-rostberattigade-efter-kon.-forstagangsvaljare-och-totalt.-svenska-medborgare-i-sverige-och-i-utlandet"
         }
       ],
       "table_headers": [
@@ -243,29 +232,24 @@
           "Datum"
         ],
         [
-          "Riksdagsvalet 2022 efter valdistrikt. Röstberättigade, röstande och giltiga valsedlars fördelning efter partier",
+          "Riksdagsvalet 2026 efter valdistrikt. Röstberättigade, röstande och giltiga valsedlars fördelning efter partier",
           "Excel-fil",
-          "2022-11-21"
+          "2026-11-23"
         ],
         [
-          "Riksdagsvalen 2018 och 2022. Giltiga valsedlars fördelning efter parti. Partier med mer än 0,1 procent av totala antalet giltiga röster. Antal och procent",
+          "Riksdagsvalen 2022 och 2026. Giltiga valsedlars fördelning efter parti. Partier med mer än 0,1 procent av totala antalet giltiga röster. Antal och procent",
           "Excel-fil",
-          "2022-11-21"
+          "2026-11-23"
         ],
         [
-          "Riksdagsvalet 2022 per valkrets. I vallokal ej räknade förtidsröster med fördelning efter partier",
+          "Riksdagsvalet 2026 per valkrets. I vallokal ej räknade förtidsröster med fördelning efter partier",
           "Excel-fil",
-          "2022-11-21"
+          "2026-11-23"
         ],
         [
-          "Riksdagsvalet 2022 efter valkrets. Röstberättigade 2022 samt förändring från 2018. Förstagångsväljare och totalt",
+          "Riksdagsvalet 2026 efter kommun. Röstberättigade efter kön. Förstagångsväljare och totalt. Svenska medborgare i Sverige och i utlandet",
           "Excel-fil",
-          "2022-11-21"
-        ],
-        [
-          "Riksdagsvalet 2022 efter kommun. Röstberättigade efter kön. Förstagångsväljare och totalt. Svenska medborgare i Sverige och i utlandet",
-          "Excel-fil",
-          "2022-11-21"
+          "2026-11-23"
         ]
       ]
     },
@@ -285,7 +269,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Huvudresultat 2022 – Regionfullmäktigeval",
+          "text": "Huvudresultat 2026 – Regionfullmäktigeval",
           "href": "javascript:void(0)",
           "url": "javascript:void(0)"
         }
@@ -309,24 +293,24 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Regionfullmäktigvalen 2022 efter valdistrikt. Röstberättigade, röstande och giltiga valsedlars fördelning efter partier",
-          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--regionfullmaktigeval/regionfullmaktigvalen-2022-efter-valdistrikt.-rostberattigade-rostande-och-giltiga-valsedlars-fordelning-efter-partier",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--regionfullmaktigeval/regionfullmaktigvalen-2022-efter-valdistrikt.-rostberattigade-rostande-och-giltiga-valsedlars-fordelning-efter-partier"
+          "text": "Regionfullmäktigvalen 2026 efter valdistrikt. Röstberättigade, röstande och giltiga valsedlars fördelning efter partier",
+          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2026--regionfullmaktigeval/regionfullmaktigvalen-2026-efter-valdistrikt.-rostberattigade-rostande-och-giltiga-valsedlars-fordelning-efter-partier",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2026--regionfullmaktigeval/regionfullmaktigvalen-2026-efter-valdistrikt.-rostberattigade-rostande-och-giltiga-valsedlars-fordelning-efter-partier"
         },
         {
-          "text": "Regionfullmäktigvalen 2018 och 2022. Giltiga valsedlars fördelning efter parti. Partier med mer än 0,1 procent av totala antalet röster. Antal och procent",
-          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--regionfullmaktigeval/regionfullmaktigvalen-2018-och-2022.-giltiga-valsedlars-fordelning-efter-parti.-partier-med-mer-an-01-procent-av-totala-antalet-roster.-antal-och-procent",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--regionfullmaktigeval/regionfullmaktigvalen-2018-och-2022.-giltiga-valsedlars-fordelning-efter-parti.-partier-med-mer-an-01-procent-av-totala-antalet-roster.-antal-och-procent"
+          "text": "Regionfullmäktigvalen 2022 och 2026. Giltiga valsedlars fördelning efter parti. Partier med mer än 0,1 procent av totala antalet röster. Antal och procent",
+          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2026--regionfullmaktigeval/regionfullmaktigvalen-2022-och-2026.-giltiga-valsedlars-fordelning-efter-parti.-partier-med-mer-an-01-procent-av-totala-antalet-roster.-antal-och-procent",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2026--regionfullmaktigeval/regionfullmaktigvalen-2022-och-2026.-giltiga-valsedlars-fordelning-efter-parti.-partier-med-mer-an-01-procent-av-totala-antalet-roster.-antal-och-procent"
         },
         {
-          "text": "Regionfullmäktigvalen 2022 efter region. Giltiga valsedlars fördelning och mandat för övriga partier som erhållit mandat i regionfullmäktige",
-          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--regionfullmaktigeval/regionfullmaktigvalen-2022-efter-region.-giltiga-valsedlars-fordelning-och-mandat-for-ovriga-partier-som-erhallit-mandat-i-regionfullmaktige",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--regionfullmaktigeval/regionfullmaktigvalen-2022-efter-region.-giltiga-valsedlars-fordelning-och-mandat-for-ovriga-partier-som-erhallit-mandat-i-regionfullmaktige"
+          "text": "Regionfullmäktigvalen 2026 efter region. Giltiga valsedlars fördelning och mandat för övriga partier som erhållit mandat i regionfullmäktige",
+          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2026--regionfullmaktigeval/regionfullmaktigvalen-2026-efter-region.-giltiga-valsedlars-fordelning-och-mandat-for-ovriga-partier-som-erhallit-mandat-i-regionfullmaktige",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2026--regionfullmaktigeval/regionfullmaktigvalen-2026-efter-region.-giltiga-valsedlars-fordelning-och-mandat-for-ovriga-partier-som-erhallit-mandat-i-regionfullmaktige"
         },
         {
-          "text": "Regionfullmäktigvalen 2022 efter kommun. Röstberättigade efter kön. Förstagångsväljare och totalt. Svenska och utländska medborgare i Sverige",
-          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--regionfullmaktigeval/regionfullmaktigvalen-2022-efter-kommun.-rostberattigade-efter-kon.-forstagangsvaljare-och-totalt.-svenska-och-utlandska-medborgare-i-sverige",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--regionfullmaktigeval/regionfullmaktigvalen-2022-efter-kommun.-rostberattigade-efter-kon.-forstagangsvaljare-och-totalt.-svenska-och-utlandska-medborgare-i-sverige"
+          "text": "Regionfullmäktigvalen 2026 efter kommun. Röstberättigade efter kön. Förstagångsväljare och totalt. Svenska och utländska medborgare i Sverige",
+          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2026--regionfullmaktigeval/regionfullmaktigvalen-2026-efter-kommun.-rostberattigade-efter-kon.-forstagangsvaljare-och-totalt.-svenska-och-utlandska-medborgare-i-sverige",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2026--regionfullmaktigeval/regionfullmaktigvalen-2026-efter-kommun.-rostberattigade-efter-kon.-forstagangsvaljare-och-totalt.-svenska-och-utlandska-medborgare-i-sverige"
         }
       ],
       "table_headers": [
@@ -341,24 +325,24 @@
           "Datum"
         ],
         [
-          "Regionfullmäktigvalen 2022 efter valdistrikt. Röstberättigade, röstande och giltiga valsedlars fördelning efter partier",
+          "Regionfullmäktigvalen 2026 efter valdistrikt. Röstberättigade, röstande och giltiga valsedlars fördelning efter partier",
           "Excel-fil",
-          "2022-11-21"
+          "2026-11-23"
         ],
         [
-          "Regionfullmäktigvalen 2018 och 2022. Giltiga valsedlars fördelning efter parti. Partier med mer än 0,1 procent av totala antalet röster. Antal och procent",
+          "Regionfullmäktigvalen 2022 och 2026. Giltiga valsedlars fördelning efter parti. Partier med mer än 0,1 procent av totala antalet röster. Antal och procent",
           "Excel-fil",
-          "2022-11-21"
+          "2026-11-23"
         ],
         [
-          "Regionfullmäktigvalen 2022 efter region. Giltiga valsedlars fördelning och mandat för övriga partier som erhållit mandat i regionfullmäktige",
+          "Regionfullmäktigvalen 2026 efter region. Giltiga valsedlars fördelning och mandat för övriga partier som erhållit mandat i regionfullmäktige",
           "Excel-fil",
-          "2022-11-21"
+          "2026-11-23"
         ],
         [
-          "Regionfullmäktigvalen 2022 efter kommun. Röstberättigade efter kön. Förstagångsväljare och totalt. Svenska och utländska medborgare i Sverige",
+          "Regionfullmäktigvalen 2026 efter kommun. Röstberättigade efter kön. Förstagångsväljare och totalt. Svenska och utländska medborgare i Sverige",
           "Excel-fil",
-          "2022-11-21"
+          "2026-11-23"
         ]
       ]
     },
@@ -378,7 +362,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Huvudresultat 2022 – Kommunfullmäktigeval",
+          "text": "Huvudresultat 2026 – Kommunfullmäktigeval",
           "href": "javascript:void(0)",
           "url": "javascript:void(0)"
         }
@@ -402,29 +386,29 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Kommunfullmäktigvalen 2022 efter kommun. Övriga partier som erhållit mandat i kommunfullmäktige",
-          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--kommunfullmaktigeval/kommunfullmaktigvalen-2022-efter-kommun.-ovriga-partier-som-erhallit-mandat-i-kommunfullmaktige",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--kommunfullmaktigeval/kommunfullmaktigvalen-2022-efter-kommun.-ovriga-partier-som-erhallit-mandat-i-kommunfullmaktige"
+          "text": "Kommunfullmäktigvalen 2026 efter kommun. Övriga partier som erhållit mandat i kommunfullmäktige",
+          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2026--kommunfullmaktigeval/kommunfullmaktigvalen-2026-efter-kommun.-ovriga-partier-som-erhallit-mandat-i-kommunfullmaktige",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2026--kommunfullmaktigeval/kommunfullmaktigvalen-2026-efter-kommun.-ovriga-partier-som-erhallit-mandat-i-kommunfullmaktige"
         },
         {
-          "text": "Kommunfullmäktigvalen 2022 efter län och kommun. Röstberättigade, röstande och giltiga valsedlars fördelning efter partier. Procent",
-          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--kommunfullmaktigeval/kommunfullmaktigvalen-2022-efter-lan-och-kommun.-rostberattigade-rostande-och-giltiga-valsedlars-fordelning-efter-partier.-procent",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--kommunfullmaktigeval/kommunfullmaktigvalen-2022-efter-lan-och-kommun.-rostberattigade-rostande-och-giltiga-valsedlars-fordelning-efter-partier.-procent"
+          "text": "Kommunfullmäktigvalen 2026 efter län och kommun. Röstberättigade, röstande och giltiga valsedlars fördelning efter partier. Procent",
+          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2026--kommunfullmaktigeval/kommunfullmaktigvalen-2026-efter-lan-och-kommun.-rostberattigade-rostande-och-giltiga-valsedlars-fordelning-efter-partier.-procent",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2026--kommunfullmaktigeval/kommunfullmaktigvalen-2026-efter-lan-och-kommun.-rostberattigade-rostande-och-giltiga-valsedlars-fordelning-efter-partier.-procent"
         },
         {
-          "text": "Kommunfullmäktigevalen 2022 efter valdistrikt. Röstberättigade, röstande och giltiga valsedlars fördelning efter partier",
-          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--kommunfullmaktigeval/kommunfullmaktigevalen-2022-efter-valdistrikt.-rostberattigade-rostande-och-giltiga-valsedlars-fordelning-efter-partier",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--kommunfullmaktigeval/kommunfullmaktigevalen-2022-efter-valdistrikt.-rostberattigade-rostande-och-giltiga-valsedlars-fordelning-efter-partier"
+          "text": "Kommunfullmäktigevalen 2026 efter valdistrikt. Röstberättigade, röstande och giltiga valsedlars fördelning efter partier",
+          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2026--kommunfullmaktigeval/kommunfullmaktigevalen-2026-efter-valdistrikt.-rostberattigade-rostande-och-giltiga-valsedlars-fordelning-efter-partier",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2026--kommunfullmaktigeval/kommunfullmaktigevalen-2026-efter-valdistrikt.-rostberattigade-rostande-och-giltiga-valsedlars-fordelning-efter-partier"
         },
         {
-          "text": "Kommunfullmäktigvalen 2022 efter kommun. Röstberättigade efter kön. Förstagångsväljare och totalt. Svenska och utländska medborgare i Sverige",
-          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--kommunfullmaktigeval/kommunfullmaktigvalen-2022-efter-kommun.-rostberattigade-efter-kon.-forstagangsvaljare-och-totalt.-svenska-och-utlandska-medborgare-i-sverige",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--kommunfullmaktigeval/kommunfullmaktigvalen-2022-efter-kommun.-rostberattigade-efter-kon.-forstagangsvaljare-och-totalt.-svenska-och-utlandska-medborgare-i-sverige"
+          "text": "Kommunfullmäktigvalen 2026 efter kommun. Röstberättigade efter kön. Förstagångsväljare och totalt. Svenska och utländska medborgare i Sverige",
+          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2026--kommunfullmaktigeval/kommunfullmaktigvalen-2026-efter-kommun.-rostberattigade-efter-kon.-forstagangsvaljare-och-totalt.-svenska-och-utlandska-medborgare-i-sverige",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2026--kommunfullmaktigeval/kommunfullmaktigvalen-2026-efter-kommun.-rostberattigade-efter-kon.-forstagangsvaljare-och-totalt.-svenska-och-utlandska-medborgare-i-sverige"
         },
         {
-          "text": "Kommunfullmäktigvalet 2018 och 2022. Giltiga valsedlars fördelning efter parti. Partier med mer än 0,1 procent av totala antalet röster. Antal och procent",
-          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--kommunfullmaktigeval/kommunfullmaktigvalet-2018-och-2022.-giltiga-valsedlars-fordelning-efter-parti.-partier-med-mer-an-01-procent-av-totala-antalet-roster.-antal-och-procent",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2022--kommunfullmaktigeval/kommunfullmaktigvalet-2018-och-2022.-giltiga-valsedlars-fordelning-efter-parti.-partier-med-mer-an-01-procent-av-totala-antalet-roster.-antal-och-procent"
+          "text": "Kommunfullmäktigvalet 2022 och 2026. Giltiga valsedlars fördelning efter parti. Partier med mer än 0,1 procent av totala antalet röster. Antal och procent",
+          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2026--kommunfullmaktigeval/kommunfullmaktigvalet-2022-och-2026.-giltiga-valsedlars-fordelning-efter-parti.-partier-med-mer-an-01-procent-av-totala-antalet-roster.-antal-och-procent",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/huvudresultat-2026--kommunfullmaktigeval/kommunfullmaktigvalet-2022-och-2026.-giltiga-valsedlars-fordelning-efter-parti.-partier-med-mer-an-01-procent-av-totala-antalet-roster.-antal-och-procent"
         }
       ],
       "table_headers": [
@@ -439,29 +423,29 @@
           "Datum"
         ],
         [
-          "Kommunfullmäktigvalen 2022 efter kommun. Övriga partier som erhållit mandat i kommunfullmäktige",
+          "Kommunfullmäktigvalen 2026 efter kommun. Övriga partier som erhållit mandat i kommunfullmäktige",
           "Excel-fil",
-          "2022-11-21"
+          "2026-11-23"
         ],
         [
-          "Kommunfullmäktigvalen 2022 efter län och kommun. Röstberättigade, röstande och giltiga valsedlars fördelning efter partier. Procent",
+          "Kommunfullmäktigvalen 2026 efter län och kommun. Röstberättigade, röstande och giltiga valsedlars fördelning efter partier. Procent",
           "Excel-fil",
-          "2022-11-21"
+          "2026-11-23"
         ],
         [
-          "Kommunfullmäktigevalen 2022 efter valdistrikt. Röstberättigade, röstande och giltiga valsedlars fördelning efter partier",
+          "Kommunfullmäktigevalen 2026 efter valdistrikt. Röstberättigade, röstande och giltiga valsedlars fördelning efter partier",
           "Excel-fil",
-          "2022-11-21"
+          "2026-11-23"
         ],
         [
-          "Kommunfullmäktigvalen 2022 efter kommun. Röstberättigade efter kön. Förstagångsväljare och totalt. Svenska och utländska medborgare i Sverige",
+          "Kommunfullmäktigvalen 2026 efter kommun. Röstberättigade efter kön. Förstagångsväljare och totalt. Svenska och utländska medborgare i Sverige",
           "Excel-fil",
-          "2022-11-21"
+          "2026-11-23"
         ],
         [
-          "Kommunfullmäktigvalet 2018 och 2022. Giltiga valsedlars fördelning efter parti. Partier med mer än 0,1 procent av totala antalet röster. Antal och procent",
+          "Kommunfullmäktigvalet 2022 och 2026. Giltiga valsedlars fördelning efter parti. Partier med mer än 0,1 procent av totala antalet röster. Antal och procent",
           "Excel-fil",
-          "2022-11-21"
+          "2026-11-23"
         ]
       ]
     },
@@ -504,6 +488,21 @@
       ],
       "paragraphs": [],
       "links": [
+        {
+          "text": "Allmänna val 2022 - Huvudresultat",
+          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/historisk-valstatistik/allmanna-val-2022---huvudresultat-/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/historisk-valstatistik/allmanna-val-2022---huvudresultat-/"
+        },
+        {
+          "text": "Allmänna val 2022 - Huvudresultat efter distrikt",
+          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/historisk-valstatistik/allmanna-val-2022---huvudresultat-efter-distrikt/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/historisk-valstatistik/allmanna-val-2022---huvudresultat-efter-distrikt/"
+        },
+        {
+          "text": "Uppdatering av historiska resultat",
+          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/historisk-valstatistik/uppdatering-av-historiska-resultat/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/historisk-valstatistik/uppdatering-av-historiska-resultat/"
+        },
         {
           "text": "Allmänna valen 2018 – Huvudresultat efter distrikt",
           "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/tabell-och-diagram/historisk-valstatistik/allmanna-valen-2018--huvudresultat-efter-distrikt/",
@@ -560,6 +559,21 @@
           "Namn",
           "Typ",
           "Datum"
+        ],
+        [
+          "Allmänna val 2022 - Huvudresultat",
+          "Excel-fil",
+          "2026-11-23"
+        ],
+        [
+          "Allmänna val 2022 - Huvudresultat efter distrikt",
+          "Excel-fil",
+          "2026-11-23"
+        ],
+        [
+          "Uppdatering av historiska resultat",
+          "Excel-fil",
+          "2026-11-23"
         ],
         [
           "Allmänna valen 2018 – Huvudresultat efter distrikt",
@@ -648,12 +662,12 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Valdeltagande i riksdags-, region- och kommunfullmäktigval efter region. Valår 1973 - 2022",
+          "text": "Valdeltagande i riksdags-, region- och kommunfullmäktigval efter region. Valår 1973 - 2026",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ME0104T4",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ME0104T4"
         },
         {
-          "text": "Valdeltagande i regionfullmäktigval. Valår 1973 - 2022",
+          "text": "Valdeltagande i regionfullmäktigval. Valår 1973 - 2026",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ME0104T5",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ME0104T5"
         }
@@ -668,12 +682,12 @@
           "Datum"
         ],
         [
-          "Valdeltagande i riksdags-, region- och kommunfullmäktigval efter region. Valår 1973 - 2022",
-          "2022-11-21"
+          "Valdeltagande i riksdags-, region- och kommunfullmäktigval efter region. Valår 1973 - 2026",
+          "2026-11-23"
         ],
         [
-          "Valdeltagande i regionfullmäktigval. Valår 1973 - 2022",
-          "2022-11-21"
+          "Valdeltagande i regionfullmäktigval. Valår 1973 - 2026",
+          "2026-11-23"
         ]
       ]
     },
@@ -717,12 +731,12 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Riksdagsval - erhållna mandat efter region och parti. Valår 1973 - 2022",
+          "text": "Riksdagsval - erhållna mandat efter region och parti. Valår 1973 - 2026",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/Riksdagsmandat",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/Riksdagsmandat"
         },
         {
-          "text": "Riksdagsval - röstberättigade efter region. Valår 1973 - 2022",
+          "text": "Riksdagsval - röstberättigade efter region. Valår 1973 - 2026",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/RiksdagsvalRostb7698",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/RiksdagsvalRostb7698"
         },
@@ -732,7 +746,7 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ME0104T24"
         },
         {
-          "text": "Riksdagsval - valresultat efter region och parti mm. Antal och andelar. Valår 1973 - 2022",
+          "text": "Riksdagsval - valresultat efter region och parti mm. Antal och andelar. Valår 1973 - 2026",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ME0104T3",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ME0104T3"
         },
@@ -767,20 +781,20 @@
           "Datum"
         ],
         [
-          "Riksdagsval - erhållna mandat efter region och parti. Valår 1973 - 2022",
-          "2022-11-21"
+          "Riksdagsval - erhållna mandat efter region och parti. Valår 1973 - 2026",
+          "2026-11-23"
         ],
         [
-          "Riksdagsval - röstberättigade efter region. Valår 1973 - 2022",
-          "2022-11-21"
+          "Riksdagsval - röstberättigade efter region. Valår 1973 - 2026",
+          "2026-11-23"
         ],
         [
           "Riksdagsval - personröster efter riksdagsvalkrets, parti och kön. Antal och andelar. Valår 2002 - 2022",
           "2023-02-27"
         ],
         [
-          "Riksdagsval - valresultat efter region och parti mm. Antal och andelar. Valår 1973 - 2022",
-          "2022-11-21"
+          "Riksdagsval - valresultat efter region och parti mm. Antal och andelar. Valår 1973 - 2026",
+          "2026-11-23"
         ],
         [
           "Riksdagsval - röstberättigade efter folkbokförda i Sverige/utlandssvenskar och kön. Antal och andelar. Valår 2002 - 2022",
@@ -840,12 +854,12 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Regionfullmäktigval - erhållna mandat efter regioner och parti. Valår 1973 - 2022",
+          "text": "Regionfullmäktigval - erhållna mandat efter regioner och parti. Valår 1973 - 2026",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/Ltmandat",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/Ltmandat"
         },
         {
-          "text": "Regionfullmäktigval - röstberättigade efter regioner och medborgarskap. Valår 1973 - 2022",
+          "text": "Regionfullmäktigval - röstberättigade efter regioner och medborgarskap. Valår 1973 - 2026",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/Landstingsmed",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/Landstingsmed"
         },
@@ -855,7 +869,7 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ME0104T26"
         },
         {
-          "text": "Regionfullmäktigval - valresultat efter region och parti mm. Antal och andelar. Valår 1973 - 2022",
+          "text": "Regionfullmäktigval - valresultat efter region och parti mm. Antal och andelar. Valår 1973 - 2026",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ME0104T2",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ME0104T2"
         },
@@ -905,20 +919,20 @@
           "Datum"
         ],
         [
-          "Regionfullmäktigval - erhållna mandat efter regioner och parti. Valår 1973 - 2022",
-          "2022-11-21"
+          "Regionfullmäktigval - erhållna mandat efter regioner och parti. Valår 1973 - 2026",
+          "2026-11-23"
         ],
         [
-          "Regionfullmäktigval - röstberättigade efter regioner och medborgarskap. Valår 1973 - 2022",
-          "2022-11-21"
+          "Regionfullmäktigval - röstberättigade efter regioner och medborgarskap. Valår 1973 - 2026",
+          "2026-11-23"
         ],
         [
           "Regionfullmäktigval - personröster efter regioner, parti och kön. Antal och andelar. Valår 2002 - 2022",
           "2023-02-27"
         ],
         [
-          "Regionfullmäktigval - valresultat efter region och parti mm. Antal och andelar. Valår 1973 - 2022",
-          "2022-11-21"
+          "Regionfullmäktigval - valresultat efter region och parti mm. Antal och andelar. Valår 1973 - 2026",
+          "2026-11-23"
         ],
         [
           "Regionfullmäktigval - röstberättigade efter kön och medborgarskapsland. Antal och andelar. Valår 2002 - 2022",
@@ -990,12 +1004,12 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Kommunfullmäktigval - erhållna mandat efter region och parti. Valår 1973 - 2022",
+          "text": "Kommunfullmäktigval - erhållna mandat efter region och parti. Valår 1973 - 2026",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/Kfmandat",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/Kfmandat"
         },
         {
-          "text": "Kommunfullmäktigval - röstberättigade efter region och medborgarskap. Valår 1973 - 2022",
+          "text": "Kommunfullmäktigval - röstberättigade efter region och medborgarskap. Valår 1973 - 2026",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/Kommunmed",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/Kommunmed"
         },
@@ -1005,7 +1019,7 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ME0104T25"
         },
         {
-          "text": "Kommunfullmäktigval - valresultat efter region och parti mm. Antal och andelar. Valår 1973 - 2022",
+          "text": "Kommunfullmäktigval - valresultat efter region och parti mm. Antal och andelar. Valår 1973 - 2026",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ME0104T1",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ME0104T1"
         },
@@ -1055,20 +1069,20 @@
           "Datum"
         ],
         [
-          "Kommunfullmäktigval - erhållna mandat efter region och parti. Valår 1973 - 2022",
-          "2022-11-21"
+          "Kommunfullmäktigval - erhållna mandat efter region och parti. Valår 1973 - 2026",
+          "2026-11-23"
         ],
         [
-          "Kommunfullmäktigval - röstberättigade efter region och medborgarskap. Valår 1973 - 2022",
-          "2022-11-21"
+          "Kommunfullmäktigval - röstberättigade efter region och medborgarskap. Valår 1973 - 2026",
+          "2026-11-23"
         ],
         [
           "Kommunfullmäktigval - personröster efter kommun, parti och kön. Antal och andelar. Valår 2002 - 2022",
           "2023-02-27"
         ],
         [
-          "Kommunfullmäktigval - valresultat efter region och parti mm. Antal och andelar. Valår 1973 - 2022",
-          "2022-11-21"
+          "Kommunfullmäktigval - valresultat efter region och parti mm. Antal och andelar. Valår 1973 - 2026",
+          "2026-11-23"
         ],
         [
           "Kommunfullmäktigval - röstberättigade efter kön och medborgarskapsland. Antal och andelar. Valår 2002 - 2022",
@@ -1117,43 +1131,43 @@
       "links": [
         {
           "text": "Mandatperioden 2022-2026",
-          "href": "/publikation/63023",
-          "url": "https://www.scb.se/publikation/63023"
+          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/publikationer/mandatperioden-2022-2026/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/publikationer/mandatperioden-2022-2026/"
         },
         {
           "text": "Mandatperioden 2018–2022",
-          "href": "/publikation/48141",
-          "url": "https://www.scb.se/publikation/48141"
+          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/publikationer/mandatperioden-20182022/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/publikationer/mandatperioden-20182022/"
         },
         {
           "text": "Demokratistatistik – inför supervalåret 2014",
-          "href": "/publikation/23763",
-          "url": "https://www.scb.se/publikation/23763"
+          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/publikationer/demokratistatistik--infor-supervalaret-2014/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/publikationer/demokratistatistik--infor-supervalaret-2014/"
         },
         {
           "text": "Allmänna valen. Del 3. Kommunfullmäktige den 19 september 2010",
-          "href": "/publikation/16106",
-          "url": "https://www.scb.se/publikation/16106"
+          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/publikationer/allmanna-valen.-del-3.-kommunfullmaktige-den-19-september-2010",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/publikationer/allmanna-valen.-del-3.-kommunfullmaktige-den-19-september-2010"
         },
         {
           "text": "Allmänna valen. Del 2. Landstingsfullmäktige den 19 september 2010",
-          "href": "/publikation/16105",
-          "url": "https://www.scb.se/publikation/16105"
+          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/publikationer/allmanna-valen.-del-2.-landstingsfullmaktige-den-19-september-2010",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/publikationer/allmanna-valen.-del-2.-landstingsfullmaktige-den-19-september-2010"
         },
         {
           "text": "Allmänna valen 2010 Del 1. Riksdagen den 19 september 2010. Korrigerad 2011-07-14",
-          "href": "/publikation/14133",
-          "url": "https://www.scb.se/publikation/14133"
+          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/publikationer/allmanna-valen-2010-del-1.-riksdagen-den-19-september-2010.-korrigerad-2011-07-14",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/publikationer/allmanna-valen-2010-del-1.-riksdagen-den-19-september-2010.-korrigerad-2011-07-14"
         },
         {
           "text": "SCB:s demokratistatistik",
-          "href": "/publikation/2481",
-          "url": "https://www.scb.se/publikation/2481"
+          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/publikationer/scbs-demokratistatistik/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/publikationer/scbs-demokratistatistik/"
         },
         {
           "text": "Riksdagsvalen 1973–2002",
-          "href": "/publikation/2460",
-          "url": "https://www.scb.se/publikation/2460"
+          "href": "/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/publikationer/riksdagsvalen-19732002/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/demokrati/allmanna-val/allmanna-val-valresultat/pong/publikationer/riksdagsvalen-19732002/"
         }
       ],
       "table_headers": [
@@ -1409,6 +1423,7 @@
         }
       ],
       "paragraphs": [
+        "2026 (pdf)",
         "2022 (pdf)",
         "2018 (pdf)",
         "2015 (pdf)",
@@ -1418,6 +1433,11 @@
         "2002 (pdf)"
       ],
       "links": [
+        {
+          "text": "2026 (pdf)",
+          "href": "/contentassets/0306ea5d06f34dfab00ef2ca653a5284/me0104_kd_2026_jo_261123.pdf",
+          "url": "https://www.scb.se/contentassets/0306ea5d06f34dfab00ef2ca653a5284/me0104_kd_2026_jo_261123.pdf"
+        },
         {
           "text": "2022 (pdf)",
           "href": "/contentassets/0306ea5d06f34dfab00ef2ca653a5284/me0104_kd_2022.pdf",
@@ -1589,6 +1609,7 @@
         }
       ],
       "paragraphs": [
+        "2026 (pdf)",
         "2022 (pdf)",
         "2018 (pdf)",
         "2015 (pdf)",
@@ -1597,6 +1618,11 @@
         "2002 (pdf)"
       ],
       "links": [
+        {
+          "text": "2026 (pdf)",
+          "href": "/contentassets/0306ea5d06f34dfab00ef2ca653a5284/me0104_staf_2026_jo_261123.pdf",
+          "url": "https://www.scb.se/contentassets/0306ea5d06f34dfab00ef2ca653a5284/me0104_staf_2026_jo_261123.pdf"
+        },
         {
           "text": "2022 (pdf)",
           "href": "/contentassets/0306ea5d06f34dfab00ef2ca653a5284/me0104_staf_2022.pdf",

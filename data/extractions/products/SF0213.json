@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/SF0213",
     "response_url": "https://www.scb.se/SF0213",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/socialforsakring-m-m/stod-vid-sjukdom-och-funktionsnedsattning/statligt-tandvardsstod/",
-    "fetched_at": "2026-11-23T03:32:20.371276Z",
+    "fetched_at": "2026-11-30T03:34:50.088766Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "c6a2386d177f55e70f0861061fe6a39a19513b30b7bc2aa9b6f773b7574b093b",
+    "content_sha256": "7c65437fc96e304bb58015b8462934cc8609572c015fb05f035bfd6060fb9372",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/sf0213",
   "summary": "Statistiken avser att beskriva användningen av tandvårdsstödet och produktionen av tandvård (utförda åtgärder inom stödet).",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-11-23",
-  "next_publication_date": "2026-11-23",
+  "next_publication_text": "Nästa publicering: 2026-12-23",
+  "next_publication_date": "2026-12-23",
   "responsible_agency": {
     "label": "Försäkringskassan",
     "link": {
@@ -43,12 +43,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-11-23",
+        "Nästa publicering: 2026-12-23",
         "Statistiken avser att beskriva användningen av tandvårdsstödet och produktionen av tandvård (utförda åtgärder inom stödet)."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-11-23",
+          "text": "Nästa publicering: 2026-12-23",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=SF0213&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=SF0213&period=Forward1Year"
         }

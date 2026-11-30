@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/MI0810",
     "response_url": "https://www.scb.se/MI0810",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/",
-    "fetched_at": "2026-11-23T03:31:17.493937Z",
+    "fetched_at": "2026-11-30T03:33:37.838022Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "ae0ac0caeaee68af853093a4b225dee46a777ec2d664d0966233b98dc9c21cf5",
+    "content_sha256": "25454c5168dd9b113f1c2cff862b52f3e50644083f0cd88eb893113e4524e656",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/mi0810",
   "summary": "Statistiken beskriver befolkning, arealer, med mera, inom de bebyggelseområden som klassificeras som tätorter (minst 200 invånare) och som småorter (50 till 199 invånare). Statistiken bygger på SCB:s kartor/geodata med tätorter och småorter, som finns som öppna data.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-11-26",
-  "next_publication_date": "2026-11-26",
+  "next_publication_text": "Nästa publicering: 2027-03-24",
+  "next_publication_date": "2027-03-24",
   "responsible_agency": null,
   "notices": [],
   "tags": [],
@@ -36,12 +36,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-11-26",
+        "Nästa publicering: 2027-03-24",
         "Statistiken beskriver befolkning, arealer, med mera, inom de bebyggelseområden som klassificeras som tätorter (minst 200 invånare) och som småorter (50 till 199 invånare). Statistiken bygger på SCB:s kartor/geodata med tätorter och småorter, som finns som öppna data."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-11-26",
+          "text": "Nästa publicering: 2027-03-24",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=MI0810&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=MI0810&period=Forward1Year"
         }
@@ -63,14 +63,14 @@
         }
       ],
       "paragraphs": [
-        "2026-03-25",
-        "Den sammanlagda befolkningen i Sveriges tätorter har ökat stadigt under den senaste 20-årsperioden. Det beror både på att tätorterna växer med ny bebyggelse i kantområdena och att befolkningen bor tätare i äldre bostadsområden. Tätorter med färre än 10 000 invånare har haft större variationer i befolkningsutvecklingen."
+        "2026-11-26",
+        "Antalet tätorter och småorter har minskat sedan 2023, främst till följd av minskad befolkning. Samtidigt har nya tätorter tillkommit och andra har ökat i befolkning och utbredning. Utvecklingen varierar över landet, med störst ökning i områden med redan stora tätorter."
       ],
       "links": [
         {
-          "text": "Ökad befolkningstäthet i Sveriges tätorter",
-          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/statistiknyhet/fortatning-och-utglesning-av-tatorter-20052025/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/statistiknyhet/fortatning-och-utglesning-av-tatorter-20052025/"
+          "text": "Minskat antal tätorter och småorter 2025",
+          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/statistiknyhet/tatorter-och-smaorter-2025/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/statistiknyhet/tatorter-och-smaorter-2025/"
         },
         {
           "text": "Alla statistiknyheter för denna statistik",
@@ -126,24 +126,19 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Folkmängd i och utanför tätort 1800-2023",
-          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/tabell-och-diagram/folkmangd-i-och-utanfor-tatort-1800-2023/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/tabell-och-diagram/folkmangd-i-och-utanfor-tatort-1800-2023/"
+          "text": "Statistiska tätorter 2025, befolkning och landareal per tätort och kommun",
+          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/tabell-och-diagram/statistiska-tatorter-2025-befolkning-och-landareal-per-tatort-och-kommun/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/tabell-och-diagram/statistiska-tatorter-2025-befolkning-och-landareal-per-tatort-och-kommun/"
         },
         {
-          "text": "Statistiska tätorter 2023, befolkning och landareal per tätort och kommun",
-          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/tabell-och-diagram/statistiska-tatorter-2023-befolkning-och-landareal-per-tatort-och-kommun/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/tabell-och-diagram/statistiska-tatorter-2023-befolkning-och-landareal-per-tatort-och-kommun/"
+          "text": "Statistiska småorter 2025, befolkning och landareal per småort och kommun",
+          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/tabell-och-diagram/statistiska-smaorter-2025-befolkning-och-landareal-per-smaort-och-kommun/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/tabell-och-diagram/statistiska-smaorter-2025-befolkning-och-landareal-per-smaort-och-kommun/"
         },
         {
-          "text": "Statistiska småorter 2023, befolkning och landareal per småort och kommun",
-          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/tabell-och-diagram/statistiska-smaorter-2023-befolkning-och-landareal-per-smaort-och-kommun/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/tabell-och-diagram/statistiska-smaorter-2023-befolkning-och-landareal-per-smaort-och-kommun/"
-        },
-        {
-          "text": "Avregistrerade och nyregistrerade statistiska tätorter och småorter 2020 till 2023, ändring av koder och beteckningar",
-          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/tabell-och-diagram/avregistrerade-och-nyregistrerade-statistiska-tatorter-och-smaorter-2020-till-2023-andring-av-koder-och-beteckningar/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/tabell-och-diagram/avregistrerade-och-nyregistrerade-statistiska-tatorter-och-smaorter-2020-till-2023-andring-av-koder-och-beteckningar/"
+          "text": "Avregistrerade och nyregistrerade statistiska tätorter och småorter 2023 till 2025, samt ändring av beteckningar/namn på tätorter",
+          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/tabell-och-diagram/avregistrerade-och-nyregistrerade-statistiska-tatorter-och-smaorter-2023-till-2025-samt-andring-av-beteckningarnamn-pa-tatorter/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/tabell-och-diagram/avregistrerade-och-nyregistrerade-statistiska-tatorter-och-smaorter-2023-till-2025-samt-andring-av-beteckningarnamn-pa-tatorter/"
         }
       ],
       "table_headers": [
@@ -158,24 +153,19 @@
           "Datum"
         ],
         [
-          "Folkmängd i och utanför tätort 1800-2023",
-          "Diagram",
-          "2024-11-28"
+          "Statistiska tätorter 2025, befolkning och landareal per tätort och kommun",
+          "Excel-fil",
+          "2026-11-26"
         ],
         [
-          "Statistiska tätorter 2023, befolkning och landareal per tätort och kommun",
+          "Statistiska småorter 2025, befolkning och landareal per småort och kommun",
           "Excel-fil",
-          "2024-11-28"
+          "2026-11-26"
         ],
         [
-          "Statistiska småorter 2023, befolkning och landareal per småort och kommun",
+          "Avregistrerade och nyregistrerade statistiska tätorter och småorter 2023 till 2025, samt ändring av beteckningar/namn på tätorter",
           "Excel-fil",
-          "2024-11-28"
-        ],
-        [
-          "Avregistrerade och nyregistrerade statistiska tätorter och småorter 2020 till 2023, ändring av koder och beteckningar",
-          "Excel-fil",
-          "2024-11-28"
+          "2026-11-26"
         ]
       ]
     },
@@ -219,54 +209,49 @@
       "paragraphs": [],
       "links": [
         {
+          "text": "Antal tätorter och tätortsgrad (andel folkmängd i tätort) efter region. Vart femte år 2005 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/TatortGrad",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/TatortGrad"
+        },
+        {
+          "text": "Antal tätorter, småorter och fritidshusområden efter region. Vart femte år 2000 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0811Tab02",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0811Tab02"
+        },
+        {
+          "text": "Befolkningsutvecklingen i Sverige fördelat på urban och rural befolkning.  Vart femte år 1800 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HistBefTatort",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HistBefTatort"
+        },
+        {
+          "text": "Folkmängd i tätorter efter kön, ålder och region.  Vart femte år 2015 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ToKonAlderRegionCKM",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ToKonAlderRegionCKM"
+        },
+        {
+          "text": "Folkmängd i tätorter efter kön, ålder och storleksklass tätort. Vart femte år 2015 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0810Tatort02N",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0810Tatort02N"
+        },
+        {
+          "text": "Folkmängd i tätorter efter kön, ålder och tätort. Vart femte år 2005 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/TatortAlderNN",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/TatortAlderNN"
+        },
+        {
           "text": "Folkmängd, landareal och andel fritidshusområden efter region och typ av område. Vart femte år 2000 - 2020",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0811Tab01",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0811Tab01"
         },
         {
-          "text": "Antal tätorter och tätortsgrad (andel folkmängd i tätort) efter region. Vart femte år 2005 - 2023",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/TatortGrad",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/TatortGrad"
+          "text": "Folkmängd och landareal i och utanför tätorter, efter region.  Vart femte år 2005 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ToBefLandRegionCKM",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ToBefLandRegionCKM"
         },
         {
-          "text": "Antal tätorter, småorter och fritidshusområden efter region. Vart femte år 2000 - 2020",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0811Tab02",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0811Tab02"
-        },
-        {
-          "text": "Befolkningsutvecklingen i Sverige fördelat på urban och rural befolkning.  Vart femte år 1800 - 2023",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HistBefTatort",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HistBefTatort"
-        },
-        {
-          "text": "Folkmängd i tätorter, per storleksklass tätort. År 2010 - 2023",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0810Tatort03",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0810Tatort03"
-        },
-        {
-          "text": "Folkmängd och landareal i och utanför tätorter, efter region. Vart femte år 2005 - 2023",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/BefLandInvKvmTO",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/BefLandInvKvmTO"
-        },
-        {
-          "text": "Folkmängd och landareal i tätorter, per tätort. Vart femte år 1960 - 2023",
+          "text": "Folkmängd och landareal i tätorter, per tätort. Vart femte år 1960 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LandarealTatortN",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LandarealTatortN"
-        },
-        {
-          "text": "Folkmängd i tätorter efter kön, ålder och region. Vart femte år 2015 - 2023",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0810Tatort01N",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0810Tatort01N"
-        },
-        {
-          "text": "Folkmängd i tätorter efter kön, ålder och tätort. Vart femte år 2005 - 2023",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/TatortAlderNN",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/TatortAlderNN"
-        },
-        {
-          "text": "Folkmängd i tätorter efter kön, ålder och storleksklass tätort. Vart femte år 2015 - 2023",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0810Tatort02N",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0810Tatort02N"
         },
         {
           "text": "Förtätning och utglesning av tätorter, folkmängd efter tätortens basår och storleksklass tätort. År 2005 - 2025",
@@ -289,52 +274,48 @@
           "Datum"
         ],
         [
+          "Antal tätorter och tätortsgrad (andel folkmängd i tätort) efter region. Vart femte år 2005 - 2025",
+          "2026-11-26"
+        ],
+        [
+          "Antal tätorter, småorter och fritidshusområden efter region. Vart femte år 2000 - 2025",
+          "2026-11-26"
+        ],
+        [
+          "Befolkningsutvecklingen i Sverige fördelat på urban och rural befolkning.  Vart femte år 1800 - 2025",
+          "2026-11-26"
+        ],
+        [
+          "Folkmängd i tätorter efter kön, ålder och region.  Vart femte år 2015 - 2025",
+          "2026-11-26"
+        ],
+        [
+          "Folkmängd i tätorter efter kön, ålder och storleksklass tätort. Vart femte år 2015 - 2025",
+          "2026-11-26"
+        ],
+        [
+          "Folkmängd i tätorter efter kön, ålder och tätort. Vart femte år 2005 - 2025",
+          "2026-11-26"
+        ],
+        [
           "Folkmängd, landareal och andel fritidshusområden efter region och typ av område. Vart femte år 2000 - 2020",
           "2022-11-24"
         ],
         [
-          "Antal tätorter och tätortsgrad (andel folkmängd i tätort) efter region. Vart femte år 2005 - 2023",
-          "2024-11-28"
+          "Folkmängd och landareal i och utanför tätorter, efter region.  Vart femte år 2005 - 2025",
+          "2026-11-26"
         ],
         [
-          "Antal tätorter, småorter och fritidshusområden efter region. Vart femte år 2000 - 2020",
-          "2022-11-24"
-        ],
-        [
-          "Befolkningsutvecklingen i Sverige fördelat på urban och rural befolkning.  Vart femte år 1800 - 2023",
-          "2024-11-28"
-        ],
-        [
-          "Folkmängd i tätorter, per storleksklass tätort. År 2010 - 2023",
-          "2024-11-28"
-        ],
-        [
-          "Folkmängd och landareal i och utanför tätorter, efter region. Vart femte år 2005 - 2023",
-          "2024-11-28"
-        ],
-        [
-          "Folkmängd och landareal i tätorter, per tätort. Vart femte år 1960 - 2023",
-          "2024-11-28"
-        ],
-        [
-          "Folkmängd i tätorter efter kön, ålder och region. Vart femte år 2015 - 2023",
-          "2024-11-28"
-        ],
-        [
-          "Folkmängd i tätorter efter kön, ålder och tätort. Vart femte år 2005 - 2023",
-          "2024-11-28"
-        ],
-        [
-          "Folkmängd i tätorter efter kön, ålder och storleksklass tätort. Vart femte år 2015 - 2023",
-          "2024-11-28"
+          "Folkmängd och landareal i tätorter, per tätort. Vart femte år 1960 - 2025",
+          "2026-11-26"
         ],
         [
           "Förtätning och utglesning av tätorter, folkmängd efter tätortens basår och storleksklass tätort. År 2005 - 2025",
-          "2026-03-25"
+          "2026-11-26"
         ],
         [
           "Förtätning och utglesning av tätorter, folkmängd efter tätortens basår och tätort. År 2005 - 2025",
-          "2026-03-25"
+          "2026-11-26"
         ]
       ]
     },
@@ -529,9 +510,9 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/DagbefTatortN"
         },
         {
-          "text": "Förvärvsarbetande i tätorter, per storleksklass tätort. År 2015 - 2020",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ForvarvsarbTatort",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ForvarvsarbTatort"
+          "text": "Förvärvsarbetande och folkmängd i och utanför tätorter, efter region. År 2015 - 2020",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ForvarvsarbArbstalle",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ForvarvsarbArbstalle"
         },
         {
           "text": "Andel förvärvsarbetande per bransch i tätorter med minst 10 000 invånare, per tätort. År 2015 - 2020",
@@ -539,9 +520,9 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ForvarvsarbBransch"
         },
         {
-          "text": "Förvärvsarbetande och folkmängd i och utanför tätorter, efter region. År 2015 - 2020",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ForvarvsarbArbstalle",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ForvarvsarbArbstalle"
+          "text": "Förvärvsarbetande i tätorter, per storleksklass tätort. År 2015 - 2020",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ForvarvsarbTatort",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ForvarvsarbTatort"
         }
       ],
       "table_headers": [
@@ -562,7 +543,7 @@
           "2022-03-31"
         ],
         [
-          "Förvärvsarbetande i tätorter, per storleksklass tätort. År 2015 - 2020",
+          "Förvärvsarbetande och folkmängd i och utanför tätorter, efter region. År 2015 - 2020",
           "2022-03-31"
         ],
         [
@@ -570,7 +551,7 @@
           "2022-03-31"
         ],
         [
-          "Förvärvsarbetande och folkmängd i och utanför tätorter, efter region. År 2015 - 2020",
+          "Förvärvsarbetande i tätorter, per storleksklass tätort. År 2015 - 2020",
           "2022-03-31"
         ]
       ]
@@ -615,19 +596,19 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Folkmängd och landareal i småorter, per småort. Vart femte år 1990 - 2023",
+          "text": "Folkmängd och landareal i småorter, per småort. Vart femte år 1990 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LandarealSmaort",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LandarealSmaort"
         },
         {
-          "text": "Folkmängd i småorter efter kön, ålder och region. Vart femte år 2015 - 2023",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0811BefSmaort01",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0811BefSmaort01"
-        },
-        {
-          "text": "Folkmängd i småorter efter kön, ålder och småort. Vart femte år 2015 - 2023",
+          "text": "Folkmängd i småorter efter kön, ålder och småort. Vart femte år 2015 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0811BefSmaort02",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0811BefSmaort02"
+        },
+        {
+          "text": "Folkmängd i småorter efter kön, ålder och region.  Vart femte år 2015 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SoKonAlderRegionCKM",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SoKonAlderRegionCKM"
         }
       ],
       "table_headers": [
@@ -640,16 +621,16 @@
           "Datum"
         ],
         [
-          "Folkmängd och landareal i småorter, per småort. Vart femte år 1990 - 2023",
-          "2024-11-28"
+          "Folkmängd och landareal i småorter, per småort. Vart femte år 1990 - 2025",
+          "2026-11-26"
         ],
         [
-          "Folkmängd i småorter efter kön, ålder och region. Vart femte år 2015 - 2023",
-          "2024-11-28"
+          "Folkmängd i småorter efter kön, ålder och småort. Vart femte år 2015 - 2025",
+          "2026-11-26"
         ],
         [
-          "Folkmängd i småorter efter kön, ålder och småort. Vart femte år 2015 - 2023",
-          "2024-11-28"
+          "Folkmängd i småorter efter kön, ålder och region.  Vart femte år 2015 - 2025",
+          "2026-11-26"
         ]
       ]
     },
@@ -693,6 +674,26 @@
       "paragraphs": [],
       "links": [
         {
+          "text": "Folkmängd i tätorter, per storleksklass tätort. År 2010 - 2023",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0810Tatort03",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0810Tatort03"
+        },
+        {
+          "text": "Folkmängd och landareal i och utanför tätorter, efter region. Vart femte år 2005 - 2023",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/BefLandInvKvmTO",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/BefLandInvKvmTO"
+        },
+        {
+          "text": "Folkmängd i tätorter efter kön, ålder och region. Vart femte år 2015 - 2023",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0810Tatort01N",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0810Tatort01N"
+        },
+        {
+          "text": "Folkmängd i småorter efter kön, ålder och region. Vart femte år 2015 - 2023",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0811BefSmaort01",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0811BefSmaort01"
+        },
+        {
           "text": "Markanvändning inom tätort efter storlek och markanvändningsklass. Vart femte år 1995 - 2000",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MarkanvTatort",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MarkanvTatort"
@@ -706,6 +707,22 @@
         [
           "Namn",
           "Datum"
+        ],
+        [
+          "Folkmängd i tätorter, per storleksklass tätort. År 2010 - 2023",
+          "2024-11-28"
+        ],
+        [
+          "Folkmängd och landareal i och utanför tätorter, efter region. Vart femte år 2005 - 2023",
+          "2024-11-28"
+        ],
+        [
+          "Folkmängd i tätorter efter kön, ålder och region. Vart femte år 2015 - 2023",
+          "2024-11-28"
+        ],
+        [
+          "Folkmängd i småorter efter kön, ålder och region. Vart femte år 2015 - 2023",
+          "2024-11-28"
         ],
         [
           "Markanvändning inom tätort efter storlek och markanvändningsklass. Vart femte år 1995 - 2000",
@@ -730,113 +747,113 @@
       "links": [
         {
           "text": "Statistiska tätorter och småorter 2020",
-          "href": "/publikation/47139",
-          "url": "https://www.scb.se/publikation/47139"
+          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/statistiska-tatorter-och-smaorter-2020/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/statistiska-tatorter-och-smaorter-2020/"
         },
         {
           "text": "Tätorter 2018; Arealer och befolkning",
-          "href": "/publikation/36604",
-          "url": "https://www.scb.se/publikation/36604"
+          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-2018-arealer-och-befolkning/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-2018-arealer-och-befolkning/"
         },
         {
           "text": "Tätorter 2015",
-          "href": "/publikation/26892",
-          "url": "https://www.scb.se/publikation/26892"
+          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-2015/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-2015/"
         },
         {
           "text": "SCB:s avgränsningar av koncentrerad bebyggelse",
-          "href": "/publikation/30265",
-          "url": "https://www.scb.se/publikation/30265"
+          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/scbs-avgransningar-av-koncentrerad-bebyggelse/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/scbs-avgransningar-av-koncentrerad-bebyggelse/"
         },
         {
           "text": "Tätorter 2010 – Förvärvsarbetande och boende i och utanför tätort",
-          "href": "/publikation/21178",
-          "url": "https://www.scb.se/publikation/21178"
+          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-2010--forvarvsarbetande-och-boende-i-och-utanfor-tatort/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-2010--forvarvsarbetande-och-boende-i-och-utanfor-tatort/"
         },
         {
           "text": "Tätorter 2010 – Bebyggelsestruktur",
-          "href": "/publikation/16943",
-          "url": "https://www.scb.se/publikation/16943"
+          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-2010--bebyggelsestruktur/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-2010--bebyggelsestruktur/"
         },
         {
           "text": "Tätorter 2010 – Befolkning: kön och åldrar",
-          "href": "/publikation/16937",
-          "url": "https://www.scb.se/publikation/16937"
+          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-2010--befolkning-kon-och-aldrar/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-2010--befolkning-kon-och-aldrar/"
         },
         {
           "text": "Tätorter 2010",
-          "href": "/publikation/15033",
-          "url": "https://www.scb.se/publikation/15033"
+          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-2010/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-2010/"
         },
         {
           "text": "Tätorter 2005 – Historik",
-          "href": "/publikation/5487",
-          "url": "https://www.scb.se/publikation/5487"
+          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-2005--historik/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-2005--historik/"
         },
         {
           "text": "Tätorter 2005 – Sysselsatta och boende i och utanför tätorter",
-          "href": "/publikation/5458",
-          "url": "https://www.scb.se/publikation/5458"
+          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-2005--sysselsatta-och-boende-i-och-utanfor-tatorter/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-2005--sysselsatta-och-boende-i-och-utanfor-tatorter/"
         },
         {
           "text": "Tätorter 2005 – Befolkning och bebyggelsestruktur",
-          "href": "/publikation/5454",
-          "url": "https://www.scb.se/publikation/5454"
+          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-2005--befolkning-och-bebyggelsestruktur/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-2005--befolkning-och-bebyggelsestruktur/"
         },
         {
           "text": "Satellitdata som stöd vid avgränsning av tätorter, småorter, fritidshusområden och arbetsplatsområden",
-          "href": "/publikation/8158",
-          "url": "https://www.scb.se/publikation/8158"
+          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/satellitdata-som-stod-vid-avgransning-av-tatorter-smaorter-fritidshusomraden-och-arbetsplatsomraden/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/satellitdata-som-stod-vid-avgransning-av-tatorter-smaorter-fritidshusomraden-och-arbetsplatsomraden/"
         },
         {
           "text": "Tätorter 2005",
-          "href": "/publikation/999",
-          "url": "https://www.scb.se/publikation/999"
+          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-2005/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-2005/"
         },
         {
           "text": "Tätorter 2000 – Befolkning och sysselsättning i och utanför tätorter",
-          "href": "/publikation/994",
-          "url": "https://www.scb.se/publikation/994"
+          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-2000--befolkning-och-sysselsattning-i-och-utanfor-tatorter/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-2000--befolkning-och-sysselsattning-i-och-utanfor-tatorter/"
         },
         {
           "text": "Markanvändningen i tätorter 2000 och förändringar 1995–2000",
-          "href": "/publikation/1470",
-          "url": "https://www.scb.se/publikation/1470"
+          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/markanvandningen-i-tatorter-2000-och-forandringar-19952000/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/markanvandningen-i-tatorter-2000-och-forandringar-19952000/"
         },
         {
           "text": "Markanvändningen i tätorter 1995 och förändringar 1990–1995",
-          "href": "/publikation/1471",
-          "url": "https://www.scb.se/publikation/1471"
+          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/markanvandningen-i-tatorter-1995-och-forandringar-19901995/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/markanvandningen-i-tatorter-1995-och-forandringar-19901995/"
         },
         {
           "text": "Tätorter 2000",
-          "href": "/publikation/993",
-          "url": "https://www.scb.se/publikation/993"
+          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-2000/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-2000/"
         },
         {
           "text": "Tätorter 1995",
-          "href": "/publikation/997",
-          "url": "https://www.scb.se/publikation/997"
+          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-1995/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-1995/"
         },
         {
           "text": "Markanvändningen inom tätorter 1990 och förändringar 1980–1990",
-          "href": "/publikation/1474",
-          "url": "https://www.scb.se/publikation/1474"
+          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/markanvandningen-inom-tatorter-1990-och-forandringar-19801990/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/markanvandningen-inom-tatorter-1990-och-forandringar-19801990/"
         },
         {
           "text": "Tätorter 1990",
-          "href": "/publikation/995",
-          "url": "https://www.scb.se/publikation/995"
+          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-1990/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/tatorter-1990/"
         },
         {
           "text": "Markanvändningen inom tätorter och tätorters närområden. Förändringar 1970–1980",
-          "href": "/publikation/1473",
-          "url": "https://www.scb.se/publikation/1473"
+          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/markanvandningen-inom-tatorter-och-tatorters-naromraden.-forandringar-19701980",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/markanvandningen-inom-tatorter-och-tatorters-naromraden.-forandringar-19701980"
         },
         {
           "text": "Markanvändningen inom tätorter och tätorters närområden 1980",
-          "href": "/publikation/1472",
-          "url": "https://www.scb.se/publikation/1472"
+          "href": "/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/markanvandningen-inom-tatorter-och-tatorters-naromraden-1980/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bebyggelseomraden/tatorter-och-smaorter/pong/publikationer/markanvandningen-inom-tatorter-och-tatorters-naromraden-1980/"
         }
       ],
       "table_headers": [
@@ -1054,6 +1071,7 @@
         }
       ],
       "paragraphs": [
+        "2025 (pdf)",
         "2023 (pdf)",
         "2020 (pdf)",
         "2018 (pdf)",
@@ -1064,6 +1082,11 @@
         "1995 (pdf)"
       ],
       "links": [
+        {
+          "text": "2025 (pdf)",
+          "href": "/contentassets/48ad89a072bd4779bf19cd94d06a7130/mi0810_tatorter_kd_2025a_v1_20261126.pdf",
+          "url": "https://www.scb.se/contentassets/48ad89a072bd4779bf19cd94d06a7130/mi0810_tatorter_kd_2025a_v1_20261126.pdf"
+        },
         {
           "text": "2023 (pdf)",
           "href": "/contentassets/48ad89a072bd4779bf19cd94d06a7130/mi0810_kd_2023a_v2_20260325.pdf",
@@ -1168,6 +1191,7 @@
         }
       ],
       "paragraphs": [
+        "2025 (pdf)",
         "2023 (pdf)",
         "2020 (pdf)",
         "2015 (pdf)",
@@ -1176,6 +1200,11 @@
         "2000 (pdf)"
       ],
       "links": [
+        {
+          "text": "2025 (pdf)",
+          "href": "/contentassets/48ad89a072bd4779bf19cd94d06a7130/mi0810_smaorter_kd_2025a_v1_20261126.pdf",
+          "url": "https://www.scb.se/contentassets/48ad89a072bd4779bf19cd94d06a7130/mi0810_smaorter_kd_2025a_v1_20261126.pdf"
+        },
         {
           "text": "2023 (pdf)",
           "href": "/contentassets/48ad89a072bd4779bf19cd94d06a7130/mi0810_smaorter_kd_2023a_v1_20241128.pdf",
@@ -1234,6 +1263,7 @@
         }
       ],
       "paragraphs": [
+        "2025 (pdf)",
         "2023 (pdf)",
         "2020 (pdf)",
         "2018 (pdf)",
@@ -1243,6 +1273,11 @@
         "2000 (pdf)"
       ],
       "links": [
+        {
+          "text": "2025 (pdf)",
+          "href": "/contentassets/48ad89a072bd4779bf19cd94d06a7130/mi0810_tatorter_st_2025a_v1_20261126.pdf",
+          "url": "https://www.scb.se/contentassets/48ad89a072bd4779bf19cd94d06a7130/mi0810_tatorter_st_2025a_v1_20261126.pdf"
+        },
         {
           "text": "2023 (pdf)",
           "href": "/contentassets/48ad89a072bd4779bf19cd94d06a7130/mi0810_staf_2023a_v2_20260325.pdf",
@@ -1306,6 +1341,7 @@
         }
       ],
       "paragraphs": [
+        "2025 (pdf)",
         "2023 (pdf)",
         "2020 (pdf)",
         "2015 (pdf)",
@@ -1314,6 +1350,11 @@
         "2000 (pdf)"
       ],
       "links": [
+        {
+          "text": "2025 (pdf)",
+          "href": "/contentassets/48ad89a072bd4779bf19cd94d06a7130/mi0810_smaorter_st_2025a_v1_20261126.pdf",
+          "url": "https://www.scb.se/contentassets/48ad89a072bd4779bf19cd94d06a7130/mi0810_smaorter_st_2025a_v1_20261126.pdf"
+        },
         {
           "text": "2023 (pdf)",
           "href": "/contentassets/48ad89a072bd4779bf19cd94d06a7130/mi0810_smaorter_st_2023a_v1_20241128.pdf",
@@ -1396,6 +1437,7 @@
         }
       ],
       "paragraphs": [
+        "Informationspanel - Tätorter och småorter 2025",
         "SCB:s kartsök för regionala indelningar",
         "Öppna geodata för tätorter",
         "Öppna geodata för småorter"

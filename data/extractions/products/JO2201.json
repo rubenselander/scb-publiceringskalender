@@ -1,0 +1,96 @@
+{
+  "record_type": "product_page",
+  "provenance": {
+    "requested_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/jord-och-skogsbruk-fiske/skogsbrukets-ekonomi/skogsbrukets-ekonomiska-utveckling-och-lonsamhet/",
+    "response_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/jord-och-skogsbruk-fiske/skogsbrukets-ekonomi/skogsbrukets-ekonomiska-utveckling-och-lonsamhet/",
+    "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/jord-och-skogsbruk-fiske/skogsbrukets-ekonomi/skogsbrukets-ekonomiska-utveckling-och-lonsamhet/",
+    "fetched_at": "2026-11-30T03:36:10.798509Z",
+    "http_status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "content_sha256": "c3ced9baf8321110a46d8854416dbee98d8c4e3dd21a2c16d569089cfeed3271",
+    "request_method": "GET",
+    "request_parameters": {},
+    "request_json_body": null,
+    "source_selector": "#pageContent",
+    "capture_scope": "complete_page",
+    "warnings": []
+  },
+  "product_code": "JO2201",
+  "product_code_source": "page_short_address",
+  "title": "Skogsbrukets ekonomiska utveckling och lönsamhet",
+  "short_address": "https://www.scb.se/jo2201",
+  "summary": "Statistiken visar hur skogsbrukets ekonomi och lönsamhet har utvecklats över tid. Den innehåller ekonomiska uppgifter, som värdet av avverkningen och hur mycket som blir kvar efter att kostnaderna har dragits av. Statistiken redovisar ekonomiska värden och vissa uppgifter redovisas även i volymer.",
+  "official_statistics_marker": "Sveriges officiella statistik",
+  "next_publication_text": "Nästa publicering: 2026-12-01",
+  "next_publication_date": "2026-12-01",
+  "responsible_agency": {
+    "label": "Skogsstyrelsen",
+    "link": {
+      "text": "Skogsstyrelsen",
+      "href": "http://www.skogsstyrelsen.se/statistik",
+      "url": "http://www.skogsstyrelsen.se/statistik"
+    }
+  },
+  "notices": [],
+  "tags": [],
+  "sections": [
+    {
+      "heading_path": [
+        {
+          "text": "Skogsbrukets ekonomiska utveckling och lönsamhet",
+          "level": 1,
+          "anchor": "h1"
+        }
+      ],
+      "paragraphs": [
+        "Nästa publicering: 2026-12-01",
+        "Statistiken visar hur skogsbrukets ekonomi och lönsamhet har utvecklats över tid. Den innehåller ekonomiska uppgifter, som värdet av avverkningen och hur mycket som blir kvar efter att kostnaderna har dragits av. Statistiken redovisar ekonomiska värden och vissa uppgifter redovisas även i volymer."
+      ],
+      "links": [
+        {
+          "text": "Nästa publicering: 2026-12-01",
+          "href": "/hitta-statistik/publiceringskalendern/?prodKod=JO2201&period=Forward1Year",
+          "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=JO2201&period=Forward1Year"
+        }
+      ],
+      "table_headers": [],
+      "table_rows": []
+    },
+    {
+      "heading_path": [
+        {
+          "text": "Skogsbrukets ekonomiska utveckling och lönsamhet",
+          "level": 1,
+          "anchor": "h1"
+        }
+      ],
+      "paragraphs": [
+        "För den här statistiken ansvarar: Skogsstyrelsen"
+      ],
+      "links": [
+        {
+          "text": "Skogsstyrelsen",
+          "href": "http://www.skogsstyrelsen.se/statistik",
+          "url": "http://www.skogsstyrelsen.se/statistik"
+        }
+      ],
+      "table_headers": [],
+      "table_rows": []
+    },
+    {
+      "heading_path": [
+        {
+          "text": "Skogsbrukets ekonomiska utveckling och lönsamhet",
+          "level": 1,
+          "anchor": "h1"
+        }
+      ],
+      "paragraphs": [
+        "Kortadress till denna sida: https://www.scb.se/jo2201"
+      ],
+      "links": [],
+      "table_headers": [],
+      "table_rows": []
+    }
+  ]
+}

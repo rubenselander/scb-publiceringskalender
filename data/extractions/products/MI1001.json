@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/MI1001",
     "response_url": "https://www.scb.se/MI1001",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/",
-    "fetched_at": "2026-11-23T03:31:21.094905Z",
+    "fetched_at": "2026-11-30T03:33:41.435667Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "8d1b18c08d5e52d45e221b40157c1765f61bc79d780b2a72fd58dafea8825700",
+    "content_sha256": "a6d6a2593b6110dfe950294cfb43b1be56c1fc2db79cdcd1d01c0064d87d5e21",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/mi1001",
   "summary": "Statistiken om gödselmedel omfattar användningen av mineral- och stallgödsel. Den visar tillförsel av växtnäringsämnen till olika grödor samt hantering, lagring och spridning av stallgödsel från olika djurslag. I redovisningen över odlingsåtgärder i jordbruket ingår uppgifter om val av jordbearbetningstekniker, användning av fånggrödor, kalkning av åkermark med mera.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-11-26",
-  "next_publication_date": "2026-11-26",
+  "next_publication_text": "Nästa publicering: Ingen planerad",
+  "next_publication_date": null,
   "responsible_agency": null,
   "notices": [],
   "tags": [],
@@ -36,16 +36,10 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-11-26",
+        "Nästa publicering: Ingen planerad",
         "Statistiken om gödselmedel omfattar användningen av mineral- och stallgödsel. Den visar tillförsel av växtnäringsämnen till olika grödor samt hantering, lagring och spridning av stallgödsel från olika djurslag. I redovisningen över odlingsåtgärder i jordbruket ingår uppgifter om val av jordbearbetningstekniker, användning av fånggrödor, kalkning av åkermark med mera."
       ],
-      "links": [
-        {
-          "text": "Nästa publicering: 2026-11-26",
-          "href": "/hitta-statistik/publiceringskalendern/?prodKod=MI1001&period=Forward1Year",
-          "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=MI1001&period=Forward1Year"
-        }
-      ],
+      "links": [],
       "table_headers": [],
       "table_rows": []
     },
@@ -152,34 +146,29 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Jordbearbetningsteknik inför 2022-års grödor (höstspannmål, vårkorn och havre)",
-          "href": "/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/tabell-och-diagram/odlingsatgarder/jordbearbetningsteknik-infor-2022-ars-grodor-hostspannmal-varkorn-och-havre/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/tabell-och-diagram/odlingsatgarder/jordbearbetningsteknik-infor-2022-ars-grodor-hostspannmal-varkorn-och-havre/"
+          "text": "Jordbearbetningsteknik inför 2025-års grödor (höstspannmål, vårkorn och havre)",
+          "href": "/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/tabell-och-diagram/odlingsatgarder/jordbearbetningsteknik-infor-2025-ars-grodor-hostspannmal-varkorn-och-havre/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/tabell-och-diagram/odlingsatgarder/jordbearbetningsteknik-infor-2025-ars-grodor-hostspannmal-varkorn-och-havre/"
         },
         {
-          "text": "Total mängd kalciumoxid (ton CaO) och magnesium (ton) i spridd kalk samt hektargivor på kalkad åkerareal (ton CaO/ha, kg magnesium/ha) 2022",
-          "href": "/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/tabell-och-diagram/odlingsatgarder/total-mangd-kalciumoxid-ton-cao-och-magnesium-ton-i-spridd-kalk-samt-hektargivor-pa-kalkad-akerareal-ton-caoha-kg-magnesiumha-2022/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/tabell-och-diagram/odlingsatgarder/total-mangd-kalciumoxid-ton-cao-och-magnesium-ton-i-spridd-kalk-samt-hektargivor-pa-kalkad-akerareal-ton-caoha-kg-magnesiumha-2022/"
+          "text": "Total neutraliserande verkan (ton NV CaO) och magnesium (ton Mg) i spridd kalk samt genomsnittlig giva per hektar kalkad areal (ton NV CaO/hektar respektive kg Mg/hektar) 2025",
+          "href": "/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/tabell-och-diagram/odlingsatgarder/total-neutraliserande-verkan-ton-nv-cao-och-magnesium-ton-mg-i-spridd-kalk-samt-genomsnittlig-giva-per-hektar-kalkad-areal-ton-nv-caohektar-respektive-kg-mghektar-2025/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/tabell-och-diagram/odlingsatgarder/total-neutraliserande-verkan-ton-nv-cao-och-magnesium-ton-mg-i-spridd-kalk-samt-genomsnittlig-giva-per-hektar-kalkad-areal-ton-nv-caohektar-respektive-kg-mghektar-2025/"
         },
         {
-          "text": "Spridning av kalk på åkermark angivet som kalkningsmedel (ton) och kalkad åkerareal (hektar och procent av total åkerareal) 2022",
-          "href": "/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/tabell-och-diagram/odlingsatgarder/spridning-av-kalk-pa-akermark-angivet-som-kalkningsmedel-ton-och-kalkad-akerareal-hektar-och-procent-av-total-akerareal-2022/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/tabell-och-diagram/odlingsatgarder/spridning-av-kalk-pa-akermark-angivet-som-kalkningsmedel-ton-och-kalkad-akerareal-hektar-och-procent-av-total-akerareal-2022/"
+          "text": "Spridning av kalk på åkermark angivet som kalkningsmedel (ton) och kalkad åkerareal (hektar och procent av total åkerareal) 2025",
+          "href": "/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/tabell-och-diagram/odlingsatgarder/spridning-av-kalk-pa-akermark-angivet-som-kalkningsmedel-ton-och-kalkad-akerareal-hektar-och-procent-av-total-akerareal-2025/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/tabell-och-diagram/odlingsatgarder/spridning-av-kalk-pa-akermark-angivet-som-kalkningsmedel-ton-och-kalkad-akerareal-hektar-och-procent-av-total-akerareal-2025/"
         },
         {
-          "text": "Slåttervall 2022 fördelad efter utsädet med avseende på baljväxtinblandning",
-          "href": "/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/tabell-och-diagram/odlingsatgarder/slattervall-2022-fordelad-efter-utsadet-med-avseende-pa-baljvaxtinblandning/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/tabell-och-diagram/odlingsatgarder/slattervall-2022-fordelad-efter-utsadet-med-avseende-pa-baljvaxtinblandning/"
+          "text": "Slåttervall 2025 fördelad efter utsädet med avseende på baljväxtinblandning",
+          "href": "/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/tabell-och-diagram/odlingsatgarder/slattervall-2025-fordelad-efter-utsadet-med-avseende-pa-baljvaxtinblandning/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/tabell-och-diagram/odlingsatgarder/slattervall-2025-fordelad-efter-utsadet-med-avseende-pa-baljvaxtinblandning/"
         },
         {
-          "text": "Trädesareal 2022 fördelad på kort- och långliggande träda",
-          "href": "/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/tabell-och-diagram/odlingsatgarder/tradesareal-2022-fordelad-pa-kort--och-langliggande-trada/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/tabell-och-diagram/odlingsatgarder/tradesareal-2022-fordelad-pa-kort--och-langliggande-trada/"
-        },
-        {
-          "text": "Anskaffning av stallgödsel 2012",
-          "href": "/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/tabell-och-diagram/odlingsatgarder/anskaffning-av-stallgodsel-2012/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/tabell-och-diagram/odlingsatgarder/anskaffning-av-stallgodsel-2012/"
+          "text": "Trädesareal 2025 fördelad på kort- och långliggande träda",
+          "href": "/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/tabell-och-diagram/odlingsatgarder/tradesareal-2025-fordelad-pa-kort--och-langliggande-trada/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/tabell-och-diagram/odlingsatgarder/tradesareal-2025-fordelad-pa-kort--och-langliggande-trada/"
         }
       ],
       "table_headers": [
@@ -194,136 +183,31 @@
           "Datum"
         ],
         [
-          "Jordbearbetningsteknik inför 2022-års grödor (höstspannmål, vårkorn och havre)",
+          "Jordbearbetningsteknik inför 2025-års grödor (höstspannmål, vårkorn och havre)",
           "Tabell",
-          "2023-11-30"
+          "2026-11-26"
         ],
         [
-          "Total mängd kalciumoxid (ton CaO) och magnesium (ton) i spridd kalk samt hektargivor på kalkad åkerareal (ton CaO/ha, kg magnesium/ha) 2022",
+          "Total neutraliserande verkan (ton NV CaO) och magnesium (ton Mg) i spridd kalk samt genomsnittlig giva per hektar kalkad areal (ton NV CaO/hektar respektive kg Mg/hektar) 2025",
           "Tabell",
-          "2023-11-30"
+          "2026-11-26"
         ],
         [
-          "Spridning av kalk på åkermark angivet som kalkningsmedel (ton) och kalkad åkerareal (hektar och procent av total åkerareal) 2022",
+          "Spridning av kalk på åkermark angivet som kalkningsmedel (ton) och kalkad åkerareal (hektar och procent av total åkerareal) 2025",
           "Tabell",
-          "2023-11-30"
+          "2026-11-26"
         ],
         [
-          "Slåttervall 2022 fördelad efter utsädet med avseende på baljväxtinblandning",
+          "Slåttervall 2025 fördelad efter utsädet med avseende på baljväxtinblandning",
           "Tabell",
-          "2023-11-30"
+          "2026-11-26"
         ],
         [
-          "Trädesareal 2022 fördelad på kort- och långliggande träda",
+          "Trädesareal 2025 fördelad på kort- och långliggande träda",
           "Tabell",
-          "2023-11-30"
-        ],
-        [
-          "Anskaffning av stallgödsel 2012",
-          "Tabell",
-          ""
+          "2026-11-26"
         ]
       ]
-    },
-    {
-      "heading_path": [
-        {
-          "text": "Gödselmedel och odlingsåtgärder i jordbruket",
-          "level": 1,
-          "anchor": "h1"
-        },
-        {
-          "text": "Tabeller och diagram",
-          "level": 2,
-          "anchor": "_Tabellerochdiagram"
-        }
-      ],
-      "paragraphs": [],
-      "links": [
-        {
-          "text": "Försäljning av kalk för jord- och trädgårdsbruk, sjöar och vattendrag samt skog",
-          "href": "javascript:void(0)",
-          "url": "javascript:void(0)"
-        }
-      ],
-      "table_headers": [],
-      "table_rows": []
-    },
-    {
-      "heading_path": [
-        {
-          "text": "Gödselmedel och odlingsåtgärder i jordbruket",
-          "level": 1,
-          "anchor": "h1"
-        },
-        {
-          "text": "Tabeller och diagram",
-          "level": 2,
-          "anchor": "_Tabellerochdiagram"
-        }
-      ],
-      "paragraphs": [],
-      "links": [
-        {
-          "text": "Kalkförsäljning (CaO) till jord- och trädgårdsbruk samt sjöar",
-          "href": "/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/tabell-och-diagram/forsaljning-av-kalk-for-jord--och-tradgardsbruk-sjoar-och-vattendrag-samt-skog/kalkforsaljning-cao-till-jord--och-tradgardsbruk-samt-sjoar/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/tabell-och-diagram/forsaljning-av-kalk-for-jord--och-tradgardsbruk-sjoar-och-vattendrag-samt-skog/kalkforsaljning-cao-till-jord--och-tradgardsbruk-samt-sjoar/"
-        },
-        {
-          "text": "Kalkförsäljning (CaO) till jord- och trädgårdsbruk per hektar",
-          "href": "/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/tabell-och-diagram/forsaljning-av-kalk-for-jord--och-tradgardsbruk-sjoar-och-vattendrag-samt-skog/kalkforsaljning-cao-till-jord--och-tradgardsbruk-per-hektar/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/tabell-och-diagram/forsaljning-av-kalk-for-jord--och-tradgardsbruk-sjoar-och-vattendrag-samt-skog/kalkforsaljning-cao-till-jord--och-tradgardsbruk-per-hektar/"
-        }
-      ],
-      "table_headers": [
-        "Namn",
-        "Typ",
-        "Datum"
-      ],
-      "table_rows": [
-        [
-          "Namn",
-          "Typ",
-          "Datum"
-        ],
-        [
-          "Kalkförsäljning (CaO) till jord- och trädgårdsbruk samt sjöar",
-          "Diagram",
-          ""
-        ],
-        [
-          "Kalkförsäljning (CaO) till jord- och trädgårdsbruk per hektar",
-          "Diagram",
-          ""
-        ]
-      ]
-    },
-    {
-      "heading_path": [
-        {
-          "text": "Gödselmedel och odlingsåtgärder i jordbruket",
-          "level": 1,
-          "anchor": "h1"
-        },
-        {
-          "text": "Tabeller i Statistikdatabasen",
-          "level": 2,
-          "anchor": "_TabelleriStatistikdatabasen"
-        }
-      ],
-      "paragraphs": [
-        "Tillförsel av gödselmedel (utom kväve) efter växtnäringsämne, gröda och gödselslag. Urvalsundersökning, se fotnoter.  År 1998/1999 - 2024/2025",
-        "2026-06-18"
-      ],
-      "links": [
-        {
-          "text": "Tillförsel av gödselmedel (utom kväve) efter växtnäringsämne, gröda och gödselslag. Urvalsundersökning, se fotnoter.  År 1998/1999 - 2024/2025",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/PKAnvGrRiket",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/PKAnvGrRiket"
-        }
-      ],
-      "table_headers": [],
-      "table_rows": []
     },
     {
       "heading_path": [
@@ -347,114 +231,6 @@
           "text": "Tillförsel av kväve efter region, grödgrupp och gödselslag. Urvalsundersökning, se fotnoter.  År 1998/1999 - 2024/2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NAnvGrGrpLanPO",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NAnvGrGrpLanPO"
-        }
-      ],
-      "table_headers": [],
-      "table_rows": []
-    },
-    {
-      "heading_path": [
-        {
-          "text": "Gödselmedel och odlingsåtgärder i jordbruket",
-          "level": 1,
-          "anchor": "h1"
-        },
-        {
-          "text": "Tabeller i Statistikdatabasen",
-          "level": 2,
-          "anchor": "_TabelleriStatistikdatabasen"
-        }
-      ],
-      "paragraphs": [
-        "Tillförsel av gödselmedel (utom kväve) efter region, växtnäringsämne, grödgrupp och gödselslag. Urvalsundersökning, se fotnoter.  År 1998/1999 - 2024/2025",
-        "2026-06-18"
-      ],
-      "links": [
-        {
-          "text": "Tillförsel av gödselmedel (utom kväve) efter region, växtnäringsämne, grödgrupp och gödselslag. Urvalsundersökning, se fotnoter.  År 1998/1999 - 2024/2025",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/PKAnvGrGrpLanPO",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/PKAnvGrGrpLanPO"
-        }
-      ],
-      "table_headers": [],
-      "table_rows": []
-    },
-    {
-      "heading_path": [
-        {
-          "text": "Gödselmedel och odlingsåtgärder i jordbruket",
-          "level": 1,
-          "anchor": "h1"
-        },
-        {
-          "text": "Tabeller i Statistikdatabasen",
-          "level": 2,
-          "anchor": "_TabelleriStatistikdatabasen"
-        }
-      ],
-      "paragraphs": [
-        "Tillförsel av gödselmedel (utom kväve), ton, efter växtnäringsämne och gröda. Urvalsundersökning, se fotnoter.  År 1998/1999 - 2024/2025",
-        "2026-06-18"
-      ],
-      "links": [
-        {
-          "text": "Tillförsel av gödselmedel (utom kväve), ton, efter växtnäringsämne och gröda. Urvalsundersökning, se fotnoter.  År 1998/1999 - 2024/2025",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/PKTonGrRiket",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/PKTonGrRiket"
-        }
-      ],
-      "table_headers": [],
-      "table_rows": []
-    },
-    {
-      "heading_path": [
-        {
-          "text": "Gödselmedel och odlingsåtgärder i jordbruket",
-          "level": 1,
-          "anchor": "h1"
-        },
-        {
-          "text": "Tabeller i Statistikdatabasen",
-          "level": 2,
-          "anchor": "_TabelleriStatistikdatabasen"
-        }
-      ],
-      "paragraphs": [
-        "Tillförsel av svavel från mineralgödsel efter region och grödgrupp. Urvalsundersökning, se fotnoter.  År 1998/1999",
-        "2001-02-06"
-      ],
-      "links": [
-        {
-          "text": "Tillförsel av svavel från mineralgödsel efter region och grödgrupp. Urvalsundersökning, se fotnoter.  År 1998/1999",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SAnvGrGrpLanPO",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SAnvGrGrpLanPO"
-        }
-      ],
-      "table_headers": [],
-      "table_rows": []
-    },
-    {
-      "heading_path": [
-        {
-          "text": "Gödselmedel och odlingsåtgärder i jordbruket",
-          "level": 1,
-          "anchor": "h1"
-        },
-        {
-          "text": "Tabeller i Statistikdatabasen",
-          "level": 2,
-          "anchor": "_TabelleriStatistikdatabasen"
-        }
-      ],
-      "paragraphs": [
-        "Tillförsel av gödselmedel (utom kväve), ton, efter region, växtnäringsämne och grödgrupp. Urvalsundersökning, se fotnoter.  År 1998/1999 - 2024/2025",
-        "2026-06-18"
-      ],
-      "links": [
-        {
-          "text": "Tillförsel av gödselmedel (utom kväve), ton, efter region, växtnäringsämne och grödgrupp. Urvalsundersökning, se fotnoter.  År 1998/1999 - 2024/2025",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/PKTonGrGrpLanPO",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/PKTonGrGrpLanPO"
         }
       ],
       "table_headers": [],
@@ -549,6 +325,141 @@
           "anchor": "h1"
         },
         {
+          "text": "Tabeller i Statistikdatabasen",
+          "level": 2,
+          "anchor": "_TabelleriStatistikdatabasen"
+        }
+      ],
+      "paragraphs": [
+        "Tillförsel av gödselmedel (utom kväve) efter region, växtnäringsämne, grödgrupp och gödselslag. Urvalsundersökning, se fotnoter.  År 1998/1999 - 2024/2025",
+        "2026-06-18"
+      ],
+      "links": [
+        {
+          "text": "Tillförsel av gödselmedel (utom kväve) efter region, växtnäringsämne, grödgrupp och gödselslag. Urvalsundersökning, se fotnoter.  År 1998/1999 - 2024/2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/PKAnvGrGrpLanPO",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/PKAnvGrGrpLanPO"
+        }
+      ],
+      "table_headers": [],
+      "table_rows": []
+    },
+    {
+      "heading_path": [
+        {
+          "text": "Gödselmedel och odlingsåtgärder i jordbruket",
+          "level": 1,
+          "anchor": "h1"
+        },
+        {
+          "text": "Tabeller i Statistikdatabasen",
+          "level": 2,
+          "anchor": "_TabelleriStatistikdatabasen"
+        }
+      ],
+      "paragraphs": [
+        "Tillförsel av gödselmedel (utom kväve) efter växtnäringsämne, gröda och gödselslag. Urvalsundersökning, se fotnoter.  År 1998/1999 - 2024/2025",
+        "2026-06-18"
+      ],
+      "links": [
+        {
+          "text": "Tillförsel av gödselmedel (utom kväve) efter växtnäringsämne, gröda och gödselslag. Urvalsundersökning, se fotnoter.  År 1998/1999 - 2024/2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/PKAnvGrRiket",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/PKAnvGrRiket"
+        }
+      ],
+      "table_headers": [],
+      "table_rows": []
+    },
+    {
+      "heading_path": [
+        {
+          "text": "Gödselmedel och odlingsåtgärder i jordbruket",
+          "level": 1,
+          "anchor": "h1"
+        },
+        {
+          "text": "Tabeller i Statistikdatabasen",
+          "level": 2,
+          "anchor": "_TabelleriStatistikdatabasen"
+        }
+      ],
+      "paragraphs": [
+        "Tillförsel av gödselmedel (utom kväve), ton, efter region, växtnäringsämne och grödgrupp. Urvalsundersökning, se fotnoter.  År 1998/1999 - 2024/2025",
+        "2026-06-18"
+      ],
+      "links": [
+        {
+          "text": "Tillförsel av gödselmedel (utom kväve), ton, efter region, växtnäringsämne och grödgrupp. Urvalsundersökning, se fotnoter.  År 1998/1999 - 2024/2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/PKTonGrGrpLanPO",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/PKTonGrGrpLanPO"
+        }
+      ],
+      "table_headers": [],
+      "table_rows": []
+    },
+    {
+      "heading_path": [
+        {
+          "text": "Gödselmedel och odlingsåtgärder i jordbruket",
+          "level": 1,
+          "anchor": "h1"
+        },
+        {
+          "text": "Tabeller i Statistikdatabasen",
+          "level": 2,
+          "anchor": "_TabelleriStatistikdatabasen"
+        }
+      ],
+      "paragraphs": [
+        "Tillförsel av gödselmedel (utom kväve), ton, efter växtnäringsämne och gröda. Urvalsundersökning, se fotnoter.  År 1998/1999 - 2024/2025",
+        "2026-06-18"
+      ],
+      "links": [
+        {
+          "text": "Tillförsel av gödselmedel (utom kväve), ton, efter växtnäringsämne och gröda. Urvalsundersökning, se fotnoter.  År 1998/1999 - 2024/2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/PKTonGrRiket",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/PKTonGrRiket"
+        }
+      ],
+      "table_headers": [],
+      "table_rows": []
+    },
+    {
+      "heading_path": [
+        {
+          "text": "Gödselmedel och odlingsåtgärder i jordbruket",
+          "level": 1,
+          "anchor": "h1"
+        },
+        {
+          "text": "Tabeller i Statistikdatabasen",
+          "level": 2,
+          "anchor": "_TabelleriStatistikdatabasen"
+        }
+      ],
+      "paragraphs": [
+        "Tillförsel av svavel från mineralgödsel efter region och grödgrupp. Urvalsundersökning, se fotnoter.  År 1998/1999",
+        "2001-02-06"
+      ],
+      "links": [
+        {
+          "text": "Tillförsel av svavel från mineralgödsel efter region och grödgrupp. Urvalsundersökning, se fotnoter.  År 1998/1999",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SAnvGrGrpLanPO",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SAnvGrGrpLanPO"
+        }
+      ],
+      "table_headers": [],
+      "table_rows": []
+    },
+    {
+      "heading_path": [
+        {
+          "text": "Gödselmedel och odlingsåtgärder i jordbruket",
+          "level": 1,
+          "anchor": "h1"
+        },
+        {
           "text": "Publikationer",
           "level": 2,
           "anchor": "_Publikationer"
@@ -557,59 +468,64 @@
       "paragraphs": [],
       "links": [
         {
+          "text": "Odlingsåtgärder i jordbruket 2025. Träda, slåttervall, förfrukter, jordbearbetning, fång- och mellangrödor samt spridning av kalk på åkermark",
+          "href": "/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/publikationer/odlingsatgarder-i-jordbruket-2025.-trada-slattervall-forfrukter-jordbearbetning-fang--och-mellangrodor-samt-spridning-av-kalk-pa-akermark",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/publikationer/odlingsatgarder-i-jordbruket-2025.-trada-slattervall-forfrukter-jordbearbetning-fang--och-mellangrodor-samt-spridning-av-kalk-pa-akermark"
+        },
+        {
           "text": "Gödselmedel i jordbruket 2024/25. Mineral- och stallgödsel till olika grödor samt hantering och lagring av stallgödsel",
-          "href": "/publikation/62408",
-          "url": "https://www.scb.se/publikation/62408"
+          "href": "/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/publikationer/godselmedel-i-jordbruket-202425.-mineral--och-stallgodsel-till-olika-grodor-samt-hantering-och-lagring-av-stallgodsel-",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/publikationer/godselmedel-i-jordbruket-202425.-mineral--och-stallgodsel-till-olika-grodor-samt-hantering-och-lagring-av-stallgodsel-"
         },
         {
           "text": "Odlingsåtgärder i jordbruket 2024. Hantering och användning av halm och blast",
-          "href": "/publikation/58140",
-          "url": "https://www.scb.se/publikation/58140"
+          "href": "/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/publikationer/odlingsatgarder-i-jordbruket-2024.-hantering-och-anvandning-av-halm-och-blast",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/publikationer/odlingsatgarder-i-jordbruket-2024.-hantering-och-anvandning-av-halm-och-blast"
         },
         {
           "text": "Odlingsåtgärder i jordbruket 2022. Träda, slåttervall, förfrukter, jordbearbetning, fånggrödor samt spridning av kalk på åkermark",
-          "href": "/publikation/50726",
-          "url": "https://www.scb.se/publikation/50726"
+          "href": "/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/publikationer/odlingsatgarder-i-jordbruket-2022.-trada-slattervall-forfrukter-jordbearbetning-fanggrodor-samt-spridning-av-kalk-pa-akermark",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/publikationer/odlingsatgarder-i-jordbruket-2022.-trada-slattervall-forfrukter-jordbearbetning-fanggrodor-samt-spridning-av-kalk-pa-akermark"
         },
         {
           "text": "Gödselmedel i jordbruket 2021/22. Mineral- och stallgödsel till olika grödor samt hantering och lagring av stallgödsel",
-          "href": "/publikation/50722",
-          "url": "https://www.scb.se/publikation/50722"
+          "href": "/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/publikationer/godselmedel-i-jordbruket-202122.-mineral-och-stallgodsel-till-olika-grodor-samt-hantering-och-lagring-av-stallgodsel",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/publikationer/godselmedel-i-jordbruket-202122.-mineral-och-stallgodsel-till-olika-grodor-samt-hantering-och-lagring-av-stallgodsel"
         },
         {
           "text": "Odlingsåtgärder i jordbruket 2019. Träda, slåttervall, jordbearbetning, fånggrödor samt spridning av kalk på åkermark",
-          "href": "/publikation/40094",
-          "url": "https://www.scb.se/publikation/40094"
+          "href": "/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/publikationer/odlingsatgarder-i-jordbruket-2019.-trada-slattervall-jordbearbetning-fanggrodor-samt-spridning-av-kalk-pa-akermark",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/publikationer/odlingsatgarder-i-jordbruket-2019.-trada-slattervall-jordbearbetning-fanggrodor-samt-spridning-av-kalk-pa-akermark"
         },
         {
           "text": "Gödselmedel i jordbruket 2018/19. Mineral- och stallgödsel till olika grödor samt hantering och lagring av stallgödsel",
-          "href": "/publikation/40085",
-          "url": "https://www.scb.se/publikation/40085"
+          "href": "/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/publikationer/godselmedel-i-jordbruket-201819.-mineral--och-stallgodsel-till-olika-grodor-samt-hantering-och-lagring-av-stallgodsel",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/publikationer/godselmedel-i-jordbruket-201819.-mineral--och-stallgodsel-till-olika-grodor-samt-hantering-och-lagring-av-stallgodsel"
         },
         {
           "text": "Odlingsåtgärder i jordbruket 2016. Träda, slåttervall, vårkorn, havre, höstspannmål samt spridning av kalk på åkermark",
-          "href": "/publikation/30983",
-          "url": "https://www.scb.se/publikation/30983"
+          "href": "/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/publikationer/odlingsatgarder-i-jordbruket-2016.-trada-slattervall-jordbearbetning-fanggrodor-samt-spridning-av-kalk-pa-akermark",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/publikationer/odlingsatgarder-i-jordbruket-2016.-trada-slattervall-jordbearbetning-fanggrodor-samt-spridning-av-kalk-pa-akermark"
         },
         {
           "text": "Gödselmedel i jordbruket 2015/16. Mineral- och stallgödsel till olika grödor samt hantering och lagring av stallgödsel",
-          "href": "/publikation/30978",
-          "url": "https://www.scb.se/publikation/30978"
+          "href": "/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/publikationer/godselmedel-i-jordbruket-201516.-mineral--och-stallgodsel-till-olika-grodor-samt-hantering-och-lagring-av-stallgodsel",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/publikationer/godselmedel-i-jordbruket-201516.-mineral--och-stallgodsel-till-olika-grodor-samt-hantering-och-lagring-av-stallgodsel"
         },
         {
           "text": "Odlingsåtgärder i jordbruket 2014. Träda, slåttervall, vårkorn, havre, höstspannmål samt spridning av kalk på åkermark",
-          "href": "/publikation/24781",
-          "url": "https://www.scb.se/publikation/24781"
+          "href": "/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/publikationer/odlingsatgarder-i-jordbruket-2014.-trada-slattervall-varkorn-havre-hostspannmal-samt-spridning-av-kalk-pa-akermark",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/publikationer/odlingsatgarder-i-jordbruket-2014.-trada-slattervall-varkorn-havre-hostspannmal-samt-spridning-av-kalk-pa-akermark"
         },
         {
           "text": "Gödselmedel i jordbruket 2012/13. Mineral- och stallgödsel till olika grödor samt hantering och lagring av stallgödsel",
-          "href": "/publikation/22603",
-          "url": "https://www.scb.se/publikation/22603"
+          "href": "/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/publikationer/godselmedel-i-jordbruket-201213.-mineral--och-stallgodsel-till-olika-grodor-samt-hantering-och-lagring-av-stallgodsel",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/publikationer/godselmedel-i-jordbruket-201213.-mineral--och-stallgodsel-till-olika-grodor-samt-hantering-och-lagring-av-stallgodsel"
         },
         {
           "text": "Odlingsåtgärder i jordbruket 2012. Träda, slåttervall, vårkorn, höstspannmål samt användning av halm och blast",
-          "href": "/publikation/19887",
-          "url": "https://www.scb.se/publikation/19887"
+          "href": "/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/publikationer/odlingsatgarder-i-jordbruket-2012.-trada-slattervall-varkorn-hostspannmal-samt-anvandning-av-halm-och-blast",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/miljo/vaxtnaring-och-odlingsatgarder/godselmedel-och-odlingsatgarder-i-jordbruket/pong/publikationer/odlingsatgarder-i-jordbruket-2012.-trada-slattervall-varkorn-hostspannmal-samt-anvandning-av-halm-och-blast"
         }
       ],
       "table_headers": [
@@ -622,6 +538,11 @@
           "Titel",
           "",
           "Datum"
+        ],
+        [
+          "Odlingsåtgärder i jordbruket 2025. Träda, slåttervall, förfrukter, jordbearbetning, fång- och mellangrödor samt spridning av kalk på åkermark",
+          "",
+          "2026-11-26"
         ],
         [
           "Gödselmedel i jordbruket 2024/25. Mineral- och stallgödsel till olika grödor samt hantering och lagring av stallgödsel",
@@ -868,6 +789,7 @@
         }
       ],
       "paragraphs": [
+        "2025 (pdf)",
         "2024 (pdf)",
         "2022 (pdf)",
         "2019 (pdf)",
@@ -879,6 +801,11 @@
         "2006 (pdf)"
       ],
       "links": [
+        {
+          "text": "2025 (pdf)",
+          "href": "/contentassets/522f034797674a488e3b0d9d64bd9715/mi1001_kd_2025_261126_ver1.pdf",
+          "url": "https://www.scb.se/contentassets/522f034797674a488e3b0d9d64bd9715/mi1001_kd_2025_261126_ver1.pdf"
+        },
         {
           "text": "2024 (pdf)",
           "href": "/contentassets/522f034797674a488e3b0d9d64bd9715/mi1001_kd_2024_yar_251016.pdf",
@@ -961,8 +888,8 @@
       "links": [
         {
           "text": "2025 (pdf)",
-          "href": "/contentassets/522f034797674a488e3b0d9d64bd9715/mi1001_staf_2025_yar_20260618_ver1.pdf",
-          "url": "https://www.scb.se/contentassets/522f034797674a488e3b0d9d64bd9715/mi1001_staf_2025_yar_20260618_ver1.pdf"
+          "href": "/contentassets/522f034797674a488e3b0d9d64bd9715/mi1001_staf_2025_yar_20261126_ver2.pdf",
+          "url": "https://www.scb.se/contentassets/522f034797674a488e3b0d9d64bd9715/mi1001_staf_2025_yar_20261126_ver2.pdf"
         },
         {
           "text": "2024 (pdf)",

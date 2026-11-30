@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/OE0108",
     "response_url": "https://www.scb.se/OE0108",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/offentligt-agda-foretag/",
-    "fetched_at": "2026-11-23T03:31:50.841702Z",
+    "fetched_at": "2026-11-30T03:34:13.590210Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "e7b1f1c0ca06994ea67fcc2911c00c566b6e686fbcd83894536ede93a5e6a754",
+    "content_sha256": "cf8d73e10a01170dd2ef8d901f0dd4fbe80d1d19b381290e59de190d1167fdb9",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/oe0108",
   "summary": "Statistiken innehåller uppgifter om omfattning, verksamhet och ekonomi för de företag som ägs av stat, regioner och kommuner. Variabler är bland annat antal företag och antal anställda, skulder och eget kapital, nettoomsättning, tillgångar, avkastning och soliditet.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-11-27",
-  "next_publication_date": "2026-11-27",
+  "next_publication_text": "Nästa publicering: 2027-12-01",
+  "next_publication_date": "2027-12-01",
   "responsible_agency": null,
   "notices": [],
   "tags": [],
@@ -36,12 +36,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-11-27",
+        "Nästa publicering: 2027-12-01",
         "Statistiken innehåller uppgifter om omfattning, verksamhet och ekonomi för de företag som ägs av stat, regioner och kommuner. Variabler är bland annat antal företag och antal anställda, skulder och eget kapital, nettoomsättning, tillgångar, avkastning och soliditet."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-11-27",
+          "text": "Nästa publicering: 2027-12-01",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=OE0108&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=OE0108&period=Forward1Year"
         }
@@ -63,14 +63,14 @@
         }
       ],
       "paragraphs": [
-        "2025-12-02",
-        "Resultatet för regionägda företagen förbättrades under 2024 jämfört med 2023. Det är transportbranschen som främst visar ett förbättrat resultat tack vare att resandet återgår till normala nivåer."
+        "2026-11-27",
+        "Resultatet för både kommun- och regionägda företag förbättrades under 2025 jämfört med året innan. För kommunägda företag förbättrades resultatet mest inom fastighetsbranschen och för regionägda företag inom transportbranschen."
       ],
       "links": [
         {
-          "text": "Förbättrat resultat för regionägda företagen",
-          "href": "/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/offentligt-agda-foretag/pong/statistiknyhet/offentligt-agda-foretag-2024/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/offentligt-agda-foretag/pong/statistiknyhet/offentligt-agda-foretag-2024/"
+          "text": "Förbättrat resultat för kommunala företag",
+          "href": "/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/offentligt-agda-foretag/pong/statistiknyhet/offentligt-agda-foretag-2025/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/finanser-for-den-kommunala-sektorn/offentligt-agda-foretag/pong/statistiknyhet/offentligt-agda-foretag-2025/"
         },
         {
           "text": "Alla statistiknyheter för denna statistik",
@@ -123,235 +123,124 @@
           "anchor": "_TabelleriStatistikdatabasen"
         }
       ],
-      "paragraphs": [
-        "Antal företag efter ägarandel och beräknat årsresultat efter kommun. År 2015 - 2024",
-        "2025-12-02"
-      ],
+      "paragraphs": [],
       "links": [
         {
-          "text": "Antal företag efter ägarandel och beräknat årsresultat efter kommun. År 2015 - 2024",
+          "text": "Offentligt ägda företag",
+          "href": "Javascript:void(0)",
+          "url": "Javascript:void(0)"
+        }
+      ],
+      "table_headers": [],
+      "table_rows": []
+    },
+    {
+      "heading_path": [
+        {
+          "text": "Offentligt ägda företag",
+          "level": 1,
+          "anchor": "h1"
+        },
+        {
+          "text": "Tabeller i Statistikdatabasen",
+          "level": 2,
+          "anchor": "_TabelleriStatistikdatabasen"
+        }
+      ],
+      "paragraphs": [],
+      "links": [
+        {
+          "text": "Antal företag efter ägarandel och beräknat årsresultat efter kommun. År 2015 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KomFtgK100",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KomFtgK100"
-        }
-      ],
-      "table_headers": [],
-      "table_rows": []
-    },
-    {
-      "heading_path": [
-        {
-          "text": "Offentligt ägda företag",
-          "level": 1,
-          "anchor": "h1"
         },
         {
-          "text": "Tabeller i Statistikdatabasen",
-          "level": 2,
-          "anchor": "_TabelleriStatistikdatabasen"
-        }
-      ],
-      "paragraphs": [
-        "Kommunägda företag efter kommungrupp och sektor. År 2015 - 2024",
-        "2025-12-02"
-      ],
-      "links": [
-        {
-          "text": "Kommunägda företag efter kommungrupp och sektor. År 2015 - 2024",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KomFtgKg",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KomFtgKg"
-        }
-      ],
-      "table_headers": [],
-      "table_rows": []
-    },
-    {
-      "heading_path": [
-        {
-          "text": "Offentligt ägda företag",
-          "level": 1,
-          "anchor": "h1"
+          "text": "Kommunägda företag efter kommungrupp och sektor.  År 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KomFtgKgN",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KomFtgKgN"
         },
         {
-          "text": "Tabeller i Statistikdatabasen",
-          "level": 2,
-          "anchor": "_TabelleriStatistikdatabasen"
-        }
-      ],
-      "paragraphs": [
-        "Offentligt ägda företag efter sektor, ägarkategori och juridisk form. År 2015 - 2024",
-        "2025-12-02"
-      ],
-      "links": [
-        {
-          "text": "Offentligt ägda företag efter sektor, ägarkategori och juridisk form. År 2015 - 2024",
+          "text": "Offentligt ägda företag efter sektor, ägarkategori och juridisk form. År 2015 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffFtg",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffFtg"
-        }
-      ],
-      "table_headers": [],
-      "table_rows": []
-    },
-    {
-      "heading_path": [
-        {
-          "text": "Offentligt ägda företag",
-          "level": 1,
-          "anchor": "h1"
         },
         {
-          "text": "Tabeller i Statistikdatabasen",
-          "level": 2,
-          "anchor": "_TabelleriStatistikdatabasen"
-        }
-      ],
-      "paragraphs": [
-        "Regionägda företag efter län och sektor. År 2015 - 2024",
-        "2025-12-02"
-      ],
-      "links": [
+          "text": "Offentligt ägda företag samt ekonomiska mått efter sektor, ägarkategori och näringsgren SNI 2025. År 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffEkoMotSektSNI2025",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffEkoMotSektSNI2025"
+        },
         {
-          "text": "Regionägda företag efter län och sektor. År 2015 - 2024",
+          "text": "Regionägda företag efter län och sektor. År 2015 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LtFtgL",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LtFtgL"
-        }
-      ],
-      "table_headers": [],
-      "table_rows": []
-    },
-    {
-      "heading_path": [
-        {
-          "text": "Offentligt ägda företag",
-          "level": 1,
-          "anchor": "h1"
         },
         {
-          "text": "Tabeller i Statistikdatabasen",
-          "level": 2,
-          "anchor": "_TabelleriStatistikdatabasen"
-        }
-      ],
-      "paragraphs": [
-        "Uppgifter för kommunägda företag efter region. År 2015 - 2024",
-        "2025-12-02"
-      ],
-      "links": [
+          "text": "Resultaträkning för offentligt ägda företag efter sektor, ägarkategori och näringsgren SNI 2025. År 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffResultSektSNI2025",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffResultSektSNI2025"
+        },
         {
-          "text": "Uppgifter för kommunägda företag efter region. År 2015 - 2024",
+          "text": "Skulder och eget kapital i offentligt ägda företag efter sektor, ägarkategori och näringsgren SNI 2025. År 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffSkuldSektSNI2025",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffSkuldSektSNI2025"
+        },
+        {
+          "text": "Tillgångar i offentligt ägda företag efter sektor, ägarkategori och näringsgren SNI 2025. År 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffTillgSektSNI2025",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffTillgSektSNI2025"
+        },
+        {
+          "text": "Uppgifter för kommunägda företag efter region. År 2015 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KomFtgK",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KomFtgK"
         }
       ],
-      "table_headers": [],
-      "table_rows": []
-    },
-    {
-      "heading_path": [
-        {
-          "text": "Offentligt ägda företag",
-          "level": 1,
-          "anchor": "h1"
-        },
-        {
-          "text": "Tabeller i Statistikdatabasen",
-          "level": 2,
-          "anchor": "_TabelleriStatistikdatabasen"
-        }
+      "table_headers": [
+        "Namn",
+        "Datum"
       ],
-      "paragraphs": [
-        "Offentligt ägda företag samt ekonomiska mått efter sektor, ägarkategori och näringsgren SNI 2007. År 2015 - 2024",
-        "2025-12-02"
-      ],
-      "links": [
-        {
-          "text": "Offentligt ägda företag samt ekonomiska mått efter sektor, ägarkategori och näringsgren SNI 2007. År 2015 - 2024",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffEkoMottSektor",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffEkoMottSektor"
-        }
-      ],
-      "table_headers": [],
-      "table_rows": []
-    },
-    {
-      "heading_path": [
-        {
-          "text": "Offentligt ägda företag",
-          "level": 1,
-          "anchor": "h1"
-        },
-        {
-          "text": "Tabeller i Statistikdatabasen",
-          "level": 2,
-          "anchor": "_TabelleriStatistikdatabasen"
-        }
-      ],
-      "paragraphs": [
-        "Resultaträkning för offentligt ägda företag efter sektor, ägarkategori och näringsgren SNI 2007. År 2015 - 2024",
-        "2025-12-02"
-      ],
-      "links": [
-        {
-          "text": "Resultaträkning för offentligt ägda företag efter sektor, ägarkategori och näringsgren SNI 2007. År 2015 - 2024",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffResultSektor",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffResultSektor"
-        }
-      ],
-      "table_headers": [],
-      "table_rows": []
-    },
-    {
-      "heading_path": [
-        {
-          "text": "Offentligt ägda företag",
-          "level": 1,
-          "anchor": "h1"
-        },
-        {
-          "text": "Tabeller i Statistikdatabasen",
-          "level": 2,
-          "anchor": "_TabelleriStatistikdatabasen"
-        }
-      ],
-      "paragraphs": [
-        "Skulder och eget kapital i offentligt ägda företag efter sektor, ägarkategori och näringsgren SNI 2007. År 2015 - 2024",
-        "2025-12-02"
-      ],
-      "links": [
-        {
-          "text": "Skulder och eget kapital i offentligt ägda företag efter sektor, ägarkategori och näringsgren SNI 2007. År 2015 - 2024",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffSkulderSektor",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffSkulderSektor"
-        }
-      ],
-      "table_headers": [],
-      "table_rows": []
-    },
-    {
-      "heading_path": [
-        {
-          "text": "Offentligt ägda företag",
-          "level": 1,
-          "anchor": "h1"
-        },
-        {
-          "text": "Tabeller i Statistikdatabasen",
-          "level": 2,
-          "anchor": "_TabelleriStatistikdatabasen"
-        }
-      ],
-      "paragraphs": [
-        "Tillgångar i offentligt ägda företag efter sektor, ägarkategori och näringsgren SNI 2007. År 2015 - 2024",
-        "2025-12-02"
-      ],
-      "links": [
-        {
-          "text": "Tillgångar i offentligt ägda företag efter sektor, ägarkategori och näringsgren SNI 2007. År 2015 - 2024",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffTillgSektor",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffTillgSektor"
-        }
-      ],
-      "table_headers": [],
-      "table_rows": []
+      "table_rows": [
+        [
+          "Namn",
+          "Datum"
+        ],
+        [
+          "Antal företag efter ägarandel och beräknat årsresultat efter kommun. År 2015 - 2025",
+          "2026-11-27"
+        ],
+        [
+          "Kommunägda företag efter kommungrupp och sektor.  År 2025",
+          "2026-11-27"
+        ],
+        [
+          "Offentligt ägda företag efter sektor, ägarkategori och juridisk form. År 2015 - 2025",
+          "2026-11-27"
+        ],
+        [
+          "Offentligt ägda företag samt ekonomiska mått efter sektor, ägarkategori och näringsgren SNI 2025. År 2025",
+          "2026-11-27"
+        ],
+        [
+          "Regionägda företag efter län och sektor. År 2015 - 2025",
+          "2026-11-27"
+        ],
+        [
+          "Resultaträkning för offentligt ägda företag efter sektor, ägarkategori och näringsgren SNI 2025. År 2025",
+          "2026-11-27"
+        ],
+        [
+          "Skulder och eget kapital i offentligt ägda företag efter sektor, ägarkategori och näringsgren SNI 2025. År 2025",
+          "2026-11-27"
+        ],
+        [
+          "Tillgångar i offentligt ägda företag efter sektor, ägarkategori och näringsgren SNI 2025. År 2025",
+          "2026-11-27"
+        ],
+        [
+          "Uppgifter för kommunägda företag efter region. År 2015 - 2025",
+          "2026-11-27"
+        ]
+      ]
     },
     {
       "heading_path": [
@@ -393,6 +282,11 @@
       "paragraphs": [],
       "links": [
         {
+          "text": "Kommunägda företag efter kommungrupp och sektor. År 2015 - 2024",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KomFtgKg",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KomFtgKg"
+        },
+        {
           "text": "Kommunägda företag samt ekonomiska mått efter bransch. År 1994 - 2007",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KomFtg",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KomFtg"
@@ -403,9 +297,19 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffEkoMott"
         },
         {
+          "text": "Offentligt ägda företag samt ekonomiska mått efter sektor, ägarkategori och näringsgren SNI 2007. År 2015 - 2024",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffEkoMottSektor",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffEkoMottSektor"
+        },
+        {
           "text": "Resultaträkning för offentligt ägda företag efter ägarkategori och näringsgren SNI 2007. År 2008 - 2014",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffResult",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffResult"
+        },
+        {
+          "text": "Resultaträkning för offentligt ägda företag efter sektor, ägarkategori och näringsgren SNI 2007. År 2015 - 2024",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffResultSektor",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffResultSektor"
         },
         {
           "text": "Skulder och eget kapital i offentligt ägda företag efter ägarkategori och näringsgren SNI 2007. År 2008 - 2014",
@@ -413,9 +317,19 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffSkulder"
         },
         {
+          "text": "Skulder och eget kapital i offentligt ägda företag efter sektor, ägarkategori och näringsgren SNI 2007. År 2015 - 2024",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffSkulderSektor",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffSkulderSektor"
+        },
+        {
           "text": "Tillgångar i offentligt ägda företag efter ägarkategori och näringsgren SNI 2007. År 2008 - 2014",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffTillg",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffTillg"
+        },
+        {
+          "text": "Tillgångar i offentligt ägda företag efter sektor, ägarkategori och näringsgren SNI 2007. År 2015 - 2024",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffTillgSektor",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OffTillgSektor"
         }
       ],
       "table_headers": [
@@ -428,6 +342,10 @@
           "Datum"
         ],
         [
+          "Kommunägda företag efter kommungrupp och sektor. År 2015 - 2024",
+          "2025-12-02"
+        ],
+        [
           "Kommunägda företag samt ekonomiska mått efter bransch. År 1994 - 2007",
           "2008-12-01"
         ],
@@ -436,16 +354,32 @@
           "2024-04-22"
         ],
         [
+          "Offentligt ägda företag samt ekonomiska mått efter sektor, ägarkategori och näringsgren SNI 2007. År 2015 - 2024",
+          "2025-12-02"
+        ],
+        [
           "Resultaträkning för offentligt ägda företag efter ägarkategori och näringsgren SNI 2007. År 2008 - 2014",
           "2015-12-03"
+        ],
+        [
+          "Resultaträkning för offentligt ägda företag efter sektor, ägarkategori och näringsgren SNI 2007. År 2015 - 2024",
+          "2025-12-02"
         ],
         [
           "Skulder och eget kapital i offentligt ägda företag efter ägarkategori och näringsgren SNI 2007. År 2008 - 2014",
           "2015-12-03"
         ],
         [
+          "Skulder och eget kapital i offentligt ägda företag efter sektor, ägarkategori och näringsgren SNI 2007. År 2015 - 2024",
+          "2025-12-02"
+        ],
+        [
           "Tillgångar i offentligt ägda företag efter ägarkategori och näringsgren SNI 2007. År 2008 - 2014",
           "2015-12-03"
+        ],
+        [
+          "Tillgångar i offentligt ägda företag efter sektor, ägarkategori och näringsgren SNI 2007. År 2015 - 2024",
+          "2025-12-02"
         ]
       ]
     },
@@ -512,6 +446,7 @@
         }
       ],
       "paragraphs": [
+        "2025 (pdf)",
         "2024 (pdf)",
         "2023 (pdf)",
         "2022 (pdf)",
@@ -541,6 +476,11 @@
         "1998 (pdf)"
       ],
       "links": [
+        {
+          "text": "2025 (pdf)",
+          "href": "/contentassets/30d7d468746f4ab6ac45fdfb6a646fc9/oe0108_kd_2025_261127.pdf",
+          "url": "https://www.scb.se/contentassets/30d7d468746f4ab6ac45fdfb6a646fc9/oe0108_kd_2025_261127.pdf"
+        },
         {
           "text": "2024 (pdf)",
           "href": "/contentassets/30d7d468746f4ab6ac45fdfb6a646fc9/oe0108_kd_2024.pdf",
@@ -699,6 +639,7 @@
         }
       ],
       "paragraphs": [
+        "2025 (pdf)",
         "2024 (pdf)",
         "2023 (pdf)",
         "2022 (pdf)",
@@ -721,6 +662,11 @@
         "2002 (pdf)"
       ],
       "links": [
+        {
+          "text": "2025 (pdf)",
+          "href": "/contentassets/30d7d468746f4ab6ac45fdfb6a646fc9/oe0108_staf_2025_261127.pdf",
+          "url": "https://www.scb.se/contentassets/30d7d468746f4ab6ac45fdfb6a646fc9/oe0108_staf_2025_261127.pdf"
+        },
         {
           "text": "2024 (pdf)",
           "href": "/contentassets/30d7d468746f4ab6ac45fdfb6a646fc9/oe0108_staf_2024.pdf",

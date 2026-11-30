@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/AM0301",
     "response_url": "https://www.scb.se/AM0301",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/arbetsmarknad/loner-och-arbetskostnader/arbetskostnadsindex-for-arbetare-och-tjansteman-inom-privat-sektor-aki/",
-    "fetched_at": "2026-11-23T03:29:10.851184Z",
+    "fetched_at": "2026-11-30T03:31:17.468860Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "6567d970c3d5a3472f579214ac2e673f8652b583b3f0b62f91e6681f2316a144",
+    "content_sha256": "66aa9fb4f717ace25f4a652f1961274336bf0749ff883d24f48e4f8aee2c8fb1",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -228,14 +228,14 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Arbetskostnadsindex för tjänstemän, privat sektor (AKI) efter näringsgren SNI 2007. Månad 2008M01 - 2026M08",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AKITM07",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AKITM07"
-        },
-        {
           "text": "Arbetskostnadsindex för arbetare, privat sektor (AKI) efter näringsgren enligt SNI 2007. Månad 2008M01 - 2026M08",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AKIAM07",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AKIAM07"
+        },
+        {
+          "text": "Arbetskostnadsindex för tjänstemän, privat sektor (AKI) efter näringsgren SNI 2007. Månad 2008M01 - 2026M08",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AKITM07",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AKITM07"
         }
       ],
       "table_headers": [
@@ -248,11 +248,11 @@
           "Datum"
         ],
         [
-          "Arbetskostnadsindex för tjänstemän, privat sektor (AKI) efter näringsgren SNI 2007. Månad 2008M01 - 2026M08",
+          "Arbetskostnadsindex för arbetare, privat sektor (AKI) efter näringsgren enligt SNI 2007. Månad 2008M01 - 2026M08",
           "2026-10-29"
         ],
         [
-          "Arbetskostnadsindex för arbetare, privat sektor (AKI) efter näringsgren enligt SNI 2007. Månad 2008M01 - 2026M08",
+          "Arbetskostnadsindex för tjänstemän, privat sektor (AKI) efter näringsgren SNI 2007. Månad 2008M01 - 2026M08",
           "2026-10-29"
         ]
       ]

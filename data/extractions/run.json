@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "started_at": "2026-11-23T03:28:59.746219+00:00",
+  "started_at": "2026-11-30T03:31:02.997323+00:00",
   "sources": {
     "products": {
       "source": "products",
       "complete": false,
       "discovery_complete": true,
-      "discovered_count": 577,
+      "discovered_count": 578,
       "records": {
         "AA0003": {
           "status": "fresh",
@@ -903,6 +903,10 @@
         "JO2101": {
           "status": "retained",
           "error": "GET https://www.scb.se/JO2101: HTTP 404, 11530 bytes"
+        },
+        "JO2201": {
+          "status": "fresh",
+          "error": null
         },
         "JO9999": {
           "status": "failed",

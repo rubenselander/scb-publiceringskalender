@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/NV2001",
     "response_url": "https://www.scb.se/NV2001",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/naringsverksamhet-och-utrikeshandel/utrikeshandel/utrikeshandel-ovrigt/",
-    "fetched_at": "2026-11-23T03:31:48.515528Z",
+    "fetched_at": "2026-11-30T03:34:11.594644Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "30c48310a64e1640589f7b596421015f596b4c3cb0ad90282aee16b54a591fa7",
+    "content_sha256": "8e7ce0ecdf3d0c1232569d5e9bbb6416668b6dba27b3f539020a3251f1cf7c01",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/nv2001",
   "summary": "Statistiken som visas här är ett komplement till det som publiceras löpande om Sveriges utrikeshandel med varor och tjänster. Syftet är att ge en fördjupad bild av de underlag som tas fram och löpande publiceras om utrikeshandeln.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-11-27",
-  "next_publication_date": "2026-11-27",
+  "next_publication_text": "Nästa publicering: 2026-12-04",
+  "next_publication_date": "2026-12-04",
   "responsible_agency": null,
   "notices": [
     "TIC (Trade in goods by invoicing currency) visar Sveriges varuhandel med länder utanför EU, fördelad på faktureringsvalutor. Uppgifterna som används i TIC hämtas från de import- och exportdeklarationer som företagen lämnar till Tullverket. Statistiken publicerades för första gången den 21 oktober 2026, både i tabellform och som en statistiknyhet. Dessa finns att ta del av längre ner på sidan.  Statistiken kommer framöver att publiceras en gång per år under våren.",
@@ -43,12 +43,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-11-27",
+        "Nästa publicering: 2026-12-04",
         "Statistiken som visas här är ett komplement till det som publiceras löpande om Sveriges utrikeshandel med varor och tjänster. Syftet är att ge en fördjupad bild av de underlag som tas fram och löpande publiceras om utrikeshandeln."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-11-27",
+          "text": "Nästa publicering: 2026-12-04",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=NV2001&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=NV2001&period=Forward1Year"
         }
@@ -261,12 +261,12 @@
         }
       ],
       "paragraphs": [
-        "Varuexport till samtliga länder efter varugrupp KN 2,4,6,8-nivå och handelspartner, sekretessrensad, bortfallsjusterat under tröskeln mha VIES. Månad 2026M01 - 2026M08",
-        "2026-10-27"
+        "Varuexport till samtliga länder efter varugrupp KN 2,4,6,8-nivå och handelspartner, sekretessrensad, bortfallsjusterat under tröskeln mha VIES. Månad 2026M01 - 2026M09",
+        "2026-11-27"
       ],
       "links": [
         {
-          "text": "Varuexport till samtliga länder efter varugrupp KN 2,4,6,8-nivå och handelspartner, sekretessrensad, bortfallsjusterat under tröskeln mha VIES. Månad 2026M01 - 2026M08",
+          "text": "Varuexport till samtliga länder efter varugrupp KN 2,4,6,8-nivå och handelspartner, sekretessrensad, bortfallsjusterat under tröskeln mha VIES. Månad 2026M01 - 2026M09",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MDEExpTotalKNMan",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MDEExpTotalKNMan"
         }
@@ -288,12 +288,12 @@
         }
       ],
       "paragraphs": [
-        "Varuimport från samtliga länder efter varugrupp KN 2,4,6,8-nivå och handelspartner, sekretessrensad, bortfallsjusterat under tröskeln mha MDE. Månad 2026M01 - 2026M08",
-        "2026-10-27"
+        "Varuimport från samtliga länder efter varugrupp KN 2,4,6,8-nivå och handelspartner, sekretessrensad, bortfallsjusterat under tröskeln mha MDE. Månad 2026M01 - 2026M09",
+        "2026-11-27"
       ],
       "links": [
         {
-          "text": "Varuimport från samtliga länder efter varugrupp KN 2,4,6,8-nivå och handelspartner, sekretessrensad, bortfallsjusterat under tröskeln mha MDE. Månad 2026M01 - 2026M08",
+          "text": "Varuimport från samtliga länder efter varugrupp KN 2,4,6,8-nivå och handelspartner, sekretessrensad, bortfallsjusterat under tröskeln mha MDE. Månad 2026M01 - 2026M09",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MDEImpTotalKNMan",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MDEImpTotalKNMan"
         }

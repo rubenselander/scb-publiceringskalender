@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/NR0103",
     "response_url": "https://www.scb.se/NR0103",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/",
-    "fetched_at": "2026-11-23T03:31:29.606295Z",
+    "fetched_at": "2026-11-30T03:33:50.856533Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "8b0e19e02aa7e05ba2b3d4c68cc4cf71a553eb3a8a6dd31b920610c578b2bf2c",
+    "content_sha256": "ce1b310bec13aad57479583a42b1d8dbb327f8e8f2ca582a5ce64cad0e3b9c07",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,14 +21,11 @@
   "short_address": "https://www.scb.se/nr0103",
   "summary": "Nationalräkenskaperna (NR) är ett kontosystem som sammanfattar och beskriver vårt lands ekonomiska aktiviteter och utveckling. I nationalräkenskaperna beräknas bland annat bruttonationalprodukten (BNP), reala sektorräkenskaper och finansräkenskaper.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-11-27",
-  "next_publication_date": "2026-11-27",
+  "next_publication_text": "Nästa publicering: 2026-12-17",
+  "next_publication_date": "2026-12-17",
   "responsible_agency": null,
   "notices": [
-    "2026-10-09: Ett fel har korrigerats i tabellen Input-outputtabeller (bransch*bransch) 2021-2024 som publicerades den 25:e september och som berör branschfördelningen för 2024.",
-    "2026-09-10: Efter publiceringen den 28 augusti 2026, har vi upptäckt ett fel på ett växelkursindex rörande Danmark som används i beräkningen av svenskars löner i utlandet. En upprättning är planerad i samband med ordinarie publicering i november.  Preliminära uppgifter tyder på att de svenska lönerna i utlandet kommer att justeras upp med cirka 1 miljard kronor per kvartal från första kvartalet 2025 till och med andra kvartalet 2026.",
-    "2026-08-28 : I samband med ordinarie publicering av andra kvartalet den 28 augusti har vi korrigerat arbetsinsatsen för år och kvartal 2024. Detta görs för att rätta ett tidsseriebrott 2023/2024 som uppstod i majpubliceringen av den definitiva årsberäkningen avseende referensår 2024. Tidsseriebrottet uppstod till följd av att statistikprodukten Befolkningens Arbetsmarknadsstatus (BAS) ändrat sin definition av egenföretagare. Felet berör endast näringslivet och HIO men korrigeringen får effekt även på totalerna. Det är i huvudsak branscher med hög andel egenföretagare som berörs. Som en konsekvens av korrigeringen så har även arbetskostnader i näringslivet år och kvartal 2024 reviderats något.",
-    "Vid samma tidpunkt har vi korrigerat ett mindre fel avseende fördelningen av hushållens konsumtionsutgifter efter ändamål (COICOP) och varaktighet. Felet påverkar kvartalsserier för åren 2022-2024 men för årsvärden berörs endast år 2024. Hushållens totala konsumtionsutgifter påverkas inte av felet."
+    "2026-10-09: Ett fel har korrigerats i tabellen Input-outputtabeller (bransch*bransch) 2021-2024 som publicerades den 25:e september och som berör branschfördelningen för 2024."
   ],
   "tags": [],
   "sections": [
@@ -41,12 +38,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-11-27",
+        "Nästa publicering: 2026-12-17",
         "Nationalräkenskaperna (NR) är ett kontosystem som sammanfattar och beskriver vårt lands ekonomiska aktiviteter och utveckling. I nationalräkenskaperna beräknas bland annat bruttonationalprodukten (BNP), reala sektorräkenskaper och finansräkenskaper."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-11-27",
+          "text": "Nästa publicering: 2026-12-17",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=NR0103&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=NR0103&period=Forward1Year"
         }
@@ -63,10 +60,7 @@
         }
       ],
       "paragraphs": [
-        "2026-10-09: Ett fel har korrigerats i tabellen Input-outputtabeller (bransch*bransch) 2021-2024 som publicerades den 25:e september och som berör branschfördelningen för 2024.",
-        "2026-09-10: Efter publiceringen den 28 augusti 2026, har vi upptäckt ett fel på ett växelkursindex rörande Danmark som används i beräkningen av svenskars löner i utlandet. En upprättning är planerad i samband med ordinarie publicering i november.  Preliminära uppgifter tyder på att de svenska lönerna i utlandet kommer att justeras upp med cirka 1 miljard kronor per kvartal från första kvartalet 2025 till och med andra kvartalet 2026.",
-        "2026-08-28 : I samband med ordinarie publicering av andra kvartalet den 28 augusti har vi korrigerat arbetsinsatsen för år och kvartal 2024. Detta görs för att rätta ett tidsseriebrott 2023/2024 som uppstod i majpubliceringen av den definitiva årsberäkningen avseende referensår 2024. Tidsseriebrottet uppstod till följd av att statistikprodukten Befolkningens Arbetsmarknadsstatus (BAS) ändrat sin definition av egenföretagare. Felet berör endast näringslivet och HIO men korrigeringen får effekt även på totalerna. Det är i huvudsak branscher med hög andel egenföretagare som berörs. Som en konsekvens av korrigeringen så har även arbetskostnader i näringslivet år och kvartal 2024 reviderats något.",
-        "Vid samma tidpunkt har vi korrigerat ett mindre fel avseende fördelningen av hushållens konsumtionsutgifter efter ändamål (COICOP) och varaktighet. Felet påverkar kvartalsserier för åren 2022-2024 men för årsvärden berörs endast år 2024. Hushållens totala konsumtionsutgifter påverkas inte av felet."
+        "2026-10-09: Ett fel har korrigerats i tabellen Input-outputtabeller (bransch*bransch) 2021-2024 som publicerades den 25:e september och som berör branschfördelningen för 2024."
       ],
       "links": [],
       "table_headers": [],
@@ -87,8 +81,8 @@
       ],
       "paragraphs": [
         "BNP, volymförändring (säsongrensad)",
-        "1,6 %",
-        "Referenstid: kvartal 2 2026 jämfört med föregående period"
+        "0,5 %",
+        "Referenstid: kvartal 3 2026 jämfört med föregående period"
       ],
       "links": [],
       "table_headers": [],
@@ -109,7 +103,7 @@
       ],
       "paragraphs": [
         "Bruttonationalprodukt (BNP)",
-        "6 644 105",
+        "6 650 753",
         "miljoner kronor",
         "Referenstid:  2025"
       ],
@@ -132,7 +126,7 @@
       ],
       "paragraphs": [
         "Bruttonationalinkomst (BNI)",
-        "6 965 280",
+        "6 867 436",
         "miljoner kronor",
         "Referenstid:  2025"
       ],
@@ -155,8 +149,8 @@
       ],
       "paragraphs": [
         "BNP, volymförändring (kalenderkorrigerad)",
-        "3,3 %",
-        "Referenstid: kvartal 2 2026 jämfört med samma period föregående år"
+        "2,8 %",
+        "Referenstid: kvartal 3 2026 jämfört med samma period föregående år"
       ],
       "links": [],
       "table_headers": [],
@@ -177,7 +171,7 @@
       ],
       "paragraphs": [
         "Bruttonationalprodukt (BNP) per capita",
-        "622",
+        "623",
         "tusen kronor",
         "Referenstid:  2025"
       ],
@@ -200,7 +194,7 @@
       ],
       "paragraphs": [
         "Bruttonationalinkomst (BNI) per capita",
-        "653",
+        "643",
         "tusen kronor",
         "Referenstid:  2025"
       ],
@@ -222,14 +216,14 @@
         }
       ],
       "paragraphs": [
-        "2026-08-28",
-        "Sveriges BNP ökade med 1,6 procent under andra kvartalet, säsongrensat och jämfört med kvartalet innan. Tillväxten förklaras bland annat av uppgångar i fasta bruttoinvesteringar, export och hushållens konsumtionsutgifter medan lagerinvesteringar motverkade utvecklingen. Kalenderkorrigerat och jämfört med andra kvartalet 2025 ökade BNP med 3,3 procent."
+        "2026-11-27",
+        "Sveriges BNP ökade med 0,5 procent under tredje kvartalet, säsongrensat och jämfört med kvartalet innan. Tillväxten förklaras bland annat av uppgångar i hushållens konsumtionsutgifter medan nettoexporten höll tillbaka utvecklingen. Kalenderkorrigerat och jämfört med tredje kvartalet 2025 ökade BNP med 2,8 procent."
       ],
       "links": [
         {
-          "text": "BNP ökade andra kvartalet 2026",
-          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/statistiknyhet/nationalrakenskaper-2a-kvartalet-2026/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/statistiknyhet/nationalrakenskaper-2a-kvartalet-2026/"
+          "text": "BNP ökade tredje kvartalet 2026",
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/statistiknyhet/nationalrakenskaper-3e-kvartalet-2026/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/statistiknyhet/nationalrakenskaper-3e-kvartalet-2026/"
         },
         {
           "text": "Alla statistiknyheter för denna statistik",
@@ -309,19 +303,19 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "BNP kvartal 1993–2026:2",
+          "text": "BNP kvartal 1993–2026:3",
           "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/tabell-och-diagram/tabeller/bnp-kvartal/",
           "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/tabell-och-diagram/tabeller/bnp-kvartal/"
         },
         {
-          "text": "Revideringar, försörjningsbalans och arbetade timmar vid respektive publiceringstillfälle 1999–2026:2",
+          "text": "Revideringar, försörjningsbalans och arbetade timmar vid respektive publiceringstillfälle 1999–2026:2 (Uppdateras ej)",
           "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/tabell-och-diagram/tabeller/revideringar-forsorjningsbalans-och-arbetade-timmar-vid-respektive-publiceringstillfalle-199920262/",
           "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/tabell-och-diagram/tabeller/revideringar-forsorjningsbalans-och-arbetade-timmar-vid-respektive-publiceringstillfalle-199920262/"
         },
         {
-          "text": "Offentliga inkomster och utgifter uppdelade per delsektor 1980–2026",
-          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/tabell-och-diagram/tabeller/offentliga-inkomster-och-utgifter-uppdelade-per-delsektor-19802026/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/tabell-och-diagram/tabeller/offentliga-inkomster-och-utgifter-uppdelade-per-delsektor-19802026/"
+          "text": "Offentliga inkomster och utgifter uppdelade per delsektor 1980–2025",
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/tabell-och-diagram/tabeller/offentliga-inkomster-och-utgifter-uppdelade-per-delsektor-19802025/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/tabell-och-diagram/tabeller/offentliga-inkomster-och-utgifter-uppdelade-per-delsektor-19802025/"
         },
         {
           "text": "Tillgångs- och användningstabeller 2021-2024",
@@ -351,19 +345,19 @@
           "Datum"
         ],
         [
-          "BNP kvartal 1993–2026:2",
+          "BNP kvartal 1993–2026:3",
+          "Excel-fil",
+          "2026-11-27"
+        ],
+        [
+          "Revideringar, försörjningsbalans och arbetade timmar vid respektive publiceringstillfälle 1999–2026:2 (Uppdateras ej)",
           "Excel-fil",
           "2026-08-28"
         ],
         [
-          "Revideringar, försörjningsbalans och arbetade timmar vid respektive publiceringstillfälle 1999–2026:2",
+          "Offentliga inkomster och utgifter uppdelade per delsektor 1980–2025",
           "Excel-fil",
-          "2026-08-28"
-        ],
-        [
-          "Offentliga inkomster och utgifter uppdelade per delsektor 1980–2026",
-          "Excel-fil",
-          "2026-08-28"
+          "2026-11-27"
         ],
         [
           "Tillgångs- och användningstabeller 2021-2024",
@@ -668,47 +662,47 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "BNP från användningssidan (ENS2010), försörjningsbalans efter användning. Kvartal 1980K1 - 2026K2",
+          "text": "BNP från användningssidan (ENS2010), försörjningsbalans efter användning. Kvartal 1980K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T01Kv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T01Kv"
         },
         {
-          "text": "Hushållens konsumtionsutgifter (ENS2010) efter varaktighet. Kvartal 1981K1 - 2026K2",
+          "text": "Hushållens konsumtionsutgifter (ENS2010) efter varaktighet. Kvartal 1981K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T03Kv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T03Kv"
         },
         {
-          "text": "Fasta bruttoinvesteringar (ENS2010) efter investeringstyp. Kvartal 1980K1 - 2026K2",
+          "text": "Fasta bruttoinvesteringar (ENS2010) efter investeringstyp. Kvartal 1980K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T04Kv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T04Kv"
         },
         {
-          "text": "BNP från produktionssidan (ENS2010) efter näringsgren SNI 2007. Kvartal 1980K1 - 2026K2",
+          "text": "BNP från produktionssidan (ENS2010) efter näringsgren SNI 2007. Kvartal 1980K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T06Kv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T06Kv"
         },
         {
-          "text": "Fasta bruttoinvesteringar (ENS2010) efter näringsgren SNI 2007. Kvartal 1980K1 - 2026K2",
+          "text": "Fasta bruttoinvesteringar (ENS2010) efter näringsgren SNI 2007. Kvartal 1980K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T07Kv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T07Kv"
         },
         {
-          "text": "Arbetskraftsinsats (ENS2010) efter näringsgren SNI 2007.  Kvartal 1980K1 - 2026K2",
+          "text": "Arbetskraftsinsats (ENS2010) efter näringsgren SNI 2007.  Kvartal 1980K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T05KvN",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T05KvN"
         },
         {
-          "text": "Arbetskraftskostnader (ENS2010) efter näringsgren SNI 2007, löpande priser.  Kvartal 1981K1 - 2026K2",
+          "text": "Arbetskraftskostnader (ENS2010) efter näringsgren SNI 2007, löpande priser.  Kvartal 1981K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T08KvRK",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T08KvRK"
         },
         {
-          "text": "Hushållens konsumtionsutgifter (ENS2010) efter ändamål COICOP.  Kvartal 1980K1 - 2026K2",
+          "text": "Hushållens konsumtionsutgifter (ENS2010) efter ändamål COICOP.  Kvartal 1980K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T02KvN",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T02KvN"
         },
         {
-          "text": "Bidrag i procentenheter till förändring i BNP (ENS2010). Fasta priser. Kvartal 2025K1 - 2026K2",
+          "text": "Bidrag i procentenheter till förändring i BNP (ENS2010). Fasta priser. Kvartal 2025K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T09Kv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T09Kv"
         }
@@ -723,40 +717,40 @@
           "Datum"
         ],
         [
-          "BNP från användningssidan (ENS2010), försörjningsbalans efter användning. Kvartal 1980K1 - 2026K2",
-          "2026-08-28"
+          "BNP från användningssidan (ENS2010), försörjningsbalans efter användning. Kvartal 1980K1 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Hushållens konsumtionsutgifter (ENS2010) efter varaktighet. Kvartal 1981K1 - 2026K2",
-          "2026-08-28"
+          "Hushållens konsumtionsutgifter (ENS2010) efter varaktighet. Kvartal 1981K1 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Fasta bruttoinvesteringar (ENS2010) efter investeringstyp. Kvartal 1980K1 - 2026K2",
-          "2026-08-28"
+          "Fasta bruttoinvesteringar (ENS2010) efter investeringstyp. Kvartal 1980K1 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "BNP från produktionssidan (ENS2010) efter näringsgren SNI 2007. Kvartal 1980K1 - 2026K2",
-          "2026-08-28"
+          "BNP från produktionssidan (ENS2010) efter näringsgren SNI 2007. Kvartal 1980K1 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Fasta bruttoinvesteringar (ENS2010) efter näringsgren SNI 2007. Kvartal 1980K1 - 2026K2",
-          "2026-08-28"
+          "Fasta bruttoinvesteringar (ENS2010) efter näringsgren SNI 2007. Kvartal 1980K1 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Arbetskraftsinsats (ENS2010) efter näringsgren SNI 2007.  Kvartal 1980K1 - 2026K2",
-          "2026-08-28"
+          "Arbetskraftsinsats (ENS2010) efter näringsgren SNI 2007.  Kvartal 1980K1 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Arbetskraftskostnader (ENS2010) efter näringsgren SNI 2007, löpande priser.  Kvartal 1981K1 - 2026K2",
-          "2026-08-28"
+          "Arbetskraftskostnader (ENS2010) efter näringsgren SNI 2007, löpande priser.  Kvartal 1981K1 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Hushållens konsumtionsutgifter (ENS2010) efter ändamål COICOP.  Kvartal 1980K1 - 2026K2",
-          "2026-08-28"
+          "Hushållens konsumtionsutgifter (ENS2010) efter ändamål COICOP.  Kvartal 1980K1 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Bidrag i procentenheter till förändring i BNP (ENS2010). Fasta priser. Kvartal 2025K1 - 2026K2",
-          "2026-08-28"
+          "Bidrag i procentenheter till förändring i BNP (ENS2010). Fasta priser. Kvartal 2025K1 - 2026K3",
+          "2026-11-27"
         ]
       ]
     },
@@ -800,57 +794,57 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "BNP från användningssidan (ENS2010), försörjningsbalans efter användning, säsongrensad. Kvartal 1981K1 - 2026K2",
+          "text": "BNP från användningssidan (ENS2010), försörjningsbalans efter användning, säsongrensad. Kvartal 1981K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T10SKv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T10SKv"
         },
         {
-          "text": "BNP från produktionssidan (ENS2010), kalenderkorrigerad och säsongrensad efter näringsgren SNI 2007. Kvartal 1981K1 - 2026K2",
+          "text": "BNP från produktionssidan (ENS2010), kalenderkorrigerad och säsongrensad efter näringsgren SNI 2007. Kvartal 1981K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T12Kv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T12Kv"
         },
         {
-          "text": "Arbetade timmar (ENS2010), kalenderkorrigerade och säsongsrensade efter näringsgren SNI 2007. Kvartal 1981K1 - 2026K2",
+          "text": "Arbetade timmar (ENS2010), kalenderkorrigerade och säsongsrensade efter näringsgren SNI 2007. Kvartal 1981K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T11Kv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T11Kv"
         },
         {
-          "text": "Arbetsproduktivitetsutvecklingen i näringslivet (ENS2010), säsongrensad efter näringsgren SNI 2007. Kvartal 1981K1 - 2026K2",
+          "text": "Arbetsproduktivitetsutvecklingen i näringslivet (ENS2010), säsongrensad efter näringsgren SNI 2007. Kvartal 1981K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T13Kv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T13Kv"
         },
         {
-          "text": "Fasta bruttoinvesteringar (ENS2010) efter investeringstyp säsongrensad löpande priser. Kvartal 1981K1 - 2026K2",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T18Kv",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T18Kv"
-        },
-        {
-          "text": "Hushållens konsumtionsutgifter (ENS2010) efter varaktighet säsongrensad löpande priser. Kvartal 1981K1 - 2026K2",
+          "text": "Hushållens konsumtionsutgifter (ENS2010) efter varaktighet säsongrensad löpande priser. Kvartal 1981K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T16Kv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T16Kv"
         },
         {
-          "text": "Fasta bruttoinvesteringar (ENS2010) säsongrensad fasta priser efter investeringstyp. Kvartal 1981K1 - 2026K2",
+          "text": "Fasta bruttoinvesteringar (ENS2010) säsongrensad fasta priser efter investeringstyp. Kvartal 1981K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T17Kv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T17Kv"
         },
         {
-          "text": "Fasta bruttoinvesteringar (ENS2010) säsongrensad fasta priser efter näringsgren. Kvartal 1981K1 - 2026K2",
+          "text": "Fasta bruttoinvesteringar (ENS2010) efter investeringstyp säsongrensad löpande priser. Kvartal 1981K1 - 2026K3",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T18Kv",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T18Kv"
+        },
+        {
+          "text": "Fasta bruttoinvesteringar (ENS2010) säsongrensad fasta priser efter näringsgren. Kvartal 1981K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T19Kv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T19Kv"
         },
         {
-          "text": "Hushållens konsumtionsutgifter (ENS2010) efter varaktighet säsongrensad fasta priser. Kvartal 1981K1 - 2026K2",
+          "text": "Hushållens konsumtionsutgifter (ENS2010) efter varaktighet säsongrensad fasta priser. Kvartal 1981K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T20Kv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T20Kv"
         },
         {
-          "text": "Antal sysselsatta (ENS2010), säsongrensade efter näringsgren SNI 2007.  Kvartal 1981K1 - 2026K2",
+          "text": "Antal sysselsatta (ENS2010), säsongrensade efter näringsgren SNI 2007.  Kvartal 1981K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T22KvN",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T22KvN"
         },
         {
-          "text": "Hushållens konsumtionsutgifter (ENS2010) efter ändamål COICOP, säsongrensad. Kvartal 1981K1 - 2026K2",
+          "text": "Hushållens konsumtionsutgifter (ENS2010) efter ändamål COICOP, säsongrensad. Kvartal 1981K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T14KvN",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010T14KvN"
         }
@@ -865,48 +859,48 @@
           "Datum"
         ],
         [
-          "BNP från användningssidan (ENS2010), försörjningsbalans efter användning, säsongrensad. Kvartal 1981K1 - 2026K2",
-          "2026-08-28"
+          "BNP från användningssidan (ENS2010), försörjningsbalans efter användning, säsongrensad. Kvartal 1981K1 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "BNP från produktionssidan (ENS2010), kalenderkorrigerad och säsongrensad efter näringsgren SNI 2007. Kvartal 1981K1 - 2026K2",
-          "2026-08-28"
+          "BNP från produktionssidan (ENS2010), kalenderkorrigerad och säsongrensad efter näringsgren SNI 2007. Kvartal 1981K1 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Arbetade timmar (ENS2010), kalenderkorrigerade och säsongsrensade efter näringsgren SNI 2007. Kvartal 1981K1 - 2026K2",
-          "2026-08-28"
+          "Arbetade timmar (ENS2010), kalenderkorrigerade och säsongsrensade efter näringsgren SNI 2007. Kvartal 1981K1 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Arbetsproduktivitetsutvecklingen i näringslivet (ENS2010), säsongrensad efter näringsgren SNI 2007. Kvartal 1981K1 - 2026K2",
-          "2026-08-28"
+          "Arbetsproduktivitetsutvecklingen i näringslivet (ENS2010), säsongrensad efter näringsgren SNI 2007. Kvartal 1981K1 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Fasta bruttoinvesteringar (ENS2010) efter investeringstyp säsongrensad löpande priser. Kvartal 1981K1 - 2026K2",
-          "2026-08-28"
+          "Hushållens konsumtionsutgifter (ENS2010) efter varaktighet säsongrensad löpande priser. Kvartal 1981K1 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Hushållens konsumtionsutgifter (ENS2010) efter varaktighet säsongrensad löpande priser. Kvartal 1981K1 - 2026K2",
-          "2026-08-28"
+          "Fasta bruttoinvesteringar (ENS2010) säsongrensad fasta priser efter investeringstyp. Kvartal 1981K1 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Fasta bruttoinvesteringar (ENS2010) säsongrensad fasta priser efter investeringstyp. Kvartal 1981K1 - 2026K2",
-          "2026-08-28"
+          "Fasta bruttoinvesteringar (ENS2010) efter investeringstyp säsongrensad löpande priser. Kvartal 1981K1 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Fasta bruttoinvesteringar (ENS2010) säsongrensad fasta priser efter näringsgren. Kvartal 1981K1 - 2026K2",
-          "2026-08-28"
+          "Fasta bruttoinvesteringar (ENS2010) säsongrensad fasta priser efter näringsgren. Kvartal 1981K1 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Hushållens konsumtionsutgifter (ENS2010) efter varaktighet säsongrensad fasta priser. Kvartal 1981K1 - 2026K2",
-          "2026-08-28"
+          "Hushållens konsumtionsutgifter (ENS2010) efter varaktighet säsongrensad fasta priser. Kvartal 1981K1 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Antal sysselsatta (ENS2010), säsongrensade efter näringsgren SNI 2007.  Kvartal 1981K1 - 2026K2",
-          "2026-08-28"
+          "Antal sysselsatta (ENS2010), säsongrensade efter näringsgren SNI 2007.  Kvartal 1981K1 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Hushållens konsumtionsutgifter (ENS2010) efter ändamål COICOP, säsongrensad. Kvartal 1981K1 - 2026K2",
-          "2026-08-28"
+          "Hushållens konsumtionsutgifter (ENS2010) efter ändamål COICOP, säsongrensad. Kvartal 1981K1 - 2026K3",
+          "2026-11-27"
         ]
       ]
     },
@@ -950,22 +944,22 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Hushållens disponibla inkomster (ENS2010) efter transaktionspost. Kvartal 1980K1 - 2026K2",
+          "text": "Hushållens disponibla inkomster (ENS2010) efter transaktionspost. Kvartal 1980K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HusDispInkENS2010Kv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HusDispInkENS2010Kv"
         },
         {
-          "text": "Inkomster och utgifter samt kapitaltransaktioner (ENS2010), efter institutionell sektor och transaktionspost, löpande priser. Kv 1980K1 - 2026K2",
+          "text": "Inkomster och utgifter samt kapitaltransaktioner (ENS2010), efter institutionell sektor och transaktionspost, löpande priser. Kv 1980K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SektorENS2010Kv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SektorENS2010Kv"
         },
         {
-          "text": "Inkomster och utgifter samt kapitaltransaktioner (ENS2010), säsongrensad, löpande priser. Kv 1993K1 - 2026K2",
+          "text": "Inkomster och utgifter samt kapitaltransaktioner (ENS2010), säsongrensad, löpande priser. Kv 1993K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SektorENS2010KvSA",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SektorENS2010KvSA"
         },
         {
-          "text": "Nyckeltal för inkomstutveckling, sparkvot, skuldkvot, räntekvot efter sektor och indikator. Kvartal 1980K1 - 2026K2",
+          "text": "Nyckeltal för inkomstutveckling, sparkvot, skuldkvot, räntekvot efter sektor och indikator. Kvartal 1980K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SektorENS2010KvKeyIn",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SektorENS2010KvKeyIn"
         }
@@ -980,20 +974,20 @@
           "Datum"
         ],
         [
-          "Hushållens disponibla inkomster (ENS2010) efter transaktionspost. Kvartal 1980K1 - 2026K2",
-          "2026-08-28"
+          "Hushållens disponibla inkomster (ENS2010) efter transaktionspost. Kvartal 1980K1 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Inkomster och utgifter samt kapitaltransaktioner (ENS2010), efter institutionell sektor och transaktionspost, löpande priser. Kv 1980K1 - 2026K2",
-          "2026-08-28"
+          "Inkomster och utgifter samt kapitaltransaktioner (ENS2010), efter institutionell sektor och transaktionspost, löpande priser. Kv 1980K1 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Inkomster och utgifter samt kapitaltransaktioner (ENS2010), säsongrensad, löpande priser. Kv 1993K1 - 2026K2",
-          "2026-08-28"
+          "Inkomster och utgifter samt kapitaltransaktioner (ENS2010), säsongrensad, löpande priser. Kv 1993K1 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Nyckeltal för inkomstutveckling, sparkvot, skuldkvot, räntekvot efter sektor och indikator. Kvartal 1980K1 - 2026K2",
-          "2026-08-28"
+          "Nyckeltal för inkomstutveckling, sparkvot, skuldkvot, räntekvot efter sektor och indikator. Kvartal 1980K1 - 2026K3",
+          "2026-11-27"
         ]
       ]
     },
@@ -1179,7 +1173,7 @@
         ],
         [
           "Hushållens konsumtionsutgifter (ENS2010) efter ändamål COICOP. År 1950 - 2024",
-          "2026-08-28"
+          "2026-11-27"
         ]
       ]
     },
@@ -1244,11 +1238,11 @@
         ],
         [
           "Nyckeltal för inkomstutveckling, sparkvot, skuldkvot, räntekvot efter sektor och indikator. År 1950 - 2025",
-          "2026-08-28"
+          "2026-11-27"
         ],
         [
           "Inkomster och utgifter samt kapitaltransaktioner (ENS2010), efter institutionell sektor och transaktionspost, löpande priser. År 1950 - 2025",
-          "2026-08-28"
+          "2026-11-27"
         ]
       ]
     },
@@ -1313,7 +1307,7 @@
         ],
         [
           "Skattekvot i procent av BNP och skatter efter skattetyp. År 1950 - 2025",
-          "2026-08-28"
+          "2026-11-27"
         ],
         [
           "Skatteintäkter enligt statsbudgetens struktur. År 2000 - 2024",
@@ -1421,7 +1415,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Nationalräkenskaper, BNP (ENS2010), volymförändring. Kvartal 1981K1 - 2026K2",
+          "text": "Nationalräkenskaper, BNP (ENS2010), volymförändring. Kvartal 1981K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS10SnabbStat",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS10SnabbStat"
         },
@@ -1436,7 +1430,7 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010BNPCapA"
         },
         {
-          "text": "BNP per capita (ENS2010). Kvartal 1980K1 - 2026K2",
+          "text": "BNP per capita (ENS2010). Kvartal 1980K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010BNPCapK",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103ENS2010BNPCapK"
         }
@@ -1451,8 +1445,8 @@
           "Datum"
         ],
         [
-          "Nationalräkenskaper, BNP (ENS2010), volymförändring. Kvartal 1981K1 - 2026K2",
-          "2026-08-28"
+          "Nationalräkenskaper, BNP (ENS2010), volymförändring. Kvartal 1981K1 - 2026K3",
+          "2026-11-27"
         ],
         [
           "Nationalräkenskaper, BNP-indikator (ENS2010), volymförändring . Kvartal 2016K1 - 2026K3",
@@ -1463,8 +1457,8 @@
           "2026-05-29"
         ],
         [
-          "BNP per capita (ENS2010). Kvartal 1980K1 - 2026K2",
-          "2026-08-28"
+          "BNP per capita (ENS2010). Kvartal 1980K1 - 2026K3",
+          "2026-11-27"
         ]
       ]
     },
@@ -1508,7 +1502,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Revideringar, försörjningsbalans och arbetade timmar vid respektive publiceringstillfälle. Kvartal 1993K1 - 2026K2",
+          "text": "Revideringar, försörjningsbalans och arbetade timmar vid respektive publiceringstillfälle. Kvartal 1993K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103Rev",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR0103Rev"
         }
@@ -1523,8 +1517,8 @@
           "Datum"
         ],
         [
-          "Revideringar, försörjningsbalans och arbetade timmar vid respektive publiceringstillfälle. Kvartal 1993K1 - 2026K2",
-          "2026-08-28"
+          "Revideringar, försörjningsbalans och arbetade timmar vid respektive publiceringstillfälle. Kvartal 1993K1 - 2026K3",
+          "2026-11-27"
         ]
       ]
     },
@@ -1545,188 +1539,193 @@
       "links": [
         {
           "text": "Kommentarer till BNP-beräkningarna",
-          "href": "/publikation/59522",
-          "url": "https://www.scb.se/publikation/59522"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-bnp-berakningarna8/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-bnp-berakningarna8/"
+        },
+        {
+          "text": "Kommentarer till BNP-beräkningarna",
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-bnp-berakningarna7/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-bnp-berakningarna7/"
         },
         {
           "text": "Kommentarer till BNP-beräkningarna (korrigerad 2026-06-24)",
-          "href": "/publikation/59518",
-          "url": "https://www.scb.se/publikation/59518"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-bnp-berakningarna6/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-bnp-berakningarna6/"
         },
         {
           "text": "Kommentarer till BNP-beräkningarna",
-          "href": "/publikation/59386",
-          "url": "https://www.scb.se/publikation/59386"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-bnp-berakningarna5/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-bnp-berakningarna5/"
         },
         {
           "text": "Kommentarer till BNP-beräkningarna",
-          "href": "/publikation/54879",
-          "url": "https://www.scb.se/publikation/54879"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-bnp-berakningarna4/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-bnp-berakningarna4/"
         },
         {
           "text": "Kommentarer till BNP-beräkningarna",
-          "href": "/publikation/54875",
-          "url": "https://www.scb.se/publikation/54875"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-bnp-berakningarna3/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-bnp-berakningarna3/"
         },
         {
           "text": "Kommentarer till BNP-beräkningarna (korrigerad 2025-06-03)",
-          "href": "/publikation/54869",
-          "url": "https://www.scb.se/publikation/54869"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-bnp-berakningarna2/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-bnp-berakningarna2/"
         },
         {
           "text": "MIS 2025:1. Standard för institutionell sektorindelning, INSEKT 2014, Standard för indelning efter ägarkontroll 2000, ÄGAR 2000, Indelning efter juridisk form, JURFORM",
-          "href": "/publikation/58562",
-          "url": "https://www.scb.se/publikation/58562"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/mis-20251.-standard-for-institutionell-sektorindelning-insekt-2014-standard-for-indelning-efter-agarkontroll-2000-agar-2000-indelning-efter-juridisk-form-jurform",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/mis-20251.-standard-for-institutionell-sektorindelning-insekt-2014-standard-for-indelning-efter-agarkontroll-2000-agar-2000-indelning-efter-juridisk-form-jurform"
         },
         {
           "text": "Kommentarer till BNP-beräkningarna",
-          "href": "/publikation/54863",
-          "url": "https://www.scb.se/publikation/54863"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-bnp-berakningarna/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-bnp-berakningarna/"
         },
         {
           "text": "Kommentarer till beräkningarna BNP-kvartal",
-          "href": "/publikation/51805",
-          "url": "https://www.scb.se/publikation/51805"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal21/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal21/"
         },
         {
           "text": "Kommentarer till beräkningarna BNP-kvartal",
-          "href": "/publikation/51801",
-          "url": "https://www.scb.se/publikation/51801"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal20/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal20/"
         },
         {
           "text": "Kommentarer till beräkningarna BNP-kvartal",
-          "href": "/publikation/51797",
-          "url": "https://www.scb.se/publikation/51797"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal19/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal19/"
         },
         {
           "text": "Allmän översyn av nationalräkenskaperna 1993-2021",
-          "href": "/publikation/54584",
-          "url": "https://www.scb.se/publikation/54584"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/allman-oversyn-av-nationalrakenskaperna-1993-2021/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/allman-oversyn-av-nationalrakenskaperna-1993-2021/"
         },
         {
           "text": "Kommentarer till beräkningarna BNP-kvartal",
-          "href": "/publikation/51763",
-          "url": "https://www.scb.se/publikation/51763"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal18/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal18/"
         },
         {
           "text": "Kommentarer till beräkningarna BNP-kvartal",
-          "href": "/publikation/48628",
-          "url": "https://www.scb.se/publikation/48628"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal15/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal15/"
         },
         {
           "text": "Kommentarer till beräkningarna BNP-kvartal",
-          "href": "/publikation/48624",
-          "url": "https://www.scb.se/publikation/48624"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal16/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal16/"
         },
         {
           "text": "Kommentarer till beräkningarna BNP-kvartal",
-          "href": "/publikation/48620",
-          "url": "https://www.scb.se/publikation/48620"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal14/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal14/"
         },
         {
           "text": "Kommentarer till beräkningarna BNP-kvartal. Korrigerad 2023-03-06",
-          "href": "/publikation/48616",
-          "url": "https://www.scb.se/publikation/48616"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal13/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal13/"
         },
         {
           "text": "Kommentarer till beräkningarna BNP-kvartal. Korrigerad 2022-11-29 kl. 14.00",
-          "href": "/publikation/44885",
-          "url": "https://www.scb.se/publikation/44885"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal12/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal12/"
         },
         {
           "text": "Kommentarer till beräkningarna BNP-kvartal",
-          "href": "/publikation/44881",
-          "url": "https://www.scb.se/publikation/44881"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal11/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal11/"
         },
         {
           "text": "Kommentarer till beräkningarna BNP-kvartal",
-          "href": "/publikation/44877",
-          "url": "https://www.scb.se/publikation/44877"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal17/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal17/"
         },
         {
           "text": "Kommentarer till beräkningarna BNP-kvartal",
-          "href": "/publikation/44850",
-          "url": "https://www.scb.se/publikation/44850"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal10/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal10/"
         },
         {
           "text": "Kommentarer till beräkningarna BNP-kvartal",
-          "href": "/publikation/41861",
-          "url": "https://www.scb.se/publikation/41861"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal9/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal9/"
         },
         {
           "text": "Kommentarer till beräkningarna BNP-kvartal",
-          "href": "/publikation/41857",
-          "url": "https://www.scb.se/publikation/41857"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal8/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal8/"
         },
         {
           "text": "Kommentarer till beräkningarna BNP-kvartal",
-          "href": "/publikation/41853",
-          "url": "https://www.scb.se/publikation/41853"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal7/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal7/"
         },
         {
           "text": "Kommentarer till beräkningarna BNP-kvartal",
-          "href": "/publikation/41849",
-          "url": "https://www.scb.se/publikation/41849"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal6/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal6/"
         },
         {
           "text": "Kommentarer till beräkningarna BNP-kvartal",
-          "href": "/publikation/39562",
-          "url": "https://www.scb.se/publikation/39562"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal5/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal5/"
         },
         {
           "text": "Kommentarer till beräkningarna BNP-kvartal",
-          "href": "/publikation/39561",
-          "url": "https://www.scb.se/publikation/39561"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal4/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal4/"
         },
         {
           "text": "Kommentarer till beräkningarna BNP-kvartal",
-          "href": "/publikation/39560",
-          "url": "https://www.scb.se/publikation/39560"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal3/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal3/"
         },
         {
           "text": "Nationalräkenskaper, detaljerade årsberäkningar 1993–2018",
-          "href": "/publikation/41458",
-          "url": "https://www.scb.se/publikation/41458"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/nationalrakenskaper-detaljerade-arsberakningar-19932018/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/nationalrakenskaper-detaljerade-arsberakningar-19932018/"
         },
         {
           "text": "National Accounts, Detailed Annual Calculations 1993–2018",
-          "href": "/publikation/41459",
-          "url": "https://www.scb.se/publikation/41459"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/national-accounts-detailed-annual-calculations-19932018/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/national-accounts-detailed-annual-calculations-19932018/"
         },
         {
           "text": "Kommentarer till beräkningarna BNP-kvartal",
-          "href": "/publikation/39559",
-          "url": "https://www.scb.se/publikation/39559"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal2/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal2/"
         },
         {
           "text": "Kommentarer till beräkningarna BNP-kvartal",
-          "href": "/publikation/39543",
-          "url": "https://www.scb.se/publikation/39543"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/kommentarer-till-berakningarna-bnp-kvartal/"
         },
         {
           "text": "Nationalräkenskaper, detaljerade årsberäkningar 1993–2017",
-          "href": "/publikation/36223",
-          "url": "https://www.scb.se/publikation/36223"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/nationalrakenskaper-detaljerade-arsberakningar-1993-2017/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/nationalrakenskaper-detaljerade-arsberakningar-1993-2017/"
         },
         {
           "text": "Nationalräkenskaper, detaljerade årsberäkningar 2016",
-          "href": "/publikation/32935",
-          "url": "https://www.scb.se/publikation/32935"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/nationalrakenskaper-detaljerade-arsberakningar-2016/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/nationalrakenskaper-detaljerade-arsberakningar-2016/"
         },
         {
           "text": "Nationalräkenskaper, detaljerade årsberäkningar 2015",
-          "href": "/publikation/29498",
-          "url": "https://www.scb.se/publikation/29498"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/nationalrakenskaper-detaljerade-arsberakningar-2015/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/nationalrakenskaper-detaljerade-arsberakningar-2015/"
         },
         {
           "text": "Nationalräkenskaper, detaljerade årsberäkningar 2014",
-          "href": "/publikation/26736",
-          "url": "https://www.scb.se/publikation/26736"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/nationalrakenskaper-detaljerade-arsberakningar-2014/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/nationalrakenskaper-detaljerade-arsberakningar-2014/"
         },
         {
           "text": "Nationalräkenskaper, detaljerade årsberäkningar 1993–2013",
-          "href": "/publikation/24082",
-          "url": "https://www.scb.se/publikation/24082"
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/nationalrakenskaper-detaljerade-arsberakningar-19932013/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/nationalrakenskaper/nationalrakenskaper-kvartals-och-arsberakningar/pong/publikationer/nationalrakenskaper-detaljerade-arsberakningar-19932013/"
         }
       ],
       "table_headers": [
@@ -1739,6 +1738,11 @@
           "Titel",
           "",
           "Datum"
+        ],
+        [
+          "Kommentarer till BNP-beräkningarna",
+          "",
+          "2026-11-27"
         ],
         [
           "Kommentarer till BNP-beräkningarna",

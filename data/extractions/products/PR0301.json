@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/PR0301",
     "response_url": "https://www.scb.se/PR0301",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/priser-och-ekonomiska-tendenser/priser/prisindex-i-producent-och-importled-ppi/",
-    "fetched_at": "2026-11-23T03:31:58.859335Z",
+    "fetched_at": "2026-11-30T03:34:22.478604Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "8e365ddb94449d76413dcc158879a9610531fe5403aab342a6f1320c92f63b5b",
+    "content_sha256": "69f633096236268f5ce17ae04e1e7402d268a0f648af40291a2c95ed364918c5",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/pr0301",
   "summary": "Prisindex i producent- och importled (PPI) visar den genomsnittliga prisutvecklingen i producent- och importledet, totalt och för olika marknader (HMPI, EXPI, IMPI, PPI, ITPI och TPI) och produktgrupper. Priset som mäts är det pris som svenska producenter erhåller när de säljer sin produkt, respektive det pris som köparen betalar då produkterna kommer in i Sverige.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-11-25",
-  "next_publication_date": "2026-11-25",
+  "next_publication_text": "Nästa publicering: 2026-12-23",
+  "next_publication_date": "2026-12-23",
   "responsible_agency": null,
   "notices": [
     "PPI byter klassifikation"
@@ -38,12 +38,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-11-25",
+        "Nästa publicering: 2026-12-23",
         "Prisindex i producent- och importled (PPI) visar den genomsnittliga prisutvecklingen i producent- och importledet, totalt och för olika marknader (HMPI, EXPI, IMPI, PPI, ITPI och TPI) och produktgrupper. Priset som mäts är det pris som svenska producenter erhåller när de säljer sin produkt, respektive det pris som köparen betalar då produkterna kommer in i Sverige."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-11-25",
+          "text": "Nästa publicering: 2026-12-23",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=PR0301&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=PR0301&period=Forward1Year"
         }
@@ -87,9 +87,9 @@
       ],
       "paragraphs": [
         "Producentprisindex",
-        "145,6",
+        "146,9",
         "Index 2020=100",
-        "Referenstid: september 2026"
+        "Referenstid: oktober 2026"
       ],
       "links": [],
       "table_headers": [],
@@ -109,7 +109,7 @@
         }
       ],
       "paragraphs": [
-        "11,2 %",
+        "11,8 %",
         "jämfört med samma period föregående år"
       ],
       "links": [],
@@ -131,9 +131,9 @@
       ],
       "paragraphs": [
         "Importprisindex",
-        "154,5",
+        "156,9",
         "Index 2020=100",
-        "Referenstid: september 2026"
+        "Referenstid: oktober 2026"
       ],
       "links": [],
       "table_headers": [],
@@ -153,7 +153,7 @@
         }
       ],
       "paragraphs": [
-        "15,5 %",
+        "17,6 %",
         "jämfört med samma period föregående år"
       ],
       "links": [],
@@ -175,9 +175,9 @@
       ],
       "paragraphs": [
         "Exportprisindex",
-        "145,8",
+        "146,9",
         "Index 2020=100",
-        "Referenstid: september 2026"
+        "Referenstid: oktober 2026"
       ],
       "links": [],
       "table_headers": [],
@@ -197,7 +197,7 @@
         }
       ],
       "paragraphs": [
-        "12,4 %",
+        "13,2 %",
         "jämfört med samma period föregående år"
       ],
       "links": [],
@@ -219,9 +219,9 @@
       ],
       "paragraphs": [
         "Hemmamarknadsprisindex",
-        "145,8",
+        "147,3",
         "Index 2020=100",
-        "Referenstid: september 2026"
+        "Referenstid: oktober 2026"
       ],
       "links": [],
       "table_headers": [],
@@ -241,7 +241,7 @@
         }
       ],
       "paragraphs": [
-        "10,2 %",
+        "10,5 %",
         "jämfört med samma period föregående år"
       ],
       "links": [],
@@ -263,9 +263,9 @@
       ],
       "paragraphs": [
         "Prisindex för inhemsk tillgång",
-        "150,2",
+        "152,2",
         "Index 2020=100",
-        "Referenstid: september 2026"
+        "Referenstid: oktober 2026"
       ],
       "links": [],
       "table_headers": [],
@@ -285,7 +285,7 @@
         }
       ],
       "paragraphs": [
-        "12,9 %",
+        "14,2 %",
         "jämfört med samma period föregående år"
       ],
       "links": [],
@@ -350,14 +350,14 @@
         }
       ],
       "paragraphs": [
-        "2026-11-06",
-        "Tjänsteprisindex steg med 1,1 procent i tredje kvartalet jämfört med andra kvartalet 2026. På exportmarknaden steg priserna med 2,4 procent och på importmarknaden steg de med 2,3 procent. På hemmamarknaden steg priserna med 1,0 procent. Jämfört med tredje kvartalet 2025 ökade tjänsteprisindex med 3,9 procent (2,9 procent i andra kvartalet)."
+        "2026-11-25",
+        "Producentprisindex steg med 0,9 procent i oktober jämfört med september 2026. På exportmarknaden steg priserna med 0,8 procent och på importmarknaden steg de med 1,6 procent. På hemmamarknaden steg priserna med 1,0 procent. Jämfört med oktober 2025 ökade producentprisindex med 11,8 procent (11,2 procent i september)."
       ],
       "links": [
         {
-          "text": "Tjänstepriserna steg på alla marknader under tredje kvartalet 2026",
-          "href": "/hitta-statistik/statistik-efter-amne/priser-och-ekonomiska-tendenser/priser/prisindex-i-producent-och-importled-ppi/pong/statistiknyhet/tjansteprisindex-kvartal-3-2026/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/priser-och-ekonomiska-tendenser/priser/prisindex-i-producent-och-importled-ppi/pong/statistiknyhet/tjansteprisindex-kvartal-3-2026/"
+          "text": "Fortsatta prisökningar på samtliga marknader för producentpriserna i oktober 2026",
+          "href": "/hitta-statistik/statistik-efter-amne/priser-och-ekonomiska-tendenser/priser/prisindex-i-producent-och-importled-ppi/pong/statistiknyhet/prisindex-i-producent--och-importled-oktober-2026/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/priser-och-ekonomiska-tendenser/priser/prisindex-i-producent-och-importled-ppi/pong/statistiknyhet/prisindex-i-producent--och-importled-oktober-2026/"
         },
         {
           "text": "Alla statistiknyheter för denna statistik",
@@ -452,17 +452,17 @@
         [
           "Prisindex i producent- och importled, årstakt",
           "Diagram",
-          "2026-10-26"
+          "2026-11-25"
         ],
         [
           "Prisindex i producent- och importled, index och förändringstal",
           "Tabell",
-          "2026-10-26"
+          "2026-11-25"
         ],
         [
           "ITPI, Dieselolja",
           "Tabell",
-          "2026-10-26"
+          "2026-11-25"
         ],
         [
           "Producentprisindex för tjänster, årsförändring",
@@ -516,7 +516,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Producentprisindex efter marknad och produktgrupp SPIN 2015, 2020=100. Månad 1990M01 - 2026M09",
+          "text": "Producentprisindex efter marknad och produktgrupp SPIN 2015, 2020=100. Månad 1990M01 - 2026M10",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/PPI2020M",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/PPI2020M"
         },
@@ -531,7 +531,7 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/PPIvikt"
         },
         {
-          "text": "Förändringstal producentprisindex efter marknad och produktgrupp SPIN 2015, 2020=100. Månad 2023M01 - 2026M09",
+          "text": "Förändringstal producentprisindex efter marknad och produktgrupp SPIN 2015, 2020=100. Månad 2023M01 - 2026M10",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/PPI2020ArManFor",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/PPI2020ArManFor"
         }
@@ -546,8 +546,8 @@
           "Datum"
         ],
         [
-          "Producentprisindex efter marknad och produktgrupp SPIN 2015, 2020=100. Månad 1990M01 - 2026M09",
-          "2026-10-26"
+          "Producentprisindex efter marknad och produktgrupp SPIN 2015, 2020=100. Månad 1990M01 - 2026M10",
+          "2026-11-25"
         ],
         [
           "Producentprisindex efter marknad och produktgrupp SPIN 2015, 2020=100. År 1990 - 2025",
@@ -558,8 +558,8 @@
           "2026-02-25"
         ],
         [
-          "Förändringstal producentprisindex efter marknad och produktgrupp SPIN 2015, 2020=100. Månad 2023M01 - 2026M09",
-          "2026-10-26"
+          "Förändringstal producentprisindex efter marknad och produktgrupp SPIN 2015, 2020=100. Månad 2023M01 - 2026M10",
+          "2026-11-25"
         ]
       ]
     },
@@ -822,7 +822,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Prisindex i producent- och importled (PPI), förändring från föregående period. Månad 2014M01 - 2026M09",
+          "text": "Prisindex i producent- och importled (PPI), förändring från föregående period. Månad 2014M01 - 2026M10",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SnabbStatPR0301",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SnabbStatPR0301"
         }
@@ -837,8 +837,8 @@
           "Datum"
         ],
         [
-          "Prisindex i producent- och importled (PPI), förändring från föregående period. Månad 2014M01 - 2026M09",
-          "2026-10-26"
+          "Prisindex i producent- och importled (PPI), förändring från föregående period. Månad 2014M01 - 2026M10",
+          "2026-11-25"
         ]
       ]
     },
@@ -882,7 +882,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Indextal och förändringstal för Prisindex i producent- och importled (PPI) 2018M01 - 2026M09",
+          "text": "Indextal och förändringstal för Prisindex i producent- och importled (PPI) 2018M01 - 2026M10",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NTPR0301PPI",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NTPR0301PPI"
         },
@@ -902,8 +902,8 @@
           "Datum"
         ],
         [
-          "Indextal och förändringstal för Prisindex i producent- och importled (PPI) 2018M01 - 2026M09",
-          "2026-10-26"
+          "Indextal och förändringstal för Prisindex i producent- och importled (PPI) 2018M01 - 2026M10",
+          "2026-11-25"
         ],
         [
           "Indextal och förändringstal för Tjänsteprisindex 2018K1 - 2026K3",

@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/UF0301",
     "response_url": "https://www.scb.se/UF0301",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/",
-    "fetched_at": "2026-11-23T03:33:04.434663Z",
+    "fetched_at": "2026-11-30T03:35:43.034441Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "89d3ffbb2835eaf6f39aa24908926f7d2161a917d374ed35ce5c3a4ed0468dc4",
+    "content_sha256": "7043ba4ab6a3cc40e2e22ba96bbdf795304a873b4c09f1e9022da063641c8ee7",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/uf0301",
   "summary": "Statistiken belyser ekonomiska och personella satsningar på forskning och utveckling (FoU). Den ger en översiktlig bild av FoU-verksamheten i Sverige, hur den fördelar sig mellan olika sektorer och regionalt.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-11-26",
-  "next_publication_date": "2026-11-26",
+  "next_publication_text": "Nästa publicering: 2027-01-28",
+  "next_publication_date": "2027-01-28",
   "responsible_agency": null,
   "notices": [],
   "tags": [],
@@ -36,12 +36,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-11-26",
+        "Nästa publicering: 2027-01-28",
         "Statistiken belyser ekonomiska och personella satsningar på forskning och utveckling (FoU). Den ger en översiktlig bild av FoU-verksamheten i Sverige, hur den fördelar sig mellan olika sektorer och regionalt."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-11-26",
+          "text": "Nästa publicering: 2027-01-28",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=UF0301&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=UF0301&period=Forward1Year"
         }
@@ -132,14 +132,14 @@
         }
       ],
       "paragraphs": [
-        "2026-10-29",
-        "Sveriges totala utgifter för egen forskning och utveckling (FoU) ökade till 241 miljarder kronor år 2025. Även den interna FoU-personalen ökade till 111 366 helårspersoner. Utgifterna som andel av BNP steg till 3,62 procent, vilket är den näst högsta nivån i SCB:s data. Företagssektorn var den största utföraren och stod för 74 procent av FoU-utgifterna, följt av universitets- och högskolesektorn på 21 procent."
+        "2026-11-26",
+        "Svenska företag lägger stora resurser på egen forskning och utveckling (FoU) inom teknikområden som framdrivningsteknik, avancerad konnektivitet och digital teknik samt bioteknik. Under 2025 uppgick företagens FoU-utgifter inom dessa områden till 27,1 miljarder, 19,9 miljarder respektive 19,1 miljarder kronor. FoU inom AI uppgick till drygt 4,3 miljarder 2025."
       ],
       "links": [
         {
-          "text": "Näringslivet bidrog mest till ökningen av FoU-utgifterna i Sverige 2025",
-          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/statistiknyhet/forskning-och-utveckling-i-sverige-2025/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/statistiknyhet/forskning-och-utveckling-i-sverige-2025/"
+          "text": "Drygt 4,3 miljarder kronor i företagens FoU inom AI 2025",
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/statistiknyhet/fou-inom-teknikomraden-i-foretagssektorn-2025/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/statistiknyhet/fou-inom-teknikomraden-i-foretagssektorn-2025/"
         },
         {
           "text": "Alla statistiknyheter för denna statistik",
@@ -322,9 +322,24 @@
       "paragraphs": [],
       "links": [
         {
+          "text": "Utgifter för egen FoU efter teknikområde och bransch, 2025",
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/tabell-och-diagram/forskning-och-utveckling-inom-foretagssektorn/utgifter-for-egen-fou-efter-teknikomrade-och-bransch-20252/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/tabell-och-diagram/forskning-och-utveckling-inom-foretagssektorn/utgifter-for-egen-fou-efter-teknikomrade-och-bransch-20252/"
+        },
+        {
+          "text": "Utgifter för egen FoU efter teknikområde, 2025",
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/tabell-och-diagram/forskning-och-utveckling-inom-foretagssektorn/utgifter-for-egen-fou-efter-teknikomrade-2025/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/tabell-och-diagram/forskning-och-utveckling-inom-foretagssektorn/utgifter-for-egen-fou-efter-teknikomrade-2025/"
+        },
+        {
           "text": "Utgifter för egen FoU, 1997-2025",
           "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/tabell-och-diagram/forskning-och-utveckling-inom-foretagssektorn/utgifter-for-egen-fou-1997-2025/",
           "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/tabell-och-diagram/forskning-och-utveckling-inom-foretagssektorn/utgifter-for-egen-fou-1997-2025/"
+        },
+        {
+          "text": "Utgifter för egen FoU inom energi efter bransch och energiområde, 2025",
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/tabell-och-diagram/forskning-och-utveckling-inom-foretagssektorn/utgifter-for-egen-fou-inom-energi-efter-bransch-och-energiomrade-2025/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/tabell-och-diagram/forskning-och-utveckling-inom-foretagssektorn/utgifter-for-egen-fou-inom-energi-efter-bransch-och-energiomrade-2025/"
         },
         {
           "text": "Personal i egen FoU, 1999-2025",
@@ -332,19 +347,14 @@
           "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/tabell-och-diagram/forskning-och-utveckling-inom-foretagssektorn/personal-i-egen-fou-1999-2025/"
         },
         {
-          "text": "Mikroföretagens FoU 2023, samtliga resultat",
-          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/tabell-och-diagram/forskning-och-utveckling-inom-foretagssektorn/mikroforetagens-fou-2023-samtliga-resultat/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/tabell-och-diagram/forskning-och-utveckling-inom-foretagssektorn/mikroforetagens-fou-2023-samtliga-resultat/"
-        },
-        {
           "text": "Andel av företagssektorns utgifter för egen FoU 2025, för de tio, tjugo och femtio största utförarna",
           "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/tabell-och-diagram/forskning-och-utveckling-inom-foretagssektorn/andel-av-foretagssektorns-utgifter-for-egen-fou-2025-for-de-tio-tjugo-och-femtio-storsta-utforarna/",
           "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/tabell-och-diagram/forskning-och-utveckling-inom-foretagssektorn/andel-av-foretagssektorns-utgifter-for-egen-fou-2025-for-de-tio-tjugo-och-femtio-storsta-utforarna/"
         },
         {
-          "text": "Utgifter för egen FoU inom energi efter bransch och energiområde, 2025",
-          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/tabell-och-diagram/forskning-och-utveckling-inom-foretagssektorn/utgifter-for-egen-fou-inom-energi-efter-bransch-och-energiomrade-2025/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/tabell-och-diagram/forskning-och-utveckling-inom-foretagssektorn/utgifter-for-egen-fou-inom-energi-efter-bransch-och-energiomrade-2025/"
+          "text": "Mikroföretagens FoU 2023, samtliga resultat",
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/tabell-och-diagram/forskning-och-utveckling-inom-foretagssektorn/mikroforetagens-fou-2023-samtliga-resultat/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/tabell-och-diagram/forskning-och-utveckling-inom-foretagssektorn/mikroforetagens-fou-2023-samtliga-resultat/"
         }
       ],
       "table_headers": [
@@ -359,7 +369,22 @@
           "Datum"
         ],
         [
+          "Utgifter för egen FoU efter teknikområde och bransch, 2025",
+          "Tabell",
+          "2026-11-26"
+        ],
+        [
+          "Utgifter för egen FoU efter teknikområde, 2025",
+          "Tabell",
+          "2026-11-26"
+        ],
+        [
           "Utgifter för egen FoU, 1997-2025",
+          "Tabell",
+          "2026-10-29"
+        ],
+        [
+          "Utgifter för egen FoU inom energi efter bransch och energiområde, 2025",
           "Tabell",
           "2026-10-29"
         ],
@@ -369,19 +394,14 @@
           "2026-10-29"
         ],
         [
-          "Mikroföretagens FoU 2023, samtliga resultat",
-          "Excel-fil",
-          "2024-10-31"
-        ],
-        [
           "Andel av företagssektorns utgifter för egen FoU 2025, för de tio, tjugo och femtio största utförarna",
           "Diagram",
           "2026-10-29"
         ],
         [
-          "Utgifter för egen FoU inom energi efter bransch och energiområde, 2025",
-          "Tabell",
-          "2026-10-29"
+          "Mikroföretagens FoU 2023, samtliga resultat",
+          "Excel-fil",
+          "2024-10-31"
         ]
       ]
     },
@@ -2128,118 +2148,118 @@
       "links": [
         {
           "text": "Forskning och utveckling i Sverige 2025 - Preliminär statistik",
-          "href": "/publikation/60272",
-          "url": "https://www.scb.se/publikation/60272"
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige-2025---preliminar-statistik/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige-2025---preliminar-statistik/"
         },
         {
           "text": "Forskning och utveckling i mikroföretag",
-          "href": "/publikation/59511",
-          "url": "https://www.scb.se/publikation/59511"
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-mikroforetag/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-mikroforetag/"
         },
         {
           "text": "Forskning och utveckling i Sverige 2024 - Preliminär statistik",
-          "href": "/publikation/56924",
-          "url": "https://www.scb.se/publikation/56924"
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige-2024---preliminar-statistik/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige-2024---preliminar-statistik/"
         },
         {
           "text": "Forskning och utveckling i företagssektorn 2023",
-          "href": "/publikation/54672",
-          "url": "https://www.scb.se/publikation/54672"
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-foretagssektorn-2023/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-foretagssektorn-2023/"
         },
         {
           "text": "Forskning och utveckling i offentliga sektorn 2023",
-          "href": "/publikation/54670",
-          "url": "https://www.scb.se/publikation/54670"
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-offentliga-sektorn-2023/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-offentliga-sektorn-2023/"
         },
         {
           "text": "Forskning och utveckling i universitets- och högskolesektorn 2023",
-          "href": "/publikation/54661",
-          "url": "https://www.scb.se/publikation/54661"
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-universitets--och-hogskolesektorn-2023/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-universitets--och-hogskolesektorn-2023/"
         },
         {
           "text": "Brus i FoU - ny metod att skydda data",
-          "href": "/publikation/56255",
-          "url": "https://www.scb.se/publikation/56255"
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/brus-i-fou---ny-metod-att-skydda-data/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/brus-i-fou---ny-metod-att-skydda-data/"
         },
         {
           "text": "Using Perturbative Methods for Magnitude Tables in Statistical Disclosure Control",
-          "href": "/publikation/56256",
-          "url": "https://www.scb.se/publikation/56256"
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/using-perturbative-methods-for-magnitude-tables-in-statistical-disclosure-control/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/using-perturbative-methods-for-magnitude-tables-in-statistical-disclosure-control/"
         },
         {
           "text": "Forskning och utveckling i Sverige 2023 - preliminär statistik",
-          "href": "/publikation/52765",
-          "url": "https://www.scb.se/publikation/52765"
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige-2023---preliminar-statistik/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige-2023---preliminar-statistik/"
         },
         {
           "text": "Forskning och utveckling bortom den officiella statistiken",
-          "href": "/publikation/52761",
-          "url": "https://www.scb.se/publikation/52761"
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-bortom-den-officiella-statistiken/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-bortom-den-officiella-statistiken/"
         },
         {
           "text": "Forskning och utveckling - regional och internationell statistik 2021",
-          "href": "/publikation/51375",
-          "url": "https://www.scb.se/publikation/51375"
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling---regional-och-internationell-statistik-2021/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling---regional-och-internationell-statistik-2021/"
         },
         {
           "text": "Forskning och utveckling i Sverige 2022 - preliminär statistik",
-          "href": "/publikation/50532",
-          "url": "https://www.scb.se/publikation/50532"
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige-2022---preliminar-statistik/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige-2022---preliminar-statistik/"
         },
         {
           "text": "Forskningsavdraget 2014–2021",
-          "href": "/publikation/51195",
-          "url": "https://www.scb.se/publikation/51195"
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskningsavdraget-20142021/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskningsavdraget-20142021/"
         },
         {
           "text": "Forskning och utveckling i Sverige 2021 - företagssektorn",
-          "href": "/publikation/48562",
-          "url": "https://www.scb.se/publikation/48562"
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige-2021---foretagssektorn/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige-2021---foretagssektorn/"
         },
         {
           "text": "Forskning och utveckling i Sverige 2021 - universitets- och högskolesektorn",
-          "href": "/publikation/48561",
-          "url": "https://www.scb.se/publikation/48561"
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige-2021---universitets--och-hogskolesektorn/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige-2021---universitets--och-hogskolesektorn/"
         },
         {
           "text": "Forskning och utveckling i Sverige - offentliga sektorn 2021",
-          "href": "/publikation/48560",
-          "url": "https://www.scb.se/publikation/48560"
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige---offentliga-sektorn-2021/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige---offentliga-sektorn-2021/"
         },
         {
           "text": "Forskning och utveckling i Sverige 2021 – preliminär statistik",
-          "href": "/publikation/47307",
-          "url": "https://www.scb.se/publikation/47307"
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige-2021---preliminar-statistik/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige-2021---preliminar-statistik/"
         },
         {
           "text": "Forskning och utveckling i Sverige 2020 – preliminär statistik",
-          "href": "/publikation/42565",
-          "url": "https://www.scb.se/publikation/42565"
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige-2020--preliminar-statistik/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige-2020--preliminar-statistik/"
         },
         {
           "text": "Forskning och utveckling i Sverige 2019",
-          "href": "/publikation/42566",
-          "url": "https://www.scb.se/publikation/42566"
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige-2019/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige-2019/"
         },
         {
           "text": "Forskning och utveckling i Sverige 2019 – preliminär statistik",
-          "href": "/publikation/38979",
-          "url": "https://www.scb.se/publikation/38979"
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige-2019--preliminar-statistik/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige-2019--preliminar-statistik/"
         },
         {
           "text": "Forskning och utveckling i Sverige 2018",
-          "href": "/publikation/36782",
-          "url": "https://www.scb.se/publikation/36782"
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige-2018/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige-2018/"
         },
         {
           "text": "Forskning och utveckling i Sverige 2017",
-          "href": "/publikation/36780",
-          "url": "https://www.scb.se/publikation/36780"
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige-2017/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige-2017/"
         },
         {
           "text": "Forskning och utveckling i Sverige 2015. En översikt",
-          "href": "/publikation/31949",
-          "url": "https://www.scb.se/publikation/31949"
+          "href": "/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige-2015.-en-oversikt",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/forskning-och-utveckling/forskning-och-utveckling-i-sverige/pong/publikationer/forskning-och-utveckling-i-sverige-2015.-en-oversikt"
         }
       ],
       "table_headers": [

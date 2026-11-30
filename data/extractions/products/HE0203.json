@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/HE0203",
     "response_url": "https://www.scb.se/HE0203",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/hushallens-ekonomi/hushallens-utgifter/hushallens-konsumtion/",
-    "fetched_at": "2026-11-23T03:29:54.876800Z",
+    "fetched_at": "2026-11-30T03:32:11.336344Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "cd255492f35156606d638dad1d377cea712b0f754d17493709418e1ae649ae77",
+    "content_sha256": "ae13e5af291d76f83b93e483f3a8fe077d92b4ccf84a215beb8c1706850e9634",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/he0203",
   "summary": "Statistiken visar hushållens konsumtion och används som underlag för analys av Sveriges ekonomi på kort och lång sikt.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-11-25",
-  "next_publication_date": "2026-11-25",
+  "next_publication_text": "Nästa publicering: 2026-12-09",
+  "next_publication_date": "2026-12-09",
   "responsible_agency": null,
   "notices": [
     "Fredag 13 november 2026 har statistiken om hushållens konsumtion som avser oktober korrigerats. Det berodde på att det saknades väderdata för 30/10 som påverkade beräkningen av bostadsdelen (COICOP 04 samt varaktighet 1132 och 1210) i hushållens konsumtion. Statistiknyhet och tabeller för månad, vecka och dag i Statistikdatabasen har publicerats om."
@@ -38,12 +38,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-11-25",
+        "Nästa publicering: 2026-12-09",
         "Statistiken visar hushållens konsumtion och används som underlag för analys av Sveriges ekonomi på kort och lång sikt."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-11-25",
+          "text": "Nästa publicering: 2026-12-09",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=HE0203&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=HE0203&period=Forward1Year"
         }
@@ -81,7 +81,7 @@
       ],
       "paragraphs": [
         "Hushållens konsumtionsindikator",
-        "231 639",
+        "232 164",
         "miljoner kronor, löpande priser",
         "Referenstid: oktober 2026"
       ],
@@ -104,7 +104,7 @@
       ],
       "paragraphs": [
         "Volymutveckling (säsongrensad)",
-        "4,3 %",
+        "4,6 %",
         "jämfört med samma månad föregående år",
         "Referenstid: oktober 2026"
       ],
@@ -127,7 +127,7 @@
       ],
       "paragraphs": [
         "Volymutveckling (säsongrensad)",
-        "2,5 %",
+        "2,8 %",
         "jämfört med föregående månad",
         "Referenstid: oktober 2026"
       ],
@@ -149,14 +149,14 @@
         }
       ],
       "paragraphs": [
-        "2026-11-11",
-        "Hushållens konsumtion ökade med 2,5 procent i oktober 2026 jämfört med september 2026. Jämfört med oktober 2025 ökade hushållens konsumtion med 4,3 procent. Enligt veckostatistiken ökade hushållens konsumtion med 0,5 procent vecka 41-44 jämfört med vecka 37-40. Utvecklingstalen är fastprisberäknade, kalenderkorrigerade och säsongrensade."
+        "2026-11-25",
+        "Hushållens konsumtion ökade med 0,4 procent under vecka 43-46 jämfört med vecka 39-42. Jämfört med vecka 42-45 ökade hushållens konsumtion med 0,1 procent. Utvecklingstalen är fastprisberäknade, kalenderkorrigerade och säsongrensade."
       ],
       "links": [
         {
-          "text": "Hushållens konsumtion ökade i oktober 2026",
-          "href": "/hitta-statistik/statistik-efter-amne/hushallens-ekonomi/hushallens-utgifter/hushallens-konsumtion/pong/statistiknyhet/hushallens-konsumtionsindikator-oktober-2026-veckoindikator-till-och-med-vecka-44-2026/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/hushallens-ekonomi/hushallens-utgifter/hushallens-konsumtion/pong/statistiknyhet/hushallens-konsumtionsindikator-oktober-2026-veckoindikator-till-och-med-vecka-44-2026/"
+          "text": "Ökad hushållskonsumtion vecka 43-46 2026",
+          "href": "/hitta-statistik/statistik-efter-amne/hushallens-ekonomi/hushallens-utgifter/hushallens-konsumtion/pong/statistiknyhet/hushallens-konsumtion-veckoindikator-till-och-med-vecka-46-2026/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/hushallens-ekonomi/hushallens-utgifter/hushallens-konsumtion/pong/statistiknyhet/hushallens-konsumtion-veckoindikator-till-och-med-vecka-46-2026/"
         },
         {
           "text": "Alla statistiknyheter för denna statistik",
@@ -241,12 +241,12 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HE0203KIndCoicopM"
         },
         {
-          "text": "Hushållens konsumtionsindikator efter ändamål COICOP. Vecka 2019V01 - 2026V44",
+          "text": "Hushållens konsumtionsindikator efter ändamål COICOP. Vecka 2019V01 - 2026V46",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HE0203KIndCoicopV",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HE0203KIndCoicopV"
         },
         {
-          "text": "Hushållens konsumtionsindikator efter ändamål COICOP. Dag 2019D0101 - 2026D1101",
+          "text": "Hushållens konsumtionsindikator efter ändamål COICOP. Dag 2019D0101 - 2026D1115",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HE0203KIndCoicopD",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HE0203KIndCoicopD"
         },
@@ -256,12 +256,12 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HE0203KIndVarM"
         },
         {
-          "text": "Hushållens konsumtionsindikator efter varaktighet. Vecka 2019V01 - 2026V44",
+          "text": "Hushållens konsumtionsindikator efter varaktighet. Vecka 2019V01 - 2026V46",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HE0203KIndVarV",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HE0203KIndVarV"
         },
         {
-          "text": "Hushållens konsumtionsindikator efter varaktighet. Dag 2019D0101 - 2026D1101",
+          "text": "Hushållens konsumtionsindikator efter varaktighet. Dag 2019D0101 - 2026D1115",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HE0203KIndVarD",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HE0203KIndVarD"
         }
@@ -277,27 +277,27 @@
         ],
         [
           "Hushållens konsumtionsindikator efter ändamål COICOP. Månad 2019M01 - 2026M10",
-          "2026-11-13"
+          "2026-11-25"
         ],
         [
-          "Hushållens konsumtionsindikator efter ändamål COICOP. Vecka 2019V01 - 2026V44",
-          "2026-11-13"
+          "Hushållens konsumtionsindikator efter ändamål COICOP. Vecka 2019V01 - 2026V46",
+          "2026-11-25"
         ],
         [
-          "Hushållens konsumtionsindikator efter ändamål COICOP. Dag 2019D0101 - 2026D1101",
-          "2026-11-13"
+          "Hushållens konsumtionsindikator efter ändamål COICOP. Dag 2019D0101 - 2026D1115",
+          "2026-11-25"
         ],
         [
           "Hushållens konsumtionsindikator efter varaktighet. Månad 2019M01 - 2026M10",
-          "2026-11-13"
+          "2026-11-25"
         ],
         [
-          "Hushållens konsumtionsindikator efter varaktighet. Vecka 2019V01 - 2026V44",
-          "2026-11-13"
+          "Hushållens konsumtionsindikator efter varaktighet. Vecka 2019V01 - 2026V46",
+          "2026-11-25"
         ],
         [
-          "Hushållens konsumtionsindikator efter varaktighet. Dag 2019D0101 - 2026D1101",
-          "2026-11-13"
+          "Hushållens konsumtionsindikator efter varaktighet. Dag 2019D0101 - 2026D1115",
+          "2026-11-25"
         ]
       ]
     },

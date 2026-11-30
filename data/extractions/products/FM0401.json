@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/FM0401",
     "response_url": "https://www.scb.se/FM0401",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/finansmarknad/finansiella-foretag-utom-forsakring/banker-och-kreditmarknadsforetag-tillgangar-och-skulder/",
-    "fetched_at": "2026-11-23T03:29:44.015635Z",
+    "fetched_at": "2026-11-30T03:31:58.521282Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "df36fde58fc85c8d5c10d0f041d3ccd7bf4392ee301dcfc2b9071a1fdc6da6f5",
+    "content_sha256": "0a9fa48c566b09fafa3e55c6936a22d4e5ee12b3fa2d428a0cd9998124bbcece",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/fm0401",
   "summary": "Statistiken är en snabbstatistik och visar till exempel in- och utlåning till och från olika sektorer. Statistiken visar de svenska monetära finansinstitutens, MFI (inklusive utländska filialer) tillgångar och skulder fördelade på olika motparter och typer av finansobjekt.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-11-26",
-  "next_publication_date": "2026-11-26",
+  "next_publication_text": "Nästa publicering: 2026-12-29",
+  "next_publication_date": "2026-12-29",
   "responsible_agency": {
     "label": "Finansinspektionen",
     "link": {
@@ -45,12 +45,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-11-26",
+        "Nästa publicering: 2026-12-29",
         "Statistiken är en snabbstatistik och visar till exempel in- och utlåning till och från olika sektorer. Statistiken visar de svenska monetära finansinstitutens, MFI (inklusive utländska filialer) tillgångar och skulder fördelade på olika motparter och typer av finansobjekt."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-11-26",
+          "text": "Nästa publicering: 2026-12-29",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=FM0401&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=FM0401&period=Forward1Year"
         }
@@ -134,7 +134,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Monetära finansinstitutens tillgångar och skulder efter institut, kontopost och valuta.  Månad 1998M01 - 2026M09",
+          "text": "Monetära finansinstitutens tillgångar och skulder efter institut, kontopost och valuta.  Månad 1998M01 - 2026M10",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MFIM1",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MFIM1"
         }
@@ -149,8 +149,8 @@
           "Datum"
         ],
         [
-          "Monetära finansinstitutens tillgångar och skulder efter institut, kontopost och valuta.  Månad 1998M01 - 2026M09",
-          "2026-10-27"
+          "Monetära finansinstitutens tillgångar och skulder efter institut, kontopost och valuta.  Månad 1998M01 - 2026M10",
+          "2026-11-26"
         ]
       ]
     },

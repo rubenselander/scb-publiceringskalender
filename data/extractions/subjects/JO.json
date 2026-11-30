@@ -9,10 +9,10 @@
     "requested_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/jord-och-skogsbruk-fiske/",
     "response_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/jord-och-skogsbruk-fiske/",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/jord-och-skogsbruk-fiske/",
-    "fetched_at": "2026-11-23T03:33:34.282296Z",
+    "fetched_at": "2026-11-30T03:36:15.959107Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "8ef35c311c827f23552860b0fd79e5d7bf08ff98da8537d2e3a0c5d039f9a4bf",
+    "content_sha256": "498009604fd5ca55c6c621bacaf6981aea0ada8c15135446e1acac9a4b1407d5",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -749,6 +749,18 @@
           "summary": "Statistiken visar olika kostnader inom det så kallade storskaliga skogsbruket.",
           "responsible_agency_text": "Statistikansvarig myndighet: Skogsstyrelsen",
           "tags_text": "Ekonomi, Skog, Skogsmark"
+        },
+        {
+          "link": {
+            "text": "Skogsbrukets ekonomiska utveckling och lönsamhet",
+            "href": "/hitta-statistik/statistik-efter-amne/jord-och-skogsbruk-fiske/skogsbrukets-ekonomi/skogsbrukets-ekonomiska-utveckling-och-lonsamhet/",
+            "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/jord-och-skogsbruk-fiske/skogsbrukets-ekonomi/skogsbrukets-ekonomiska-utveckling-och-lonsamhet/"
+          },
+          "product_code": null,
+          "product_code_source": "unknown",
+          "summary": "Statistiken visar hur skogsbrukets ekonomi och lönsamhet har utvecklats över tid. Den innehåller ekonomiska uppgifter, som värdet av avverkningen och hur mycket som blir kvar efter att kostnaderna har dragits av. Statistiken redovisar ekonomiska värden och vissa uppgifter redovisas även i volymer.",
+          "responsible_agency_text": "Statistikansvarig myndighet: Skogsstyrelsen",
+          "tags_text": null
         }
       ]
     },

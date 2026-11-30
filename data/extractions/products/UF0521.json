@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/UF0521",
     "response_url": "https://www.scb.se/UF0521",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/",
-    "fetched_at": "2026-11-23T03:33:15.551259Z",
+    "fetched_at": "2026-11-30T03:35:56.301368Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "a782d64d665c83372307c6305f78e941d932fbf453c4f5b2640ec31bf76787a0",
+    "content_sha256": "93839f75bb8fd96da4c676ee22c7d24ddf45851515694cc9d126dec8dcebe702",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/uf0521",
   "summary": "Här finns analyser om kompetensförsörjning och olika rapporter om sambandet mellan utbildning och arbetsmarknad. Här hittar du också SCB:s statistik om arbetskraftsinvandring till Sverige.",
   "official_statistics_marker": null,
-  "next_publication_text": "Nästa publicering: Ingen planerad",
-  "next_publication_date": null,
+  "next_publication_text": "Nästa publicering: 2026-12-16",
+  "next_publication_date": "2026-12-16",
   "responsible_agency": null,
   "notices": [],
   "tags": [],
@@ -36,10 +36,16 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: Ingen planerad",
+        "Nästa publicering: 2026-12-16",
         "Här finns analyser om kompetensförsörjning och olika rapporter om sambandet mellan utbildning och arbetsmarknad. Här hittar du också SCB:s statistik om arbetskraftsinvandring till Sverige."
       ],
-      "links": [],
+      "links": [
+        {
+          "text": "Nästa publicering: 2026-12-16",
+          "href": "/hitta-statistik/publiceringskalendern/?prodKod=UF0521&period=Forward1Year",
+          "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=UF0521&period=Forward1Year"
+        }
+      ],
       "table_headers": [],
       "table_rows": []
     },
@@ -315,98 +321,98 @@
       "links": [
         {
           "text": "Utländska forskare vid svenska lärosäten",
-          "href": "/publikation/63643",
-          "url": "https://www.scb.se/publikation/63643"
+          "href": "/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/utlandska-forskare-vid-svenska-larosaten/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/utlandska-forskare-vid-svenska-larosaten/"
         },
         {
           "text": "Inresande studenters syn på en framtid i Sverige",
-          "href": "/publikation/62964",
-          "url": "https://www.scb.se/publikation/62964"
+          "href": "/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/inresande-studenters-syn-pa-en-framtid-i-sverige/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/inresande-studenters-syn-pa-en-framtid-i-sverige/"
         },
         {
           "text": "Prognoser för högskoleförberedande utbildningar. Förstudie över möjligheten att utveckla SCB:s prognoser för de högskoleförberedande gymnasieprogrammen",
-          "href": "/publikation/62939",
-          "url": "https://www.scb.se/publikation/62939"
+          "href": "/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/prognoser-for-hogskoleforberedande-utbildningar.-forstudie-over-mojligheten-att-utveckla-scbs-prognoser-for-de-hogskoleforberedande-gymnasieprogrammen",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/prognoser-for-hogskoleforberedande-utbildningar.-forstudie-over-mojligheten-att-utveckla-scbs-prognoser-for-de-hogskoleforberedande-gymnasieprogrammen"
         },
         {
           "text": "Arbetskraftsinvandrares erfarenheter av Sverige",
-          "href": "/publikation/62921",
-          "url": "https://www.scb.se/publikation/62921"
+          "href": "/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/arbetskraftsinvandrares-erfarenheter-av-sverige/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/arbetskraftsinvandrares-erfarenheter-av-sverige/"
         },
         {
           "text": "Inresande studenter - vad gör de efter examen. Korrigerad 2026-03-25",
-          "href": "/publikation/62803",
-          "url": "https://www.scb.se/publikation/62803"
+          "href": "/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/inresande-studenter---vad-gor-de-efter-examen/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/inresande-studenter---vad-gor-de-efter-examen/"
         },
         {
           "text": "Utländska forskarexaminerade - vad gör de efter examen",
-          "href": "/publikation/62804",
-          "url": "https://www.scb.se/publikation/62804"
+          "href": "/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/utlandska-forskarexaminerade---vad-gor-de-efter-examen/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/utlandska-forskarexaminerade---vad-gor-de-efter-examen/"
         },
         {
           "text": "Bakgrundsfakta Trender och prognoser. Transportutbildade och yrkeskompetensbevis",
-          "href": "/publikation/62663",
-          "url": "https://www.scb.se/publikation/62663"
+          "href": "/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/trender-och-prognoser-om-utbildning-och-arbetsmarknad/pong/publikationer/transportutbildade-och-yrkeskompetensbevis/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/trender-och-prognoser-om-utbildning-och-arbetsmarknad/pong/publikationer/transportutbildade-och-yrkeskompetensbevis/"
         },
         {
           "text": "EU/EES-medborgare och deras anhöriga",
-          "href": "/publikation/62558",
-          "url": "https://www.scb.se/publikation/62558"
+          "href": "/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/euees-medborgare-och-deras-anhoriga/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/euees-medborgare-och-deras-anhoriga/"
         },
         {
           "text": "Små och medelstora företag: erfarenheter av internationell rekrytering",
-          "href": "/publikation/62293",
-          "url": "https://www.scb.se/publikation/62293"
+          "href": "/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/sma-och-medelstora-foretag-erfarenheter-av-internationell-rekrytering/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/sma-och-medelstora-foretag-erfarenheter-av-internationell-rekrytering/"
         },
         {
           "text": "Internationella skolor i Sverige",
-          "href": "/publikation/58886",
-          "url": "https://www.scb.se/publikation/58886"
+          "href": "/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/internationella-skolor-i-sverige/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/internationella-skolor-i-sverige/"
         },
         {
           "text": "Anhöriga till arbetskraftsinvandrare från tredje land",
-          "href": "/publikation/59106",
-          "url": "https://www.scb.se/publikation/59106"
+          "href": "/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/anhoriga-till-arbetskraftsinvandrare-fran-tredje-land/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/anhoriga-till-arbetskraftsinvandrare-fran-tredje-land/"
         },
         {
           "text": "Arbetsgivare som anställer arbetskraftsinvandrare från tredje land",
-          "href": "/publikation/58631",
-          "url": "https://www.scb.se/publikation/58631"
+          "href": "/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/arbetsgivare-som-anstaller-arbetskraftsinvandrare-fran-tredje-land/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/arbetsgivare-som-anstaller-arbetskraftsinvandrare-fran-tredje-land/"
         },
         {
           "text": "Arbetskraftsinvandrare från tredje land – Delrapport i regeringsuppdraget Work in Sweden",
-          "href": "/publikation/58232",
-          "url": "https://www.scb.se/publikation/58232"
+          "href": "/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/arbetskraftsinvandrare-fran-tredje-land/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/arbetskraftsinvandrare-fran-tredje-land/"
         },
         {
           "text": "Hemvändande svenska medborgare – Delrapport i regeringsuppdraget Work in Sweden",
-          "href": "/publikation/58235",
-          "url": "https://www.scb.se/publikation/58235"
+          "href": "/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/hemvandande-svenska-medborgare/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/hemvandande-svenska-medborgare/"
         },
         {
           "text": "Vård- och omsorgsutbildade samt barn- och fritidsutbildade – En metodstudie kring komvuxutbildade",
-          "href": "/publikation/51291",
-          "url": "https://www.scb.se/publikation/51291"
+          "href": "/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/vard--och-omsorgsutbildade-samt-barn--och-fritidsutbildade-en-metodstudie-kring-komvuxutbildade/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/vard--och-omsorgsutbildade-samt-barn--och-fritidsutbildade-en-metodstudie-kring-komvuxutbildade/"
         },
         {
           "text": "Matchningen på arbetsmarknaden - sambandet mellan utbildning och yrke",
-          "href": "/publikation/37569",
-          "url": "https://www.scb.se/publikation/37569"
+          "href": "/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/matchningen-pa-arbetsmarknaden---sambandet-mellan-utbildning-och-yrke/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/matchningen-pa-arbetsmarknaden---sambandet-mellan-utbildning-och-yrke/"
         },
         {
           "text": "Tema: Vård och omsorgsutbildade – idag och i framtiden",
-          "href": "/publikation/28718",
-          "url": "https://www.scb.se/publikation/28718"
+          "href": "/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/tema-vard-och-omsorgsutbildade--idag-och-i-framtiden/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/tema-vard-och-omsorgsutbildade--idag-och-i-framtiden/"
         },
         {
           "text": "Tema: Arbetsmarknad Ingenjörerna",
-          "href": "/publikation/21037",
-          "url": "https://www.scb.se/publikation/21037"
+          "href": "/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/tema-arbetsmarknad-ingenjorerna/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/tema-arbetsmarknad-ingenjorerna/"
         },
         {
           "text": "Tema: Sysselsättningen 2030 – kan dagens försörjningsbörda bibehållas?",
-          "href": "/publikation/18584",
-          "url": "https://www.scb.se/publikation/18584"
+          "href": "/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/tema-sysselsattningen-2030--kan-dagens-forsorjningsborda-bibehallas/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/analyser-och-prognoser-om-utbildning-och-arbetsmarknad/analyser-om-utbildning-och-arbetsmarknad/pong/publikationer/tema-sysselsattningen-2030--kan-dagens-forsorjningsborda-bibehallas/"
         }
       ],
       "table_headers": [

@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/AM0702",
     "response_url": "https://www.scb.se/AM0702",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/arbetsmarknad/efterfragan-pa-arbetskraft/lediga-jobb-och-rekryteringsbehov/",
-    "fetched_at": "2026-11-23T03:29:14.872529Z",
+    "fetched_at": "2026-11-30T03:31:24.293929Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "536742a30f1e109e3fbcd3b1649b34fc2c0d57bb342205a3da88d376343e2528",
+    "content_sha256": "7cc1ac1ad41f476a0ccbf7d1c01afed357fe3165efc44c932eb4d179931e1d20",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/am0702",
   "summary": "Lediga jobb och rekryteringsbehov (LOR) beskriver efterfrågan på arbetskraft på den svenska arbetsmarknaden. Statistiken visar antalet lediga jobb i ekonomin, arbetsgivarnas erfarenheter av att rekrytera senaste halvåret och yrken där arbetsgivarna saknar arbetskraft.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-11-27",
-  "next_publication_date": "2026-11-27",
+  "next_publication_text": "Nästa publicering: 2027-02-26",
+  "next_publication_date": "2027-02-26",
   "responsible_agency": null,
   "notices": [
     "Statistiken publiceras i tre delar:",
@@ -42,12 +42,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-11-27",
+        "Nästa publicering: 2027-02-26",
         "Lediga jobb och rekryteringsbehov (LOR) beskriver efterfrågan på arbetskraft på den svenska arbetsmarknaden. Statistiken visar antalet lediga jobb i ekonomin, arbetsgivarnas erfarenheter av att rekrytera senaste halvåret och yrken där arbetsgivarna saknar arbetskraft."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-11-27",
+          "text": "Nästa publicering: 2027-02-26",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=AM0702&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=AM0702&period=Forward1Year"
         }
@@ -156,14 +156,14 @@
         }
       ],
       "paragraphs": [
-        "2026-08-28",
-        "Under andra kvartalet fanns det totalt 159 500 lediga jobb på den svenska arbetsmarknaden. Det är 8 procent fler jobb än andra kvartalet 2025, men skillnaden ligger inom osäkerhetsmarginalen."
+        "2026-11-27",
+        "Under tredje kvartalet fanns det totalt 119 400 lediga jobb på den svenska arbetsmarknaden. Det var cirka 9 500 fler jobb än under samma kvartal 2025."
       ],
       "links": [
         {
-          "text": "Efterfrågan på arbetskraft på uppgång",
-          "href": "/hitta-statistik/statistik-efter-amne/arbetsmarknad/efterfragan-pa-arbetskraft/lediga-jobb-och-rekryteringsbehov/pong/statistiknyhet/lediga-jobb-och-rekryteringsbehov-2a-kvartalet-2026/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/arbetsmarknad/efterfragan-pa-arbetskraft/lediga-jobb-och-rekryteringsbehov/pong/statistiknyhet/lediga-jobb-och-rekryteringsbehov-2a-kvartalet-2026/"
+          "text": "Efterfrågan på arbetskraft ökade under tredje kvartalet 2026",
+          "href": "/hitta-statistik/statistik-efter-amne/arbetsmarknad/efterfragan-pa-arbetskraft/lediga-jobb-och-rekryteringsbehov/pong/statistiknyhet/lediga-jobb-och-rekryteringsbehov-3e-kvartalet-2026/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/arbetsmarknad/efterfragan-pa-arbetskraft/lediga-jobb-och-rekryteringsbehov/pong/statistiknyhet/lediga-jobb-och-rekryteringsbehov-3e-kvartalet-2026/"
         },
         {
           "text": "Alla statistiknyheter för denna statistik",
@@ -243,47 +243,47 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Lediga jobb, hela ekonomin efter antal anställda. Kvartal 2024K2 - 2026K2",
+          "text": "Lediga jobb, hela ekonomin efter antal anställda. Kvartal 2024K2 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T01v2",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T01v2"
         },
         {
-          "text": "Lediga jobb, hela ekonomin efter näringsgren SNI 2007. Kvartal 2024K2 - 2026K2",
+          "text": "Lediga jobb, hela ekonomin efter näringsgren SNI 2007. Kvartal 2024K2 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T02v2",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T02v2"
         },
         {
-          "text": "Lediga jobb, hela ekonomin, säsongrensad efter näringsgren SNI 2007. Kvartal 2009K1 - 2026K2",
+          "text": "Lediga jobb, hela ekonomin, säsongrensad efter näringsgren SNI 2007. Kvartal 2009K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T11b",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T11b"
         },
         {
-          "text": "Lediga jobb, hela ekonomin efter region. Kvartal 2024K2 - 2026K2",
+          "text": "Lediga jobb, hela ekonomin efter region. Kvartal 2024K2 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T03v3",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T03v3"
         },
         {
-          "text": "Lediga jobb, hela ekonomin efter sektor. Kvartal 2024K2 - 2026K2",
+          "text": "Lediga jobb, hela ekonomin efter sektor. Kvartal 2024K2 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T04v2",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T04v2"
         },
         {
-          "text": "Lediga jobb per anställning, hela ekonomin efter antal anställda. Kvartal 2024K2 - 2026K2",
+          "text": "Lediga jobb per anställning, hela ekonomin efter antal anställda. Kvartal 2024K2 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T05",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T05"
         },
         {
-          "text": "Lediga jobb per anställning, hela ekonomin efter näringsgren SNI 2007. Kvartal 2024K2 - 2026K2",
+          "text": "Lediga jobb per anställning, hela ekonomin efter näringsgren SNI 2007. Kvartal 2024K2 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T06",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T06"
         },
         {
-          "text": "Lediga jobb per anställning, hela ekonomin efter region. Kvartal 2024K2 - 2026K2",
+          "text": "Lediga jobb per anställning, hela ekonomin efter region. Kvartal 2024K2 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T07v2",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T07v2"
         },
         {
-          "text": "Lediga jobb per anställning, hela ekonomin efter sektor. Kvartal 2024K2 - 2026K2",
+          "text": "Lediga jobb per anställning, hela ekonomin efter sektor. Kvartal 2024K2 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T21",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T21"
         }
@@ -298,40 +298,40 @@
           "Datum"
         ],
         [
-          "Lediga jobb, hela ekonomin efter antal anställda. Kvartal 2024K2 - 2026K2",
-          "2026-08-28"
+          "Lediga jobb, hela ekonomin efter antal anställda. Kvartal 2024K2 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Lediga jobb, hela ekonomin efter näringsgren SNI 2007. Kvartal 2024K2 - 2026K2",
-          "2026-08-28"
+          "Lediga jobb, hela ekonomin efter näringsgren SNI 2007. Kvartal 2024K2 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Lediga jobb, hela ekonomin, säsongrensad efter näringsgren SNI 2007. Kvartal 2009K1 - 2026K2",
-          "2026-08-28"
+          "Lediga jobb, hela ekonomin, säsongrensad efter näringsgren SNI 2007. Kvartal 2009K1 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Lediga jobb, hela ekonomin efter region. Kvartal 2024K2 - 2026K2",
-          "2026-08-28"
+          "Lediga jobb, hela ekonomin efter region. Kvartal 2024K2 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Lediga jobb, hela ekonomin efter sektor. Kvartal 2024K2 - 2026K2",
-          "2026-08-28"
+          "Lediga jobb, hela ekonomin efter sektor. Kvartal 2024K2 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Lediga jobb per anställning, hela ekonomin efter antal anställda. Kvartal 2024K2 - 2026K2",
-          "2026-08-28"
+          "Lediga jobb per anställning, hela ekonomin efter antal anställda. Kvartal 2024K2 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Lediga jobb per anställning, hela ekonomin efter näringsgren SNI 2007. Kvartal 2024K2 - 2026K2",
-          "2026-08-28"
+          "Lediga jobb per anställning, hela ekonomin efter näringsgren SNI 2007. Kvartal 2024K2 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Lediga jobb per anställning, hela ekonomin efter region. Kvartal 2024K2 - 2026K2",
-          "2026-08-28"
+          "Lediga jobb per anställning, hela ekonomin efter region. Kvartal 2024K2 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Lediga jobb per anställning, hela ekonomin efter sektor. Kvartal 2024K2 - 2026K2",
-          "2026-08-28"
+          "Lediga jobb per anställning, hela ekonomin efter sektor. Kvartal 2024K2 - 2026K3",
+          "2026-11-27"
         ]
       ]
     },
@@ -375,17 +375,17 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Lediga jobb i näringslivet efter antal anställda. Kvartal 2024K2 - 2026K2",
+          "text": "Lediga jobb i näringslivet efter antal anställda. Kvartal 2024K2 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T08",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T08"
         },
         {
-          "text": "Lediga jobb i näringslivet efter näringsgren SNI 2007. Kvartal 2024K2 - 2026K2",
+          "text": "Lediga jobb i näringslivet efter näringsgren SNI 2007. Kvartal 2024K2 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T09",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T09"
         },
         {
-          "text": "Lediga jobb i näringslivet efter region. Kvartal 2024K2 - 2026K2",
+          "text": "Lediga jobb i näringslivet efter region. Kvartal 2024K2 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T10",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T10"
         }
@@ -400,16 +400,16 @@
           "Datum"
         ],
         [
-          "Lediga jobb i näringslivet efter antal anställda. Kvartal 2024K2 - 2026K2",
-          "2026-08-28"
+          "Lediga jobb i näringslivet efter antal anställda. Kvartal 2024K2 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Lediga jobb i näringslivet efter näringsgren SNI 2007. Kvartal 2024K2 - 2026K2",
-          "2026-08-28"
+          "Lediga jobb i näringslivet efter näringsgren SNI 2007. Kvartal 2024K2 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Lediga jobb i näringslivet efter region. Kvartal 2024K2 - 2026K2",
-          "2026-08-28"
+          "Lediga jobb i näringslivet efter region. Kvartal 2024K2 - 2026K3",
+          "2026-11-27"
         ]
       ]
     },
@@ -453,32 +453,32 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Rekryteringsaktivitet senaste 6 månaderna efter näringsgren, sektor, antal anställda eller region. Kvartal 2024K3 - 2026K1",
+          "text": "Rekryteringsaktivitet senaste 6 månaderna efter näringsgren, sektor, antal anställda eller region. Kvartal 2024K3 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T12",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T12"
         },
         {
-          "text": "Typ av rekryteringsproblem senaste 6 månaderna efter näringsgren, sektor, antal anställda eller region. Kvartal 2024K3 - 2026K1",
+          "text": "Typ av rekryteringsproblem senaste 6 månaderna efter näringsgren, sektor, antal anställda eller region. Kvartal 2024K3 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T13",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T13"
         },
         {
-          "text": "Åtgärder vid rekryteringsproblem senaste 6 månaderna efter näringsgren, sektor, antal anställda eller region. Kvartal 2024K3 - 2026K1",
+          "text": "Åtgärder vid rekryteringsproblem senaste 6 månaderna efter näringsgren, sektor, antal anställda eller region. Kvartal 2024K3 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T14",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T14"
         },
         {
-          "text": "Lyckats eller inte lyckats rekrytera senaste 6 månaderna efter näringsgren, sektor, antal anställda eller region. Kvartal 2024K3 - 2026K1",
+          "text": "Lyckats eller inte lyckats rekrytera senaste 6 månaderna efter näringsgren, sektor, antal anställda eller region. Kvartal 2024K3 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T15",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T15"
         },
         {
-          "text": "Konsekvenser av att inte lyckas rekrytera senaste 6 månaderna efter näringsgren, sektor, antal anställda eller region. Kvartal 2024K3 - 2026K1",
+          "text": "Konsekvenser av att inte lyckas rekrytera senaste 6 månaderna efter näringsgren, sektor, antal anställda eller region. Kvartal 2024K3 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T16",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T16"
         },
         {
-          "text": "Anställningsplaner på ett års sikt efter näringsgren, sektor, antal anställda eller region. Kvartal 2024K3 - 2026K1",
+          "text": "Anställningsplaner på ett års sikt efter näringsgren, sektor, antal anställda eller region. Kvartal 2024K3 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T17",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AM0702T17"
         }
@@ -493,28 +493,28 @@
           "Datum"
         ],
         [
-          "Rekryteringsaktivitet senaste 6 månaderna efter näringsgren, sektor, antal anställda eller region. Kvartal 2024K3 - 2026K1",
-          "2026-05-29"
+          "Rekryteringsaktivitet senaste 6 månaderna efter näringsgren, sektor, antal anställda eller region. Kvartal 2024K3 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Typ av rekryteringsproblem senaste 6 månaderna efter näringsgren, sektor, antal anställda eller region. Kvartal 2024K3 - 2026K1",
-          "2026-05-29"
+          "Typ av rekryteringsproblem senaste 6 månaderna efter näringsgren, sektor, antal anställda eller region. Kvartal 2024K3 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Åtgärder vid rekryteringsproblem senaste 6 månaderna efter näringsgren, sektor, antal anställda eller region. Kvartal 2024K3 - 2026K1",
-          "2026-05-29"
+          "Åtgärder vid rekryteringsproblem senaste 6 månaderna efter näringsgren, sektor, antal anställda eller region. Kvartal 2024K3 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Lyckats eller inte lyckats rekrytera senaste 6 månaderna efter näringsgren, sektor, antal anställda eller region. Kvartal 2024K3 - 2026K1",
-          "2026-05-29"
+          "Lyckats eller inte lyckats rekrytera senaste 6 månaderna efter näringsgren, sektor, antal anställda eller region. Kvartal 2024K3 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Konsekvenser av att inte lyckas rekrytera senaste 6 månaderna efter näringsgren, sektor, antal anställda eller region. Kvartal 2024K3 - 2026K1",
-          "2026-05-29"
+          "Konsekvenser av att inte lyckas rekrytera senaste 6 månaderna efter näringsgren, sektor, antal anställda eller region. Kvartal 2024K3 - 2026K3",
+          "2026-11-27"
         ],
         [
-          "Anställningsplaner på ett års sikt efter näringsgren, sektor, antal anställda eller region. Kvartal 2024K3 - 2026K1",
-          "2026-05-29"
+          "Anställningsplaner på ett års sikt efter näringsgren, sektor, antal anställda eller region. Kvartal 2024K3 - 2026K3",
+          "2026-11-27"
         ]
       ]
     },
@@ -675,8 +675,8 @@
       "links": [
         {
           "text": "2026 (pdf)",
-          "href": "/contentassets/02b7a5279b2947638230be9a0ccb0927/am0702_kd_2026_v2_20260828.pdf",
-          "url": "https://www.scb.se/contentassets/02b7a5279b2947638230be9a0ccb0927/am0702_kd_2026_v2_20260828.pdf"
+          "href": "/contentassets/02b7a5279b2947638230be9a0ccb0927/am0702_kd_2026_v3_20261127.pdf",
+          "url": "https://www.scb.se/contentassets/02b7a5279b2947638230be9a0ccb0927/am0702_kd_2026_v3_20261127.pdf"
         },
         {
           "text": "2025 (pdf)",
@@ -718,8 +718,8 @@
       "links": [
         {
           "text": "2026 (pdf)",
-          "href": "/contentassets/02b7a5279b2947638230be9a0ccb0927/am0702_staf_2026_v2_20260828.pdf",
-          "url": "https://www.scb.se/contentassets/02b7a5279b2947638230be9a0ccb0927/am0702_staf_2026_v2_20260828.pdf"
+          "href": "/contentassets/02b7a5279b2947638230be9a0ccb0927/am0702_staf_2026_v3_20261127.pdf",
+          "url": "https://www.scb.se/contentassets/02b7a5279b2947638230be9a0ccb0927/am0702_staf_2026_v3_20261127.pdf"
         },
         {
           "text": "2025 (pdf)",

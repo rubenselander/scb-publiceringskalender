@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/AA0003",
     "response_url": "https://www.scb.se/AA0003",
     "canonical_url": "https://www.scb.se/hitta-statistik/temaomraden/integration/regeringsuppdraget-registerdata-for-integration/",
-    "fetched_at": "2026-11-30T03:31:03.977191Z",
+    "fetched_at": "2026-12-07T03:30:04.212339Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "257575beb9f0cb73530b67274bbe919df4d03bc9c173a85885d8a53f7d5972e6",
+    "content_sha256": "7d49a532edd782a9f33ff6bf4e856845dd6e5a4680ca0e8ed9f882bbddcbc37d",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -35,97 +35,19 @@
           "anchor": null
         },
         {
-          "text": "Undersökningen Registerdata för integration upphör",
+          "text": "Ingen fortsatt redovisning av Registerdata för integration (RegInt)",
           "level": 2,
           "anchor": null
         }
       ],
       "paragraphs": [
-        "Under en övergångsperiod kommer SCB att publicera följande tabeller:",
-        "Under 2026 kommer ny integrationsstatistik att publiceras på sidan Integration - statistik och analys . Första publiceringen kommer att ske i april.",
-        "SCB kommer även fortsättningsvis publicera tabellen om socioekonomiskt index efter RegSO."
+        "Statistikproduktionen inom Registerdata för integration (RegInt) har avslutats. Den sista statistiken publicerades under 2025 och avser referensåret 2024. Vi hänvisar till den officiella statistiken om integration, Integration - statistik och analys. Från och med 2025 publiceras även det socioekonomiska indexet och områdestyper inom denna statistik. Statistiken finns tillgänglig på sidan Integration - statistik och analys ."
       ],
       "links": [
         {
           "text": "Integration - statistik och analys",
           "href": "/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/integration/integration--analys/",
           "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/integration/integration--analys/"
-        }
-      ],
-      "table_headers": [],
-      "table_rows": []
-    },
-    {
-      "heading_path": [
-        {
-          "text": "Registerdata för integration",
-          "level": 1,
-          "anchor": null
-        },
-        {
-          "text": "Undersökningen Registerdata för integration upphör",
-          "level": 2,
-          "anchor": null
-        }
-      ],
-      "paragraphs": [
-        "Arbetsmarknadsvariabler efter kommun, kön, utbildningsnivå och bakgrundsvariabel",
-        "Arbetsmarknadsvariabler efter län, kön, utbildningsnivå och bakgrundsvariabel",
-        "Arbetsmarknadsvariabler för riket efter kön, utbildningsnivå och bakgrundsvariabel",
-        "Arbetsmarknadsvariabler efter RegSO, kön och bakgrundsvariabel",
-        "Antal sysselsatta kommunmottagna flyktingar och anhöriga efter antal år efter mottagning, kön och mottagningsår"
-      ],
-      "links": [
-        {
-          "text": "Arbetsmarknadsvariabler efter kommun, kön, utbildningsnivå och bakgrundsvariabel",
-          "href": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__AA__AA0003__AA0003B/IntGr1KomUtbBAS/",
-          "url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__AA__AA0003__AA0003B/IntGr1KomUtbBAS/"
-        },
-        {
-          "text": "Arbetsmarknadsvariabler efter län, kön, utbildningsnivå och bakgrundsvariabel",
-          "href": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__AA__AA0003__AA0003B/IntGr1LanUtbBAS/",
-          "url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__AA__AA0003__AA0003B/IntGr1LanUtbBAS/"
-        },
-        {
-          "text": "Arbetsmarknadsvariabler för riket efter kön, utbildningsnivå och bakgrundsvariabel",
-          "href": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__AA__AA0003__AA0003B/IntGr1RikUtbBAS/",
-          "url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__AA__AA0003__AA0003B/IntGr1RikUtbBAS/"
-        },
-        {
-          "text": "Arbetsmarknadsvariabler efter RegSO, kön och bakgrundsvariabel",
-          "href": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__AA__AA0003__AA0003B/IntGr1RegSOBASN/",
-          "url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__AA__AA0003__AA0003B/IntGr1RegSOBASN/"
-        },
-        {
-          "text": "Antal sysselsatta kommunmottagna flyktingar och anhöriga efter antal år efter mottagning, kön och mottagningsår",
-          "href": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__AA__AA0003__AA0003B/KomMotForvBAS/",
-          "url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__AA__AA0003__AA0003B/KomMotForvBAS/"
-        }
-      ],
-      "table_headers": [],
-      "table_rows": []
-    },
-    {
-      "heading_path": [
-        {
-          "text": "Registerdata för integration",
-          "level": 1,
-          "anchor": null
-        },
-        {
-          "text": "Undersökningen Registerdata för integration upphör",
-          "level": 2,
-          "anchor": null
-        }
-      ],
-      "paragraphs": [
-        "Socioekonomiskt index efter RegSO"
-      ],
-      "links": [
-        {
-          "text": "Socioekonomiskt index efter RegSO",
-          "href": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__LE__LE0105__LE0105E/LE0105IntGr5SocioN/",
-          "url": "https://www.statistikdatabasen.scb.se/pxweb/sv/ssd/START__LE__LE0105__LE0105E/LE0105IntGr5SocioN/"
         }
       ],
       "table_headers": [],

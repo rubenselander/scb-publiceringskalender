@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/PR0501",
     "response_url": "https://www.scb.se/PR0501",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/priser-och-ekonomiska-tendenser/priser/byggnadsprisindex-bpi/",
-    "fetched_at": "2026-11-30T03:34:24.290306Z",
+    "fetched_at": "2026-12-07T03:33:38.046844Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "159aea6f2d9833fcc8210b1fb1982237798194ce6ee607f4c68f42ca26990111",
+    "content_sha256": "94f505ce6feed6b5f755a7955caa1855470d9f8f1565d64e051771a6fa4f7705",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,12 +21,10 @@
   "short_address": "https://www.scb.se/pr0501",
   "summary": "Indexet visar prisutvecklingen för nybyggda bostäder, det vill säga det pris som en byggherre/slutkonsument betalar för ett byggprojekt. Statistiken omfattar flerbostadshus och gruppbyggda småhus. Ett projekt med gruppbyggda småhus kan innehålla ett eller flera småhus.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-12-04",
-  "next_publication_date": "2026-12-04",
+  "next_publication_text": "Nästa publicering: 2027-12-03",
+  "next_publication_date": "2027-12-03",
   "responsible_agency": null,
-  "notices": [
-    "Publiceringen avseende 2024 är framflyttad, information om ny publiceringstidpunkt kommer läggas upp senare."
-  ],
+  "notices": [],
   "tags": [],
   "sections": [
     {
@@ -38,31 +36,16 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-12-04",
+        "Nästa publicering: 2027-12-03",
         "Indexet visar prisutvecklingen för nybyggda bostäder, det vill säga det pris som en byggherre/slutkonsument betalar för ett byggprojekt. Statistiken omfattar flerbostadshus och gruppbyggda småhus. Ett projekt med gruppbyggda småhus kan innehålla ett eller flera småhus."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-12-04",
+          "text": "Nästa publicering: 2027-12-03",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=PR0501&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=PR0501&period=Forward1Year"
         }
       ],
-      "table_headers": [],
-      "table_rows": []
-    },
-    {
-      "heading_path": [
-        {
-          "text": "Byggnadsprisindex (BPI)",
-          "level": 1,
-          "anchor": "h1"
-        }
-      ],
-      "paragraphs": [
-        "Publiceringen avseende 2024 är framflyttad, information om ny publiceringstidpunkt kommer läggas upp senare."
-      ],
-      "links": [],
       "table_headers": [],
       "table_rows": []
     },
@@ -101,7 +84,7 @@
         [
           "Byggnadsprisindex med avdrag för bidrag* samt KPI",
           "Diagram",
-          "2026-02-17"
+          "2026-12-04"
         ]
       ]
     },
@@ -119,12 +102,12 @@
         }
       ],
       "paragraphs": [
-        "Byggnadsprisindex för bostäder (BPI), inkl mervärdesskatt efter hustyp och indexslag. År 1968 - 2024",
-        "2026-02-17"
+        "Byggnadsprisindex för bostäder (BPI), inkl mervärdesskatt efter hustyp och indexslag. År 1968 - 2025",
+        "2026-12-04"
       ],
       "links": [
         {
-          "text": "Byggnadsprisindex för bostäder (BPI), inkl mervärdesskatt efter hustyp och indexslag. År 1968 - 2024",
+          "text": "Byggnadsprisindex för bostäder (BPI), inkl mervärdesskatt efter hustyp och indexslag. År 1968 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ByggIndexAr",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ByggIndexAr"
         }
@@ -146,12 +129,12 @@
         }
       ],
       "paragraphs": [
-        "Byggnadsprisindex för bostäder (BPI), inkl mervärdesskatt efter hustyp och indexslag. Kvartal 1968K1 - 2024K4",
-        "2026-02-17"
+        "Byggnadsprisindex för bostäder (BPI), inkl mervärdesskatt efter hustyp och indexslag. Kvartal 1968K1 - 2025K4",
+        "2026-12-04"
       ],
       "links": [
         {
-          "text": "Byggnadsprisindex för bostäder (BPI), inkl mervärdesskatt efter hustyp och indexslag. Kvartal 1968K1 - 2024K4",
+          "text": "Byggnadsprisindex för bostäder (BPI), inkl mervärdesskatt efter hustyp och indexslag. Kvartal 1968K1 - 2025K4",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ByggIndexKv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ByggIndexKv"
         }
@@ -222,6 +205,7 @@
         }
       ],
       "paragraphs": [
+        "2025 (pdf)",
         "2024 (pdf)",
         "2023 (pdf)",
         "2022 (pdf)",
@@ -249,6 +233,11 @@
         "2000 (pdf)"
       ],
       "links": [
+        {
+          "text": "2025 (pdf)",
+          "href": "/contentassets/3e7a71b8ac644b5c81ee00e4f9a67594/pr0501_kd_2025_261204.pdf",
+          "url": "https://www.scb.se/contentassets/3e7a71b8ac644b5c81ee00e4f9a67594/pr0501_kd_2025_261204.pdf"
+        },
         {
           "text": "2024 (pdf)",
           "href": "/contentassets/3e7a71b8ac644b5c81ee00e4f9a67594/pr0501_kd_2024_260217.pdf",
@@ -397,6 +386,7 @@
         }
       ],
       "paragraphs": [
+        "2025 (pdf)",
         "2024 (pdf)",
         "2023 (pdf)",
         "2022 (pdf)",
@@ -417,6 +407,11 @@
         "2007 (pdf)"
       ],
       "links": [
+        {
+          "text": "2025 (pdf)",
+          "href": "/contentassets/3e7a71b8ac644b5c81ee00e4f9a67594/pr0501_staf_2025_261204.pdf",
+          "url": "https://www.scb.se/contentassets/3e7a71b8ac644b5c81ee00e4f9a67594/pr0501_staf_2025_261204.pdf"
+        },
         {
           "text": "2024 (pdf)",
           "href": "/contentassets/3e7a71b8ac644b5c81ee00e4f9a67594/pr0501_staf_2024_260217.pdf",

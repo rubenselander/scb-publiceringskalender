@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/AM0210",
     "response_url": "https://www.scb.se/AM0210",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/arbetsmarknad/utbud-av-arbetskraft/befolkningens-arbetsmarknadsstatus/",
-    "fetched_at": "2026-11-30T03:31:16.169522Z",
+    "fetched_at": "2026-12-07T03:30:17.235165Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "5d9692f12b56d626582f7233d52cf33735ede23b0d2439c18fa9a6209ebd57f6",
+    "content_sha256": "4d7dcaf1eb2221810481f9056da7658042556304d54bee28e0fff27cb9c02964",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/am0210",
   "summary": "BAS, Befolkningens arbetsmarknadsstatus är en statistikprodukt som med hjälp av administrativa data beskriver utbudet av arbetskraft i Sverige. Syftet är att beskriva arbetsmarknadsläget samt utvecklingen över tid. Statistiken redovisar bland annat antalet sysselsatta, arbetslösa och personer utanför arbetskraften för den folkbokförda befolkningen i åldern 15–74 år.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-11-30",
-  "next_publication_date": "2026-11-30",
+  "next_publication_text": "Nästa publicering: 2026-12-22",
+  "next_publication_date": "2026-12-22",
   "responsible_agency": null,
   "notices": [
     "BAS beskriver befolkningen utifrån sex arbetsmarknadsstatusar (sysselsatt, arbetslös, studerande, pensionär, sjuk och övrig). Det är möjligt att med hjälp av statistiken belysa såväl hela befolkningen som mindre grupper, till exempel för detaljerade åldersgrupper på kommunnivå.",
@@ -39,12 +39,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-11-30",
+        "Nästa publicering: 2026-12-22",
         "BAS, Befolkningens arbetsmarknadsstatus är en statistikprodukt som med hjälp av administrativa data beskriver utbudet av arbetskraft i Sverige. Syftet är att beskriva arbetsmarknadsläget samt utvecklingen över tid. Statistiken redovisar bland annat antalet sysselsatta, arbetslösa och personer utanför arbetskraften för den folkbokförda befolkningen i åldern 15–74 år."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-11-30",
+          "text": "Nästa publicering: 2026-12-22",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=AM0210&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=AM0210&period=Forward1Year"
         }
@@ -94,8 +94,8 @@
       ],
       "paragraphs": [
         "Antal sysselsatta, 15-74 år",
-        "5 467 704",
-        "Referenstid: augusti 2026"
+        "5 436 945",
+        "Referenstid: september 2026"
       ],
       "links": [],
       "table_headers": [],
@@ -115,7 +115,7 @@
         }
       ],
       "paragraphs": [
-        "0,8 %",
+        "0,7 %",
         "jämfört med samma period föregående år"
       ],
       "links": [],
@@ -137,8 +137,8 @@
       ],
       "paragraphs": [
         "Sysselsättningsgrad, 20-65 år",
-        "81,6 %",
-        "Referenstid: augusti 2026"
+        "81,5 %",
+        "Referenstid: september 2026"
       ],
       "links": [],
       "table_headers": [],
@@ -158,7 +158,7 @@
         }
       ],
       "paragraphs": [
-        "0,4 %-enheter",
+        "0,3 %-enheter",
         "jämfört med samma period föregående år"
       ],
       "links": [],
@@ -180,8 +180,8 @@
       ],
       "paragraphs": [
         "Arbetslöshet, 20-65 år",
-        "5,2 %",
-        "Referenstid: augusti 2026"
+        "5,0 %",
+        "Referenstid: september 2026"
       ],
       "links": [],
       "table_headers": [],
@@ -222,14 +222,14 @@
         }
       ],
       "paragraphs": [
-        "2026-10-27",
-        "Antalet sysselsatta i åldern 15 till 74 år ökade med 0,8 procent i augusti jämfört med motsvarande månad förra året. Under samma period minskade arbetslösheten till 5,2 procent för personer 20 till 65 år."
+        "2026-11-30",
+        "Antalet sysselsatta i åldern 15 till 74 år ökade med 0,7 procent i september jämfört med motsvarande månad förra året. Under samma period minskade arbetslösheten till 5,0 procent för personer 20 till 65 år."
       ],
       "links": [
         {
-          "text": "12 månader med ökat antal sysselsatta i augusti 2026",
-          "href": "/hitta-statistik/statistik-efter-amne/arbetsmarknad/utbud-av-arbetskraft/befolkningens-arbetsmarknadsstatus/pong/statistiknyhet/befolkningens-arbetsmarknadsstatus-augusti-2026/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/arbetsmarknad/utbud-av-arbetskraft/befolkningens-arbetsmarknadsstatus/pong/statistiknyhet/befolkningens-arbetsmarknadsstatus-augusti-2026/"
+          "text": "Andelen sysselsatta ökade i alla län i september 2026",
+          "href": "/hitta-statistik/statistik-efter-amne/arbetsmarknad/utbud-av-arbetskraft/befolkningens-arbetsmarknadsstatus/pong/statistiknyhet/befolkningens-arbetsmarknadsstatus-september-2026/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/arbetsmarknad/utbud-av-arbetskraft/befolkningens-arbetsmarknadsstatus/pong/statistiknyhet/befolkningens-arbetsmarknadsstatus-september-2026/"
         },
         {
           "text": "Alla statistiknyheter för denna statistik",
@@ -309,12 +309,12 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Arbetsmarknadsstatus efter region, kön, ålder och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M08",
+          "text": "Arbetsmarknadsstatus efter region, kön, ålder och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M09",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArbStatusM",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArbStatusM"
         },
         {
-          "text": "Arbetsmarknadsstatus efter region, kön, ålder och födelseregion. Preliminär statistik. Kvartal 2020K1 - 2026K2",
+          "text": "Arbetsmarknadsstatus efter region, kön, ålder och födelseregion. Preliminär statistik. Kvartal 2020K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArbStatusKv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArbStatusKv"
         },
@@ -324,22 +324,22 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArbStatusAr"
         },
         {
-          "text": "Arbetsmarknadsstatus efter region, huvudsaklig inkomstkälla, kön, ålder och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M08",
+          "text": "Arbetsmarknadsstatus efter region, huvudsaklig inkomstkälla, kön, ålder och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M09",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArbStatFoT1",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArbStatFoT1"
         },
         {
-          "text": "Arbetsmarknadsstatus efter region, arbetsrelaterad inkomstnivå, kön, ålder och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M08",
+          "text": "Arbetsmarknadsstatus efter region, arbetsrelaterad inkomstnivå, kön, ålder och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M09",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArbStatFAT12",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArbStatFAT12"
         },
         {
-          "text": "Arbetsmarknadsstatus efter region, huvudsaklig inkomstkälla, arbetsrelaterad inkomstnivå, kön, ålder och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M08",
+          "text": "Arbetsmarknadsstatus efter region, huvudsaklig inkomstkälla, arbetsrelaterad inkomstnivå, kön, ålder och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M09",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArbStatHuv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArbStatHuv"
         },
         {
-          "text": "Arbetsmarknadsstatus efter region, kön, ålder, utbildningsnivå och födelseregion. Preliminär statistik. Månad  2020M01 - 2026M08",
+          "text": "Arbetsmarknadsstatus efter region, kön, ålder, utbildningsnivå och födelseregion. Preliminär statistik. Månad  2020M01 - 2026M09",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArbStatusUtbM",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArbStatusUtbM"
         }
@@ -354,32 +354,32 @@
           "Datum"
         ],
         [
-          "Arbetsmarknadsstatus efter region, kön, ålder och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M08",
-          "2026-10-27"
+          "Arbetsmarknadsstatus efter region, kön, ålder och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M09",
+          "2026-11-30"
         ],
         [
-          "Arbetsmarknadsstatus efter region, kön, ålder och födelseregion. Preliminär statistik. Kvartal 2020K1 - 2026K2",
-          "2026-08-28"
+          "Arbetsmarknadsstatus efter region, kön, ålder och födelseregion. Preliminär statistik. Kvartal 2020K1 - 2026K3",
+          "2026-11-30"
         ],
         [
           "Arbetsmarknadsstatus efter region, kön, ålder och födelseregion. Preliminär statistik. År 2020 - 2025",
           "2026-05-29"
         ],
         [
-          "Arbetsmarknadsstatus efter region, huvudsaklig inkomstkälla, kön, ålder och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M08",
-          "2026-10-27"
+          "Arbetsmarknadsstatus efter region, huvudsaklig inkomstkälla, kön, ålder och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M09",
+          "2026-11-30"
         ],
         [
-          "Arbetsmarknadsstatus efter region, arbetsrelaterad inkomstnivå, kön, ålder och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M08",
-          "2026-10-27"
+          "Arbetsmarknadsstatus efter region, arbetsrelaterad inkomstnivå, kön, ålder och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M09",
+          "2026-11-30"
         ],
         [
-          "Arbetsmarknadsstatus efter region, huvudsaklig inkomstkälla, arbetsrelaterad inkomstnivå, kön, ålder och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M08",
-          "2026-10-27"
+          "Arbetsmarknadsstatus efter region, huvudsaklig inkomstkälla, arbetsrelaterad inkomstnivå, kön, ålder och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M09",
+          "2026-11-30"
         ],
         [
-          "Arbetsmarknadsstatus efter region, kön, ålder, utbildningsnivå och födelseregion. Preliminär statistik. Månad  2020M01 - 2026M08",
-          "2026-10-27"
+          "Arbetsmarknadsstatus efter region, kön, ålder, utbildningsnivå och födelseregion. Preliminär statistik. Månad  2020M01 - 2026M09",
+          "2026-11-30"
         ]
       ]
     },
@@ -423,32 +423,32 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Arbetsmarknadsstatus efter region, kön, ålder och födelseregion. Slutlig statistik. Månad 2020M01 - 2024M12",
+          "text": "Arbetsmarknadsstatus efter region, kön, ålder och födelseregion. Slutlig statistik. Månad 2020M01 - 2025M12",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZArbStatusM",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZArbStatusM"
         },
         {
-          "text": "Arbetsmarknadsstatus efter region, kön, ålder och födelseregion. Slutlig statistik. Kvartal 2020K1 - 2024K4",
+          "text": "Arbetsmarknadsstatus efter region, kön, ålder och födelseregion. Slutlig statistik. Kvartal 2020K1 - 2025K4",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZArbStatusKv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZArbStatusKv"
         },
         {
-          "text": "Arbetsmarknadsstatus efter region, kön, ålder och födelseregion. Slutlig statistik. År 2020 - 2024",
+          "text": "Arbetsmarknadsstatus efter region, kön, ålder och födelseregion. Slutlig statistik. År 2020 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZArbStatusAr",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZArbStatusAr"
         },
         {
-          "text": "Arbetsmarknadsstatus efter region, huvudsaklig inkomstkälla, kön, ålder och födelseregion. Slutlig statistik. Månad 2020M01 - 2024M12",
+          "text": "Arbetsmarknadsstatus efter region, huvudsaklig inkomstkälla, kön, ålder och födelseregion. Slutlig statistik. Månad 2020M01 - 2025M12",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZArbStatFoT1",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZArbStatFoT1"
         },
         {
-          "text": "Arbetsmarknadsstatus efter region, arbetsrelaterad inkomstnivå, kön, ålder och födelseregion. Slutlig statistik. Månad 2020M01 - 2024M12",
+          "text": "Arbetsmarknadsstatus efter region, arbetsrelaterad inkomstnivå, kön, ålder och födelseregion. Slutlig statistik. Månad 2020M01 - 2025M12",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZArbStatFAT12",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZArbStatFAT12"
         },
         {
-          "text": "Arbetsmarknadsstatus efter region, huvudsaklig inkomstkälla, arbetsrelaterad inkomstnivå, kön, ålder och födelseregion. Slutlig statistik. Månad 2020M01 - 2024M12",
+          "text": "Arbetsmarknadsstatus efter region, huvudsaklig inkomstkälla, arbetsrelaterad inkomstnivå, kön, ålder och födelseregion. Slutlig statistik. Månad 2020M01 - 2025M12",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZArbStatHuv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZArbStatHuv"
         }
@@ -463,28 +463,28 @@
           "Datum"
         ],
         [
-          "Arbetsmarknadsstatus efter region, kön, ålder och födelseregion. Slutlig statistik. Månad 2020M01 - 2024M12",
-          "2025-11-28"
+          "Arbetsmarknadsstatus efter region, kön, ålder och födelseregion. Slutlig statistik. Månad 2020M01 - 2025M12",
+          "2026-11-30"
         ],
         [
-          "Arbetsmarknadsstatus efter region, kön, ålder och födelseregion. Slutlig statistik. Kvartal 2020K1 - 2024K4",
-          "2025-11-28"
+          "Arbetsmarknadsstatus efter region, kön, ålder och födelseregion. Slutlig statistik. Kvartal 2020K1 - 2025K4",
+          "2026-11-30"
         ],
         [
-          "Arbetsmarknadsstatus efter region, kön, ålder och födelseregion. Slutlig statistik. År 2020 - 2024",
-          "2025-11-28"
+          "Arbetsmarknadsstatus efter region, kön, ålder och födelseregion. Slutlig statistik. År 2020 - 2025",
+          "2026-11-30"
         ],
         [
-          "Arbetsmarknadsstatus efter region, huvudsaklig inkomstkälla, kön, ålder och födelseregion. Slutlig statistik. Månad 2020M01 - 2024M12",
-          "2025-11-28"
+          "Arbetsmarknadsstatus efter region, huvudsaklig inkomstkälla, kön, ålder och födelseregion. Slutlig statistik. Månad 2020M01 - 2025M12",
+          "2026-11-30"
         ],
         [
-          "Arbetsmarknadsstatus efter region, arbetsrelaterad inkomstnivå, kön, ålder och födelseregion. Slutlig statistik. Månad 2020M01 - 2024M12",
-          "2025-11-28"
+          "Arbetsmarknadsstatus efter region, arbetsrelaterad inkomstnivå, kön, ålder och födelseregion. Slutlig statistik. Månad 2020M01 - 2025M12",
+          "2026-11-30"
         ],
         [
-          "Arbetsmarknadsstatus efter region, huvudsaklig inkomstkälla, arbetsrelaterad inkomstnivå, kön, ålder och födelseregion. Slutlig statistik. Månad 2020M01 - 2024M12",
-          "2025-11-28"
+          "Arbetsmarknadsstatus efter region, huvudsaklig inkomstkälla, arbetsrelaterad inkomstnivå, kön, ålder och födelseregion. Slutlig statistik. Månad 2020M01 - 2025M12",
+          "2026-11-30"
         ]
       ]
     },
@@ -528,22 +528,22 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Arbetsmarknadsstatus efter region, kön, ålder och födelseregion. Årligt register. År 2020 - 2024",
+          "text": "Arbetsmarknadsstatus efter region, kön, ålder och födelseregion. Årligt register. År 2020 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegArbStatus",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegArbStatus"
         },
         {
-          "text": "Arbetsmarknadsstatus efter region, huvudsaklig inkomstkälla, kön, ålder och födelseregion. Årligt register. År 2020 - 2024",
+          "text": "Arbetsmarknadsstatus efter region, huvudsaklig inkomstkälla, kön, ålder och födelseregion. Årligt register. År 2020 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegArbStatFoT1",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegArbStatFoT1"
         },
         {
-          "text": "Arbetsmarknadsstatus efter region, arbetsrelaterad inkomstnivå, kön, ålder och födelseregion. Årligt register. År 2020 - 2024",
+          "text": "Arbetsmarknadsstatus efter region, arbetsrelaterad inkomstnivå, kön, ålder och födelseregion. Årligt register. År 2020 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegArbStatFAT12",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegArbStatFAT12"
         },
         {
-          "text": "Arbetsmarknadsstatus efter region, huvudsaklig inkomstkälla, arbetsrelaterad inkomstnivå, kön, ålder och födelseregion. Årligt register. År 2020 - 2024",
+          "text": "Arbetsmarknadsstatus efter region, huvudsaklig inkomstkälla, arbetsrelaterad inkomstnivå, kön, ålder och födelseregion. Årligt register. År 2020 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegArbStatHuv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegArbStatHuv"
         }
@@ -558,20 +558,20 @@
           "Datum"
         ],
         [
-          "Arbetsmarknadsstatus efter region, kön, ålder och födelseregion. Årligt register. År 2020 - 2024",
-          "2025-11-28"
+          "Arbetsmarknadsstatus efter region, kön, ålder och födelseregion. Årligt register. År 2020 - 2025",
+          "2026-11-30"
         ],
         [
-          "Arbetsmarknadsstatus efter region, huvudsaklig inkomstkälla, kön, ålder och födelseregion. Årligt register. År 2020 - 2024",
-          "2025-11-28"
+          "Arbetsmarknadsstatus efter region, huvudsaklig inkomstkälla, kön, ålder och födelseregion. Årligt register. År 2020 - 2025",
+          "2026-11-30"
         ],
         [
-          "Arbetsmarknadsstatus efter region, arbetsrelaterad inkomstnivå, kön, ålder och födelseregion. Årligt register. År 2020 - 2024",
-          "2025-11-28"
+          "Arbetsmarknadsstatus efter region, arbetsrelaterad inkomstnivå, kön, ålder och födelseregion. Årligt register. År 2020 - 2025",
+          "2026-11-30"
         ],
         [
-          "Arbetsmarknadsstatus efter region, huvudsaklig inkomstkälla, arbetsrelaterad inkomstnivå, kön, ålder och födelseregion. Årligt register. År 2020 - 2024",
-          "2025-11-28"
+          "Arbetsmarknadsstatus efter region, huvudsaklig inkomstkälla, arbetsrelaterad inkomstnivå, kön, ålder och födelseregion. Årligt register. År 2020 - 2025",
+          "2026-11-30"
         ]
       ]
     },
@@ -615,12 +615,12 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M08",
+          "text": "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M09",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArbStDoNMNN",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArbStDoNMNN"
         },
         {
-          "text": "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och födelseregion. Preliminär statistik. Kvartal 2020K1 - 2026K2",
+          "text": "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och födelseregion. Preliminär statistik. Kvartal 2020K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArbStDoNKvNN",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArbStDoNKvNN"
         },
@@ -630,12 +630,12 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArbStDoNArNN"
         },
         {
-          "text": "Sysselsatta 15–74 år efter region, yrkesställning, kön, ålder och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M08",
+          "text": "Sysselsatta 15–74 år efter region, yrkesställning, kön, ålder och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M09",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/YrkStallningM",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/YrkStallningM"
         },
         {
-          "text": "Sysselsatta 15–74 år efter region, yrkesställning, kön, ålder och födelseregion. Preliminär statistik. Kvartal 2020K1 - 2026K2",
+          "text": "Sysselsatta 15–74 år efter region, yrkesställning, kön, ålder och födelseregion. Preliminär statistik. Kvartal 2020K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/YrkStallningKv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/YrkStallningKv"
         },
@@ -645,12 +645,12 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/YrkStallningAr"
         },
         {
-          "text": "Sysselsatta 15–74 år efter region, sektor, kön,  ålder och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M08",
+          "text": "Sysselsatta 15–74 år efter region, sektor, kön,  ålder och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M09",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SektorSyssM",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SektorSyssM"
         },
         {
-          "text": "Sysselsatta 15–74 år efter region, sektor, kön,  ålder och födelseregion. Preliminär statistik. Kvartal 2020K1 - 2026K2",
+          "text": "Sysselsatta 15–74 år efter region, sektor, kön,  ålder och födelseregion. Preliminär statistik. Kvartal 2020K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SektorSyssKv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SektorSyssKv"
         },
@@ -670,36 +670,36 @@
           "Datum"
         ],
         [
-          "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M08",
-          "2026-10-27"
+          "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M09",
+          "2026-11-30"
         ],
         [
-          "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och födelseregion. Preliminär statistik. Kvartal 2020K1 - 2026K2",
-          "2026-08-28"
+          "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och födelseregion. Preliminär statistik. Kvartal 2020K1 - 2026K3",
+          "2026-11-30"
         ],
         [
           "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och födelseregion. Preliminär statistik. År 2020 - 2025",
           "2026-06-12"
         ],
         [
-          "Sysselsatta 15–74 år efter region, yrkesställning, kön, ålder och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M08",
-          "2026-10-27"
+          "Sysselsatta 15–74 år efter region, yrkesställning, kön, ålder och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M09",
+          "2026-11-30"
         ],
         [
-          "Sysselsatta 15–74 år efter region, yrkesställning, kön, ålder och födelseregion. Preliminär statistik. Kvartal 2020K1 - 2026K2",
-          "2026-08-28"
+          "Sysselsatta 15–74 år efter region, yrkesställning, kön, ålder och födelseregion. Preliminär statistik. Kvartal 2020K1 - 2026K3",
+          "2026-11-30"
         ],
         [
           "Sysselsatta 15–74 år efter region, yrkesställning, kön, ålder och födelseregion. Preliminär statistik. År 2020 - 2025",
           "2026-05-29"
         ],
         [
-          "Sysselsatta 15–74 år efter region, sektor, kön,  ålder och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M08",
-          "2026-10-27"
+          "Sysselsatta 15–74 år efter region, sektor, kön,  ålder och födelseregion. Preliminär statistik. Månad 2020M01 - 2026M09",
+          "2026-11-30"
         ],
         [
-          "Sysselsatta 15–74 år efter region, sektor, kön,  ålder och födelseregion. Preliminär statistik. Kvartal 2020K1 - 2026K2",
-          "2026-08-28"
+          "Sysselsatta 15–74 år efter region, sektor, kön,  ålder och födelseregion. Preliminär statistik. Kvartal 2020K1 - 2026K3",
+          "2026-11-30"
         ],
         [
           "Sysselsatta 15–74 år efter region, sektor, kön,  ålder och födelseregion. Preliminär statistik. År 2020 - 2025",
@@ -747,47 +747,47 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och födelseregion. Slutlig statistik. Månad 2020M01 - 2024M12",
+          "text": "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och födelseregion. Slutlig statistik. Månad 2020M01 - 2025M12",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZArbStDoNMN",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZArbStDoNMN"
         },
         {
-          "text": "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och födelseregion. Slutlig statistik. Kvartal 2020K1 - 2024K4",
+          "text": "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och födelseregion. Slutlig statistik. Kvartal 2020K1 - 2025K4",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZArbStDoNKvN",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZArbStDoNKvN"
         },
         {
-          "text": "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och födelseregion. Slutlig statistik. År 2020 - 2024",
+          "text": "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och födelseregion. Slutlig statistik. År 2020 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZArbStDoNArN",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZArbStDoNArN"
         },
         {
-          "text": "Sysselsatta 15–74 år efter region, yrkesställning, kön, ålder och födelseregion. Slutlig statistik. Månad 2020M01 - 2024M12",
+          "text": "Sysselsatta 15–74 år efter region, yrkesställning, kön, ålder och födelseregion. Slutlig statistik. Månad 2020M01 - 2025M12",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZYrkStallningM",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZYrkStallningM"
         },
         {
-          "text": "Sysselsatta 15–74 år efter region, yrkesställning, kön, ålder och födelseregion. Slutlig statistik. Kvartal 2020K1 - 2024K4",
+          "text": "Sysselsatta 15–74 år efter region, yrkesställning, kön, ålder och födelseregion. Slutlig statistik. Kvartal 2020K1 - 2025K4",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZYrkStallningKv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZYrkStallningKv"
         },
         {
-          "text": "Sysselsatta 15–74 år efter region, yrkesställning, kön, ålder och födelseregion. Slutlig statistik. År 2020 - 2024",
+          "text": "Sysselsatta 15–74 år efter region, yrkesställning, kön, ålder och födelseregion. Slutlig statistik. År 2020 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZYrkStallningAr",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZYrkStallningAr"
         },
         {
-          "text": "Sysselsatta 15–74 år efter region, sektor, kön,  ålder och födelseregion. Slutlig statistik. Månad 2020M01 - 2024M12",
+          "text": "Sysselsatta 15–74 år efter region, sektor, kön,  ålder och födelseregion. Slutlig statistik. Månad 2020M01 - 2025M12",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZSektorSyssM",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZSektorSyssM"
         },
         {
-          "text": "Sysselsatta 15–74 år efter region, sektor, kön,  ålder och födelseregion. Slutlig statistik. Kvartal 2020K1 - 2024K4",
+          "text": "Sysselsatta 15–74 år efter region, sektor, kön,  ålder och födelseregion. Slutlig statistik. Kvartal 2020K1 - 2025K4",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZSektorSyssKv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZSektorSyssKv"
         },
         {
-          "text": "Sysselsatta 15–74 år efter region, sektor, kön,  ålder och födelseregion. Slutlig statistik. År 2020 - 2024",
+          "text": "Sysselsatta 15–74 år efter region, sektor, kön,  ålder och födelseregion. Slutlig statistik. År 2020 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZSektorSyssAr",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ZSektorSyssAr"
         }
@@ -802,40 +802,40 @@
           "Datum"
         ],
         [
-          "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och födelseregion. Slutlig statistik. Månad 2020M01 - 2024M12",
-          "2025-11-28"
+          "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och födelseregion. Slutlig statistik. Månad 2020M01 - 2025M12",
+          "2026-11-30"
         ],
         [
-          "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och födelseregion. Slutlig statistik. Kvartal 2020K1 - 2024K4",
-          "2025-11-28"
+          "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och födelseregion. Slutlig statistik. Kvartal 2020K1 - 2025K4",
+          "2026-11-30"
         ],
         [
-          "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och födelseregion. Slutlig statistik. År 2020 - 2024",
-          "2025-11-28"
+          "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och födelseregion. Slutlig statistik. År 2020 - 2025",
+          "2026-11-30"
         ],
         [
-          "Sysselsatta 15–74 år efter region, yrkesställning, kön, ålder och födelseregion. Slutlig statistik. Månad 2020M01 - 2024M12",
-          "2025-11-28"
+          "Sysselsatta 15–74 år efter region, yrkesställning, kön, ålder och födelseregion. Slutlig statistik. Månad 2020M01 - 2025M12",
+          "2026-11-30"
         ],
         [
-          "Sysselsatta 15–74 år efter region, yrkesställning, kön, ålder och födelseregion. Slutlig statistik. Kvartal 2020K1 - 2024K4",
-          "2025-11-28"
+          "Sysselsatta 15–74 år efter region, yrkesställning, kön, ålder och födelseregion. Slutlig statistik. Kvartal 2020K1 - 2025K4",
+          "2026-11-30"
         ],
         [
-          "Sysselsatta 15–74 år efter region, yrkesställning, kön, ålder och födelseregion. Slutlig statistik. År 2020 - 2024",
-          "2025-11-28"
+          "Sysselsatta 15–74 år efter region, yrkesställning, kön, ålder och födelseregion. Slutlig statistik. År 2020 - 2025",
+          "2026-11-30"
         ],
         [
-          "Sysselsatta 15–74 år efter region, sektor, kön,  ålder och födelseregion. Slutlig statistik. Månad 2020M01 - 2024M12",
-          "2025-11-28"
+          "Sysselsatta 15–74 år efter region, sektor, kön,  ålder och födelseregion. Slutlig statistik. Månad 2020M01 - 2025M12",
+          "2026-11-30"
         ],
         [
-          "Sysselsatta 15–74 år efter region, sektor, kön,  ålder och födelseregion. Slutlig statistik. Kvartal 2020K1 - 2024K4",
-          "2025-11-28"
+          "Sysselsatta 15–74 år efter region, sektor, kön,  ålder och födelseregion. Slutlig statistik. Kvartal 2020K1 - 2025K4",
+          "2026-11-30"
         ],
         [
-          "Sysselsatta 15–74 år efter region, sektor, kön,  ålder och födelseregion. Slutlig statistik. År 2020 - 2024",
-          "2025-11-28"
+          "Sysselsatta 15–74 år efter region, sektor, kön,  ålder och födelseregion. Slutlig statistik. År 2020 - 2025",
+          "2026-11-30"
         ]
       ]
     },
@@ -879,37 +879,37 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och födelseregion. Årligt register. År 2020 - 2024",
+          "text": "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och födelseregion. Årligt register. År 2020 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegArbStDoN",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegArbStDoN"
         },
         {
-          "text": "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och utbildningsnivå. Årligt register. År 2020 - 2024",
+          "text": "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och utbildningsnivå. Årligt register. År 2020 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegUtb",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegUtb"
         },
         {
-          "text": "Sysselsatta 15–74 år efter region, yrkesställning, kön, ålder och födelseregion. Årligt register. År 2020 - 2024",
+          "text": "Sysselsatta 15–74 år efter region, yrkesställning, kön, ålder och födelseregion. Årligt register. År 2020 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegYrkStallning",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegYrkStallning"
         },
         {
-          "text": "Sysselsatta 15–74 år efter region, sektor, kön,  ålder och födelseregion. Årligt register. År 2020 - 2024",
+          "text": "Sysselsatta 15–74 år efter region, sektor, kön,  ålder och födelseregion. Årligt register. År 2020 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegSektorSyss",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegSektorSyss"
         },
         {
-          "text": "Sysselsatta 15–74 år efter näringsgren (SNI 2007), yrkesställning, kön, ålder och födelseregion. Årligt register. År 2020 - 2024",
+          "text": "Sysselsatta 15–74 år efter näringsgren (SNI 2007), yrkesställning, kön, ålder och födelseregion. Årligt register. År 2020 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegSNI2007Riket",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegSNI2007Riket"
         },
         {
-          "text": "Sysselsatta 15–74 år efter bostadens belägenhet i förhållande till arbetsställets belägenhet, kommun och kön. Årligt register. År 2020 - 2024",
+          "text": "Sysselsatta 15–74 år efter bostadens belägenhet i förhållande till arbetsställets belägenhet, kommun och kön. Årligt register. År 2020 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegPend1",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegPend1"
         },
         {
-          "text": "Sysselsatta 15–74 år efter bostadskommun, arbetsställekommun och kön. Årligt register. År 2020 - 2024",
+          "text": "Sysselsatta 15–74 år efter bostadskommun, arbetsställekommun och kön. Årligt register. År 2020 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegPend2",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegPend2"
         }
@@ -924,32 +924,32 @@
           "Datum"
         ],
         [
-          "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och födelseregion. Årligt register. År 2020 - 2024",
-          "2025-11-28"
+          "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och födelseregion. Årligt register. År 2020 - 2025",
+          "2026-11-30"
         ],
         [
-          "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och utbildningsnivå. Årligt register. År 2020 - 2024",
-          "2025-11-28"
+          "Sysselsatta 15–74 år efter region, kön, näringsgren (SNI 2007) och utbildningsnivå. Årligt register. År 2020 - 2025",
+          "2026-11-30"
         ],
         [
-          "Sysselsatta 15–74 år efter region, yrkesställning, kön, ålder och födelseregion. Årligt register. År 2020 - 2024",
-          "2025-11-28"
+          "Sysselsatta 15–74 år efter region, yrkesställning, kön, ålder och födelseregion. Årligt register. År 2020 - 2025",
+          "2026-11-30"
         ],
         [
-          "Sysselsatta 15–74 år efter region, sektor, kön,  ålder och födelseregion. Årligt register. År 2020 - 2024",
-          "2025-11-28"
+          "Sysselsatta 15–74 år efter region, sektor, kön,  ålder och födelseregion. Årligt register. År 2020 - 2025",
+          "2026-11-30"
         ],
         [
-          "Sysselsatta 15–74 år efter näringsgren (SNI 2007), yrkesställning, kön, ålder och födelseregion. Årligt register. År 2020 - 2024",
-          "2025-11-28"
+          "Sysselsatta 15–74 år efter näringsgren (SNI 2007), yrkesställning, kön, ålder och födelseregion. Årligt register. År 2020 - 2025",
+          "2026-11-30"
         ],
         [
-          "Sysselsatta 15–74 år efter bostadens belägenhet i förhållande till arbetsställets belägenhet, kommun och kön. Årligt register. År 2020 - 2024",
-          "2025-11-28"
+          "Sysselsatta 15–74 år efter bostadens belägenhet i förhållande till arbetsställets belägenhet, kommun och kön. Årligt register. År 2020 - 2025",
+          "2026-11-30"
         ],
         [
-          "Sysselsatta 15–74 år efter bostadskommun, arbetsställekommun och kön. Årligt register. År 2020 - 2024",
-          "2025-11-28"
+          "Sysselsatta 15–74 år efter bostadskommun, arbetsställekommun och kön. Årligt register. År 2020 - 2025",
+          "2026-11-30"
         ]
       ]
     },
@@ -1008,17 +1008,17 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegDesoSektor"
         },
         {
-          "text": "Arbetsmarknadsstatus efter bostadens belägenhet, region (DeSO/RegSO), kön och ålder. Årligt register.  År 2020 - 2024",
+          "text": "Arbetsmarknadsstatus efter bostadens belägenhet, region (DeSO/RegSO), kön och ålder. Årligt register.  År 2020 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegDesoStatusN",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegDesoStatusN"
         },
         {
-          "text": "Sysselsatta 15–74 år efter bostadens belägenhet, region (DeSO/RegSO), kön och näringsgren (SNI 2007). Årligt register.  År 2020 - 2024",
+          "text": "Sysselsatta 15–74 år efter bostadens belägenhet, region (DeSO/RegSO), kön och näringsgren (SNI 2007). Årligt register.  År 2020 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegDesoSNI2007N",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegDesoSNI2007N"
         },
         {
-          "text": "Sysselsatta 15–74 år efter bostadens belägenhet, region (DeSO/RegSO), kön och sektor. Årligt register.  År 2020 - 2024",
+          "text": "Sysselsatta 15–74 år efter bostadens belägenhet, region (DeSO/RegSO), kön och sektor. Årligt register.  År 2020 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegDesoSektorN",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ArRegDesoSektorN"
         }
@@ -1045,16 +1045,16 @@
           "2024-11-29"
         ],
         [
-          "Arbetsmarknadsstatus efter bostadens belägenhet, region (DeSO/RegSO), kön och ålder. Årligt register.  År 2020 - 2024",
-          "2025-11-28"
+          "Arbetsmarknadsstatus efter bostadens belägenhet, region (DeSO/RegSO), kön och ålder. Årligt register.  År 2020 - 2025",
+          "2026-11-30"
         ],
         [
-          "Sysselsatta 15–74 år efter bostadens belägenhet, region (DeSO/RegSO), kön och näringsgren (SNI 2007). Årligt register.  År 2020 - 2024",
-          "2025-11-28"
+          "Sysselsatta 15–74 år efter bostadens belägenhet, region (DeSO/RegSO), kön och näringsgren (SNI 2007). Årligt register.  År 2020 - 2025",
+          "2026-11-30"
         ],
         [
-          "Sysselsatta 15–74 år efter bostadens belägenhet, region (DeSO/RegSO), kön och sektor. Årligt register.  År 2020 - 2024",
-          "2025-11-28"
+          "Sysselsatta 15–74 år efter bostadens belägenhet, region (DeSO/RegSO), kön och sektor. Årligt register.  År 2020 - 2025",
+          "2026-11-30"
         ]
       ]
     },
@@ -1098,12 +1098,12 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Nyckeltal från Befolkningens arbetsmarknadsstatus (BAS). Antal sysselsatta efter region. Preliminär statistik.  Månad 2021M01 - 2026M08",
+          "text": "Nyckeltal från Befolkningens arbetsmarknadsstatus (BAS). Antal sysselsatta efter region. Preliminär statistik.  Månad 2021M01 - 2026M09",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NTAM0210A",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NTAM0210A"
         },
         {
-          "text": "Nyckeltal från Befolkningens arbetsmarknadsstatus (BAS). Sysselsättningsgrad och arbetslöshet efter region. Preliminär statistik.  Månad 2024M01 - 2026M08",
+          "text": "Nyckeltal från Befolkningens arbetsmarknadsstatus (BAS). Sysselsättningsgrad och arbetslöshet efter region. Preliminär statistik.  Månad 2024M01 - 2026M09",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NTAM0210C",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NTAM0210C"
         }
@@ -1118,12 +1118,12 @@
           "Datum"
         ],
         [
-          "Nyckeltal från Befolkningens arbetsmarknadsstatus (BAS). Antal sysselsatta efter region. Preliminär statistik.  Månad 2021M01 - 2026M08",
-          "2026-10-27"
+          "Nyckeltal från Befolkningens arbetsmarknadsstatus (BAS). Antal sysselsatta efter region. Preliminär statistik.  Månad 2021M01 - 2026M09",
+          "2026-11-30"
         ],
         [
-          "Nyckeltal från Befolkningens arbetsmarknadsstatus (BAS). Sysselsättningsgrad och arbetslöshet efter region. Preliminär statistik.  Månad 2024M01 - 2026M08",
-          "2026-10-27"
+          "Nyckeltal från Befolkningens arbetsmarknadsstatus (BAS). Sysselsättningsgrad och arbetslöshet efter region. Preliminär statistik.  Månad 2024M01 - 2026M09",
+          "2026-11-30"
         ]
       ]
     },
@@ -1345,6 +1345,7 @@
         }
       ],
       "paragraphs": [
+        "2025 (pdf)",
         "2024 (pdf)",
         "2023 (pdf)",
         "2022 (pdf)",
@@ -1352,6 +1353,11 @@
         "2020 (pdf)"
       ],
       "links": [
+        {
+          "text": "2025 (pdf)",
+          "href": "/contentassets/592dcafe2a3b4e65b8e5434796bab0af/am0210_kd_2025_slutlig_man_20261130.pdf",
+          "url": "https://www.scb.se/contentassets/592dcafe2a3b4e65b8e5434796bab0af/am0210_kd_2025_slutlig_man_20261130.pdf"
+        },
         {
           "text": "2024 (pdf)",
           "href": "/contentassets/592dcafe2a3b4e65b8e5434796bab0af/am0210_kd_2024_slutlig_man_20251128.pdf",
@@ -1405,6 +1411,7 @@
         }
       ],
       "paragraphs": [
+        "2025 (pdf)",
         "2024 (pdf)",
         "2023 (pdf)",
         "2022 (pdf)",
@@ -1412,6 +1419,11 @@
         "2020 (pdf)"
       ],
       "links": [
+        {
+          "text": "2025 (pdf)",
+          "href": "/contentassets/592dcafe2a3b4e65b8e5434796bab0af/am0210_kd_2025_slutlig_ar_20261130.pdf",
+          "url": "https://www.scb.se/contentassets/592dcafe2a3b4e65b8e5434796bab0af/am0210_kd_2025_slutlig_ar_20261130.pdf"
+        },
         {
           "text": "2024 (pdf)",
           "href": "/contentassets/592dcafe2a3b4e65b8e5434796bab0af/am0210_kd_2024_slutlig_ar_20251128.pdf",
@@ -1537,6 +1549,7 @@
         }
       ],
       "paragraphs": [
+        "2025 (pdf)",
         "2024 (pdf)",
         "2023 (pdf)",
         "2022 (pdf)",
@@ -1544,6 +1557,11 @@
         "2020 (pdf)"
       ],
       "links": [
+        {
+          "text": "2025 (pdf)",
+          "href": "/contentassets/592dcafe2a3b4e65b8e5434796bab0af/am0210_staf_2025_slutlig_man_20261130.pdf",
+          "url": "https://www.scb.se/contentassets/592dcafe2a3b4e65b8e5434796bab0af/am0210_staf_2025_slutlig_man_20261130.pdf"
+        },
         {
           "text": "2024 (pdf)",
           "href": "/contentassets/592dcafe2a3b4e65b8e5434796bab0af/am0210_staf_2024_slutlig_man_20251128.pdf",
@@ -1597,6 +1615,7 @@
         }
       ],
       "paragraphs": [
+        "2025 (pdf)",
         "2024 (pdf)",
         "2023 (pdf)",
         "2022 (pdf)",
@@ -1604,6 +1623,11 @@
         "2020 (pdf)"
       ],
       "links": [
+        {
+          "text": "2025 (pdf)",
+          "href": "/contentassets/592dcafe2a3b4e65b8e5434796bab0af/am0210_staf_2025_slutlig_ar_20261130.pdf",
+          "url": "https://www.scb.se/contentassets/592dcafe2a3b4e65b8e5434796bab0af/am0210_staf_2025_slutlig_ar_20261130.pdf"
+        },
         {
           "text": "2024 (pdf)",
           "href": "/contentassets/592dcafe2a3b4e65b8e5434796bab0af/am0210_staf_2024_slutlig_ar_20251128.pdf",
@@ -1699,7 +1723,7 @@
         "Operativa verksamhetsledare (pdf)",
         "Ekonomiskt inaktiva personer i arbetsför ålder - vad gör de? (pdf)",
         "Revidering av preliminär statistik från Befolkningens arbetsmarknadsstatus (pdf)",
-        "Arbetsmarknadsläget kvartal två (pdf)"
+        "Arbetsmarknadsläget kvartal tre (pdf)"
       ],
       "links": [],
       "table_headers": [],

@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/AM0108",
     "response_url": "https://www.scb.se/AM0108",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/arbetsmarknad/loner-och-arbetskostnader/konjunkturstatistik-loner-for-kommuner-klk/",
-    "fetched_at": "2026-11-30T03:31:09.409910Z",
+    "fetched_at": "2026-12-07T03:30:11.223672Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "839508b8b57e7dc356d644360e7cab7fb90200ea278c343c34a7c77788df498d",
+    "content_sha256": "40295f5aca88a4a1a54a875b9ae10c6f296d88ba2d9b14d64b4fc637dee52b61",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/am0108",
   "summary": "Statistiken visar månadsvis utvecklingen av löner och sysselsättning i kommuner. Motsvarande lönestatistik finns även för privat och statlig sektor samt regioner.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-11-30",
-  "next_publication_date": "2026-11-30",
+  "next_publication_text": "Nästa publicering: 2026-12-22",
+  "next_publication_date": "2026-12-22",
   "responsible_agency": {
     "label": "Medlingsinstitutet",
     "link": {
@@ -43,12 +43,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-11-30",
+        "Nästa publicering: 2026-12-22",
         "Statistiken visar månadsvis utvecklingen av löner och sysselsättning i kommuner. Motsvarande lönestatistik finns även för privat och statlig sektor samt regioner."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-11-30",
+          "text": "Nästa publicering: 2026-12-22",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=AM0108&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=AM0108&period=Forward1Year"
         }
@@ -117,12 +117,12 @@
         [
           "Genomsnittlig månadslön för månadsavlönade i kommuner",
           "Tabell",
-          "2026-10-29"
+          "2026-11-30"
         ],
         [
           "Antal arbetade timmar för anställda i kommuner",
           "Tabell",
-          "2026-10-29"
+          "2026-11-30"
         ]
       ]
     },
@@ -166,7 +166,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Genomsnittlig månadslön inom kommuner (KLK). Månad 1999M01 - 2026M08",
+          "text": "Genomsnittlig månadslön inom kommuner (KLK). Månad 1999M01 - 2026M09",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KLKtabell4",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KLKtabell4"
         }
@@ -181,8 +181,8 @@
           "Datum"
         ],
         [
-          "Genomsnittlig månadslön inom kommuner (KLK). Månad 1999M01 - 2026M08",
-          "2026-10-29"
+          "Genomsnittlig månadslön inom kommuner (KLK). Månad 1999M01 - 2026M09",
+          "2026-11-30"
         ]
       ]
     },

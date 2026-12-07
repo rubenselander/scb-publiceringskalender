@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/BO0501",
     "response_url": "https://www.scb.se/BO0501",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/fastigheter/fastighetspriser-och-lagfarter/",
-    "fetched_at": "2026-11-30T03:31:33.934525Z",
+    "fetched_at": "2026-12-07T03:30:33.410962Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "e3de71c44f605c28314754e1c883d6fcbdc100c0dc984c2c0d5db0abdab3f5ec",
+    "content_sha256": "dc6f1cd00aefdc67b2a09f2a2e788898e147a2e565e6030b6b0e1b8512d8465a",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/bo0501",
   "summary": "Statistiken visar prisnivå, prisutveckling och omsättning på fastighetsmarknaden för beviljade överlåtelser som gjorts via inskrivning av lagfart eller inskrivning av tomträttsinnehav. Statistiken är heltäckande för hela fastighetsmarknaden. Inom undersökningen redovisas även heltäckande statistik över försäljning av bostadsrätter.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-12-03",
-  "next_publication_date": "2026-12-03",
+  "next_publication_text": "Nästa publicering: 2027-01-14",
+  "next_publication_date": "2027-01-14",
   "responsible_agency": null,
   "notices": [],
   "tags": [],
@@ -36,12 +36,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-12-03",
+        "Nästa publicering: 2027-01-14",
         "Statistiken visar prisnivå, prisutveckling och omsättning på fastighetsmarknaden för beviljade överlåtelser som gjorts via inskrivning av lagfart eller inskrivning av tomträttsinnehav. Statistiken är heltäckande för hela fastighetsmarknaden. Inom undersökningen redovisas även heltäckande statistik över försäljning av bostadsrätter."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-12-03",
+          "text": "Nästa publicering: 2027-01-14",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=BO0501&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=BO0501&period=Forward1Year"
         }
@@ -250,7 +250,7 @@
         [
           "Småhusbarometern – Fastighetsprisstatistik per månad, hela landet",
           "Diagram",
-          "2026-11-05"
+          "2026-12-03"
         ]
       ]
     },
@@ -396,7 +396,7 @@
         [
           "Småhusbarometern",
           "Tabell",
-          "2026-11-05"
+          "2026-12-03"
         ]
       ]
     },
@@ -649,7 +649,7 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FastprisIFRegionAr"
         },
         {
-          "text": "Fastighetsprisstatistik för småhus (småhusbarometern). Månad 1997M01 - 2026M10",
+          "text": "Fastighetsprisstatistik för småhus (småhusbarometern). Månad 1997M01 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SmahusT1M",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SmahusT1M"
         },
@@ -659,7 +659,7 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FastprisLBRegJordAr"
         },
         {
-          "text": "Fastighetsprisstatistik för småhus (småhusbarometern), där månad avser en tremånadersperiod, se fotnot, efter region. Månad 1997M04 - 2026M10",
+          "text": "Fastighetsprisstatistik för småhus (småhusbarometern), där månad avser en tremånadersperiod, se fotnot, efter region. Månad 1997M04 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SmahusT2M",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SmahusT2M"
         },
@@ -732,16 +732,16 @@
           "2026-06-05"
         ],
         [
-          "Fastighetsprisstatistik för småhus (småhusbarometern). Månad 1997M01 - 2026M10",
-          "2026-11-05"
+          "Fastighetsprisstatistik för småhus (småhusbarometern). Månad 1997M01 - 2026M11",
+          "2026-12-03"
         ],
         [
           "Försålda lantbruk efter region (län, riket) och andel jordbruksvärde. År 1999 - 2025",
           "2026-06-05"
         ],
         [
-          "Fastighetsprisstatistik för småhus (småhusbarometern), där månad avser en tremånadersperiod, se fotnot, efter region. Månad 1997M04 - 2026M10",
-          "2026-11-05"
+          "Fastighetsprisstatistik för småhus (småhusbarometern), där månad avser en tremånadersperiod, se fotnot, efter region. Månad 1997M04 - 2026M11",
+          "2026-12-03"
         ],
         [
           "Försålda lantbruk efter region (län, riket) och andel skogsbruksvärde. År 1999 - 2025",
@@ -1070,7 +1070,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Småhusbarometern, förändring från föregående period och motsvarande period föregående år. Månad 2013M10 - 2026M10",
+          "text": "Småhusbarometern, förändring från föregående period och motsvarande period föregående år. Månad 2013M10 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SnabbStatBO0501",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SnabbStatBO0501"
         }
@@ -1085,8 +1085,8 @@
           "Datum"
         ],
         [
-          "Småhusbarometern, förändring från föregående period och motsvarande period föregående år. Månad 2013M10 - 2026M10",
-          "2026-11-05"
+          "Småhusbarometern, förändring från föregående period och motsvarande period föregående år. Månad 2013M10 - 2026M11",
+          "2026-12-03"
         ]
       ]
     },

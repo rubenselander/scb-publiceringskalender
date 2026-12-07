@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/AM0302",
     "response_url": "https://www.scb.se/AM0302",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/arbetsmarknad/utbud-av-arbetskraft/registerbaserad-lonesummestatistik-lsum/",
-    "fetched_at": "2026-11-30T03:31:17.997034Z",
+    "fetched_at": "2026-12-07T03:30:19.132015Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "4c82300df3cd90acf9ec298805f916dc39bc228ff5a04d1f9a6ed9b6ef03bf9a",
+    "content_sha256": "3fafb1d9d882458a183e14f8c690c704420ba811dffffe0cb52cd11b72015b48",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/am0302",
   "summary": "Statistiken visar lönesummor, preliminär A-skatt och vilka sociala ersättningar som betalas ut. Uppgifterna som baseras på arbetsgivardeklarationer (AGI) och  kontrolluppgifter (KU) kan tas fram efter region, sektor och näringsgren.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-12-03",
-  "next_publication_date": "2026-12-03",
+  "next_publication_text": "Nästa publicering: 2027-09-23",
+  "next_publication_date": "2027-09-23",
   "responsible_agency": null,
   "notices": [],
   "tags": [],
@@ -36,12 +36,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-12-03",
+        "Nästa publicering: 2027-09-23",
         "Statistiken visar lönesummor, preliminär A-skatt och vilka sociala ersättningar som betalas ut. Uppgifterna som baseras på arbetsgivardeklarationer (AGI) och  kontrolluppgifter (KU) kan tas fram efter region, sektor och näringsgren."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-12-03",
+          "text": "Nästa publicering: 2027-09-23",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=AM0302&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=AM0302&period=Forward1Year"
         }
@@ -63,14 +63,14 @@
         }
       ],
       "paragraphs": [
-        "2025-12-03",
-        "Lönesumman ökade med 3,5 procent 2024 jämfört med föregående år."
+        "2026-12-03",
+        "Lönesumman ökade med 3,5 procent 2025 jämfört med föregående år."
       ],
       "links": [
         {
-          "text": "Företag inom energi och miljö hade störst ökning av lönesumman under 2024",
-          "href": "/hitta-statistik/statistik-efter-amne/arbetsmarknad/utbud-av-arbetskraft/registerbaserad-lonesummestatistik-lsum/pong/statistiknyhet/registerbaserad-lonesummestatistik-lsum-2024/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/arbetsmarknad/utbud-av-arbetskraft/registerbaserad-lonesummestatistik-lsum/pong/statistiknyhet/registerbaserad-lonesummestatistik-lsum-2024/"
+          "text": "Lägst ökning av lönesumman inom Tillverknings- och utvinningsindustrin",
+          "href": "/hitta-statistik/statistik-efter-amne/arbetsmarknad/utbud-av-arbetskraft/registerbaserad-lonesummestatistik-lsum/pong/statistiknyhet/registerbaserad-lonesummestatistik-lsum-2025/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/arbetsmarknad/utbud-av-arbetskraft/registerbaserad-lonesummestatistik-lsum/pong/statistiknyhet/registerbaserad-lonesummestatistik-lsum-2025/"
         },
         {
           "text": "Alla statistiknyheter för denna statistik",
@@ -150,7 +150,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Lönesummor, preliminär A-skatt, arbetsställen och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter region. År 1998 - 2024",
+          "text": "Lönesummor, preliminär A-skatt, arbetsställen och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter region. År 1998 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LSUMLan",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LSUMLan"
         },
@@ -170,7 +170,7 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LSUMsektor"
         },
         {
-          "text": "Skattepliktiga sociala ersättningar, preliminär A-skatt och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter typ av ersättning. År 2018 - 2024",
+          "text": "Skattepliktiga sociala ersättningar, preliminär A-skatt och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter typ av ersättning. År 2018 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LSUMSocN",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LSUMSocN"
         },
@@ -185,17 +185,17 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LSUMkommunNatt"
         },
         {
-          "text": "Lönesummor och antalet årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter arbetsställekommun (dagbefolkning) och bostadskommun (nattbefolkning). År 2005 - 2024",
+          "text": "Lönesummor och antalet årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter arbetsställekommun (dagbefolkning) och bostadskommun (nattbefolkning). År 2005 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LSUMkommun",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LSUMkommun"
         },
         {
-          "text": "Lönesummor, preliminär A-skatt, arbetsställen och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter arbetsställets näringsgren SNI 2007 (grov nivå). År 2007 - 2024",
+          "text": "Lönesummor, preliminär A-skatt, arbetsställen och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter arbetsställets näringsgren SNI 2007 (grov nivå). År 2007 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LSUMSNI07",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LSUMSNI07"
         },
         {
-          "text": "Lönesummor, preliminär A-skatt, arbetsställen och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter sektorstillhörighet (enligt BAS). År 2022 - 2024",
+          "text": "Lönesummor, preliminär A-skatt, arbetsställen och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter sektorstillhörighet (enligt BAS). År 2022 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LSUMsektorLN",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LSUMsektorLN"
         }
@@ -210,8 +210,8 @@
           "Datum"
         ],
         [
-          "Lönesummor, preliminär A-skatt, arbetsställen och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter region. År 1998 - 2024",
-          "2025-12-03"
+          "Lönesummor, preliminär A-skatt, arbetsställen och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter region. År 1998 - 2025",
+          "2026-12-03"
         ],
         [
           "Lönesummor, preliminär A-skatt, arbetsställen och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter sektorstillhörighet (enligt RAMS). År 2010 - 2021",
@@ -226,8 +226,8 @@
           "2014-12-04"
         ],
         [
-          "Skattepliktiga sociala ersättningar, preliminär A-skatt och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter typ av ersättning. År 2018 - 2024",
-          "2025-12-03"
+          "Skattepliktiga sociala ersättningar, preliminär A-skatt och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter typ av ersättning. År 2018 - 2025",
+          "2026-12-03"
         ],
         [
           "Skattepliktiga sociala ersättningar, preliminär A-skatt och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter typ av ersättning (Uppdateras ej). År 1998 - 2017",
@@ -238,16 +238,16 @@
           "2026-09-22"
         ],
         [
-          "Lönesummor och antalet årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter arbetsställekommun (dagbefolkning) och bostadskommun (nattbefolkning). År 2005 - 2024",
-          "2025-12-03"
+          "Lönesummor och antalet årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter arbetsställekommun (dagbefolkning) och bostadskommun (nattbefolkning). År 2005 - 2025",
+          "2026-12-03"
         ],
         [
-          "Lönesummor, preliminär A-skatt, arbetsställen och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter arbetsställets näringsgren SNI 2007 (grov nivå). År 2007 - 2024",
-          "2025-12-03"
+          "Lönesummor, preliminär A-skatt, arbetsställen och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter arbetsställets näringsgren SNI 2007 (grov nivå). År 2007 - 2025",
+          "2026-12-03"
         ],
         [
-          "Lönesummor, preliminär A-skatt, arbetsställen och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter sektorstillhörighet (enligt BAS). År 2022 - 2024",
-          "2025-12-03"
+          "Lönesummor, preliminär A-skatt, arbetsställen och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter sektorstillhörighet (enligt BAS). År 2022 - 2025",
+          "2026-12-03"
         ]
       ]
     },
@@ -291,7 +291,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Lönesummor, preliminär A-skatt och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter region och kön. År 2003 - 2024",
+          "text": "Lönesummor, preliminär A-skatt och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter region och kön. År 2003 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LSUMLanKon",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LSUMLanKon"
         },
@@ -306,7 +306,7 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LSUMsektorKon"
         },
         {
-          "text": "Lönesummor, preliminär A-skatt, arbetsställen och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter sektorstillhörighet (enligt BAS) och kön. År 2022 - 2024",
+          "text": "Lönesummor, preliminär A-skatt, arbetsställen och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter sektorstillhörighet (enligt BAS) och kön. År 2022 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LSUMsektorKN",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LSUMsektorKN"
         },
@@ -316,7 +316,7 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LSUMsektorK"
         },
         {
-          "text": "Skattepliktiga sociala ersättningar, preliminär A-skatt och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter typ av ersättning och kön . År 2018 - 2024",
+          "text": "Skattepliktiga sociala ersättningar, preliminär A-skatt och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter typ av ersättning och kön . År 2018 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LSUMSocKonN",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LSUMSocKonN"
         },
@@ -331,12 +331,12 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LSUMkommunkonNatt"
         },
         {
-          "text": "Lönesummor och antalet årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter arbetsställekommun (dagbefolkning) och bostadskommun (nattbefolkning) och kön. År 2005 - 2024",
+          "text": "Lönesummor och antalet årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter arbetsställekommun (dagbefolkning) och bostadskommun (nattbefolkning) och kön. År 2005 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LSUMkommunkon",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LSUMkommunkon"
         },
         {
-          "text": "Lönesummor, preliminär A-skatt, arbetsställen och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter arbetsställets näringsgren SNI 2007 (grov nivå) och kön. År 2007 - 2024",
+          "text": "Lönesummor, preliminär A-skatt, arbetsställen och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter arbetsställets näringsgren SNI 2007 (grov nivå) och kön. År 2007 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LSUMSNIKon07",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LSUMSNIKon07"
         }
@@ -351,8 +351,8 @@
           "Datum"
         ],
         [
-          "Lönesummor, preliminär A-skatt och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter region och kön. År 2003 - 2024",
-          "2025-12-03"
+          "Lönesummor, preliminär A-skatt och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter region och kön. År 2003 - 2025",
+          "2026-12-03"
         ],
         [
           "Lönesummor, preliminär A-skatt och kontrolluppgifter enligt Kontrolluppgiftsregistret (KU) efter arbetsställets näringsgren SNI 2002 (grov nivå) och kön. År 2003 - 2007",
@@ -363,16 +363,16 @@
           "2014-12-04"
         ],
         [
-          "Lönesummor, preliminär A-skatt, arbetsställen och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter sektorstillhörighet (enligt BAS) och kön. År 2022 - 2024",
-          "2025-12-03"
+          "Lönesummor, preliminär A-skatt, arbetsställen och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter sektorstillhörighet (enligt BAS) och kön. År 2022 - 2025",
+          "2026-12-03"
         ],
         [
           "Lönesummor, preliminär A-skatt, arbetsställen och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter sektorstillhörighet (enligt RAMS) och kön. År 2010 - 2021",
           "2022-11-24"
         ],
         [
-          "Skattepliktiga sociala ersättningar, preliminär A-skatt och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter typ av ersättning och kön . År 2018 - 2024",
-          "2025-12-03"
+          "Skattepliktiga sociala ersättningar, preliminär A-skatt och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter typ av ersättning och kön . År 2018 - 2025",
+          "2026-12-03"
         ],
         [
           "Skattepliktiga sociala ersättningar, preliminär A-skatt och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter typ av ersättning och kön (Uppdateras ej). År 2003 - 2017",
@@ -383,12 +383,12 @@
           "2026-09-22"
         ],
         [
-          "Lönesummor och antalet årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter arbetsställekommun (dagbefolkning) och bostadskommun (nattbefolkning) och kön. År 2005 - 2024",
-          "2025-12-03"
+          "Lönesummor och antalet årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter arbetsställekommun (dagbefolkning) och bostadskommun (nattbefolkning) och kön. År 2005 - 2025",
+          "2026-12-03"
         ],
         [
-          "Lönesummor, preliminär A-skatt, arbetsställen och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter arbetsställets näringsgren SNI 2007 (grov nivå) och kön. År 2007 - 2024",
-          "2025-12-03"
+          "Lönesummor, preliminär A-skatt, arbetsställen och antal årssummerade arbetsgivardeklarationer/kontrolluppgifter (ÅrsAgi/KU) efter arbetsställets näringsgren SNI 2007 (grov nivå) och kön. År 2007 - 2025",
+          "2026-12-03"
         ]
       ]
     },
@@ -455,6 +455,7 @@
         }
       ],
       "paragraphs": [
+        "2025 (pdf)",
         "2024 (pdf)",
         "2023 (pdf)",
         "2022 (pdf)",
@@ -486,6 +487,11 @@
         "1996 (pdf)"
       ],
       "links": [
+        {
+          "text": "2025 (pdf)",
+          "href": "/contentassets/1badb9e0dca24c0686f6932b5408657a/am0302_kd_2025_le_20261203.pdf",
+          "url": "https://www.scb.se/contentassets/1badb9e0dca24c0686f6932b5408657a/am0302_kd_2025_le_20261203.pdf"
+        },
         {
           "text": "2024 (pdf)",
           "href": "/contentassets/1badb9e0dca24c0686f6932b5408657a/am0302_kd_2024_le_20251203.pdf",
@@ -654,6 +660,7 @@
         }
       ],
       "paragraphs": [
+        "2025 (pdf)",
         "2024 (pdf)",
         "2023 (pdf)",
         "2022 (pdf)",
@@ -685,6 +692,11 @@
         "1996 (pdf)"
       ],
       "links": [
+        {
+          "text": "2025 (pdf)",
+          "href": "/contentassets/1badb9e0dca24c0686f6932b5408657a/am0302_staf_2025_le_20261203.pdf",
+          "url": "https://www.scb.se/contentassets/1badb9e0dca24c0686f6932b5408657a/am0302_staf_2025_le_20261203.pdf"
+        },
         {
           "text": "2024 (pdf)",
           "href": "/contentassets/1badb9e0dca24c0686f6932b5408657a/am0302_staf_2024_le_20251203.pdf",

@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/AM0101",
     "response_url": "https://www.scb.se/AM0101",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/arbetsmarknad/loner-och-arbetskostnader/konjunkturstatistik-loner-for-privat-sektor-klp/",
-    "fetched_at": "2026-11-30T03:31:06.070186Z",
+    "fetched_at": "2026-12-07T03:30:06.294400Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "2672c8021314c330eb69a595fb9fc1079a7a87faa04835320b3fee500d63ed3f",
+    "content_sha256": "8e87b80d733fc9fe6e8adaf7b5417d499d6f9057a8e0cb598f7a4ef7b8c266c1",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/am0101",
   "summary": "Statistiken visar månadsvis utvecklingen av löner och sysselsättning i privat sektor. Motsvarande lönestatistik finns även för statlig sektor, kommuner och regioner.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-11-30",
-  "next_publication_date": "2026-11-30",
+  "next_publication_text": "Nästa publicering: 2026-12-22",
+  "next_publication_date": "2026-12-22",
   "responsible_agency": {
     "label": "Medlingsinstitutet",
     "link": {
@@ -43,12 +43,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-11-30",
+        "Nästa publicering: 2026-12-22",
         "Statistiken visar månadsvis utvecklingen av löner och sysselsättning i privat sektor. Motsvarande lönestatistik finns även för statlig sektor, kommuner och regioner."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-11-30",
+          "text": "Nästa publicering: 2026-12-22",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=AM0101&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=AM0101&period=Forward1Year"
         }
@@ -92,9 +92,74 @@
       ],
       "paragraphs": [
         "Månadslön för tjänstemän privat sektor",
-        "52 890",
+        "53 310",
         "kronor",
-        "Referenstid: augusti 2026"
+        "Referenstid: september 2026"
+      ],
+      "links": [],
+      "table_headers": [],
+      "table_rows": []
+    },
+    {
+      "heading_path": [
+        {
+          "text": "Konjunkturstatistik, löner för privat sektor (KLP)",
+          "level": 1,
+          "anchor": "h1"
+        },
+        {
+          "text": "Nyckeltal för Sverige",
+          "level": 2,
+          "anchor": "_Nyckeltal"
+        }
+      ],
+      "paragraphs": [
+        "2,9 %",
+        "jämfört med samma period föregående år"
+      ],
+      "links": [],
+      "table_headers": [],
+      "table_rows": []
+    },
+    {
+      "heading_path": [
+        {
+          "text": "Konjunkturstatistik, löner för privat sektor (KLP)",
+          "level": 1,
+          "anchor": "h1"
+        },
+        {
+          "text": "Nyckeltal för Sverige",
+          "level": 2,
+          "anchor": "_Nyckeltal"
+        }
+      ],
+      "paragraphs": [
+        "0,8 %",
+        "jämfört med föregående period"
+      ],
+      "links": [],
+      "table_headers": [],
+      "table_rows": []
+    },
+    {
+      "heading_path": [
+        {
+          "text": "Konjunkturstatistik, löner för privat sektor (KLP)",
+          "level": 1,
+          "anchor": "h1"
+        },
+        {
+          "text": "Nyckeltal för Sverige",
+          "level": 2,
+          "anchor": "_Nyckeltal"
+        }
+      ],
+      "paragraphs": [
+        "Timlön för arbetare privat sektor",
+        "208,90",
+        "kronor",
+        "Referenstid: september 2026"
       ],
       "links": [],
       "table_headers": [],
@@ -135,72 +200,7 @@
         }
       ],
       "paragraphs": [
-        "-0,6 %",
-        "jämfört med föregående period"
-      ],
-      "links": [],
-      "table_headers": [],
-      "table_rows": []
-    },
-    {
-      "heading_path": [
-        {
-          "text": "Konjunkturstatistik, löner för privat sektor (KLP)",
-          "level": 1,
-          "anchor": "h1"
-        },
-        {
-          "text": "Nyckeltal för Sverige",
-          "level": 2,
-          "anchor": "_Nyckeltal"
-        }
-      ],
-      "paragraphs": [
-        "Timlön för arbetare privat sektor",
-        "203,40",
-        "kronor",
-        "Referenstid: augusti 2026"
-      ],
-      "links": [],
-      "table_headers": [],
-      "table_rows": []
-    },
-    {
-      "heading_path": [
-        {
-          "text": "Konjunkturstatistik, löner för privat sektor (KLP)",
-          "level": 1,
-          "anchor": "h1"
-        },
-        {
-          "text": "Nyckeltal för Sverige",
-          "level": 2,
-          "anchor": "_Nyckeltal"
-        }
-      ],
-      "paragraphs": [
-        "2,6 %",
-        "jämfört med samma period föregående år"
-      ],
-      "links": [],
-      "table_headers": [],
-      "table_rows": []
-    },
-    {
-      "heading_path": [
-        {
-          "text": "Konjunkturstatistik, löner för privat sektor (KLP)",
-          "level": 1,
-          "anchor": "h1"
-        },
-        {
-          "text": "Nyckeltal för Sverige",
-          "level": 2,
-          "anchor": "_Nyckeltal"
-        }
-      ],
-      "paragraphs": [
-        "-2,7 %",
+        "2,7 %",
         "jämfört med föregående period"
       ],
       "links": [],
@@ -276,17 +276,17 @@
         [
           "Genomsnittlig timlön för arbetare inom privat sektor",
           "Tabell",
-          "2026-10-29"
+          "2026-11-30"
         ],
         [
           "Genomsnittlig timlön exkl. övertidstillägg för arbetare inom privat sektor",
           "Tabell",
-          "2026-10-29"
+          "2026-11-30"
         ],
         [
           "Genomsnittlig timlön inkl. övertidstillägg för arbetare inom privat sektor",
           "Tabell",
-          "2026-10-29"
+          "2026-11-30"
         ]
       ]
     },
@@ -359,17 +359,17 @@
         [
           "Genomsnittlig månadslön för tjänstemän inom privat sektor",
           "Tabell",
-          "2026-10-29"
+          "2026-11-30"
         ],
         [
           "Genomsnittlig månadslön exkl. rörliga tillägg för tjänstemän inom privat sektor",
           "Tabell",
-          "2026-10-29"
+          "2026-11-30"
         ],
         [
           "Genomsnittlig månadslön inkl. rörliga tillägg för tjänstemän inom privat sektor",
           "Tabell",
-          "2026-10-29"
+          "2026-11-30"
         ]
       ]
     },
@@ -432,7 +432,7 @@
         [
           "Löneutvecklingen inom den privata sektorn för arbetare och tjänstemän",
           "Diagram",
-          "2026-10-29"
+          "2026-11-30"
         ]
       ]
     },
@@ -476,7 +476,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Genomsnittlig timlön för arbetare, privat sektor (KLP) efter näringsgren SNI2007 och övertidstillägg. Månad 2008M01 - 2026M08",
+          "text": "Genomsnittlig timlön för arbetare, privat sektor (KLP) efter näringsgren SNI2007 och övertidstillägg. Månad 2008M01 - 2026M09",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LonArb07Privat",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LonArb07Privat"
         }
@@ -491,8 +491,8 @@
           "Datum"
         ],
         [
-          "Genomsnittlig timlön för arbetare, privat sektor (KLP) efter näringsgren SNI2007 och övertidstillägg. Månad 2008M01 - 2026M08",
-          "2026-10-29"
+          "Genomsnittlig timlön för arbetare, privat sektor (KLP) efter näringsgren SNI2007 och övertidstillägg. Månad 2008M01 - 2026M09",
+          "2026-11-30"
         ]
       ]
     },
@@ -536,12 +536,12 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Nyckeltal och förändringstal: löner för tjänstemän, privat sektor 2026M08",
+          "text": "Nyckeltal och förändringstal: löner för tjänstemän, privat sektor 2026M09",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NTAM0101T",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NTAM0101T"
         },
         {
-          "text": "Nyckeltal och förändringstal: löner för arbetare, privat sektor 2026M08",
+          "text": "Nyckeltal och förändringstal: löner för arbetare, privat sektor 2026M09",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NTAM0101A",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NTAM0101A"
         }
@@ -556,12 +556,12 @@
           "Datum"
         ],
         [
-          "Nyckeltal och förändringstal: löner för tjänstemän, privat sektor 2026M08",
-          "2026-10-29"
+          "Nyckeltal och förändringstal: löner för tjänstemän, privat sektor 2026M09",
+          "2026-11-30"
         ],
         [
-          "Nyckeltal och förändringstal: löner för arbetare, privat sektor 2026M08",
-          "2026-10-29"
+          "Nyckeltal och förändringstal: löner för arbetare, privat sektor 2026M09",
+          "2026-11-30"
         ]
       ]
     },
@@ -605,7 +605,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Genomsnittlig månadslön för tjänstemän, privat sektor (KLP) efter näringsgren SNI2007 och rörliga tillägg. Månad 2008M01 - 2026M08",
+          "text": "Genomsnittlig månadslön för tjänstemän, privat sektor (KLP) efter näringsgren SNI2007 och rörliga tillägg. Månad 2008M01 - 2026M09",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LonTjanst07Privat",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LonTjanst07Privat"
         }
@@ -620,8 +620,8 @@
           "Datum"
         ],
         [
-          "Genomsnittlig månadslön för tjänstemän, privat sektor (KLP) efter näringsgren SNI2007 och rörliga tillägg. Månad 2008M01 - 2026M08",
-          "2026-10-29"
+          "Genomsnittlig månadslön för tjänstemän, privat sektor (KLP) efter näringsgren SNI2007 och rörliga tillägg. Månad 2008M01 - 2026M09",
+          "2026-11-30"
         ]
       ]
     },

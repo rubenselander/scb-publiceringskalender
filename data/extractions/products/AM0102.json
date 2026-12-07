@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/AM0102",
     "response_url": "https://www.scb.se/AM0102",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/arbetsmarknad/loner-och-arbetskostnader/konjunkturstatistik-loner-for-statlig-sektor-kls/",
-    "fetched_at": "2026-11-30T03:31:06.630870Z",
+    "fetched_at": "2026-12-07T03:30:06.841500Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "31913758a0029b1c53db3e6d34f21a3585c3ae1f738d164483d83e99c12210d0",
+    "content_sha256": "8580d07af8566801203aad7c6ca295271b29ecc770fb29405d08d84409be7a1e",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/am0102",
   "summary": "Statistiken visar månadsvis utvecklingen av löner och sysselsättning i statlig sektor. Motsvarande lönestatistik finns även för privat sektor, kommuner och regioner.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-11-30",
-  "next_publication_date": "2026-11-30",
+  "next_publication_text": "Nästa publicering: 2026-12-22",
+  "next_publication_date": "2026-12-22",
   "responsible_agency": {
     "label": "Medlingsinstitutet",
     "link": {
@@ -43,12 +43,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-11-30",
+        "Nästa publicering: 2026-12-22",
         "Statistiken visar månadsvis utvecklingen av löner och sysselsättning i statlig sektor. Motsvarande lönestatistik finns även för privat sektor, kommuner och regioner."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-11-30",
+          "text": "Nästa publicering: 2026-12-22",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=AM0102&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=AM0102&period=Forward1Year"
         }
@@ -122,17 +122,17 @@
         [
           "Antal sysselsatta fördelat på myndighet, statlig sektor",
           "Tabell",
-          "2026-10-29"
+          "2026-11-30"
         ],
         [
           "Genomsnittlig månadslön, efter ålder och kön, statlig sektor",
           "Diagram",
-          "2026-10-29"
+          "2026-11-30"
         ],
         [
           "Genomsnittlig månadslön, statlig sektor",
           "Tabell",
-          "2026-10-29"
+          "2026-11-30"
         ]
       ]
     },
@@ -176,12 +176,12 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Genomsnittlig månadslön för månadsavlönade samt antal sysselsatta inom statlig sektor (KLS) efter myndighet, kön och hel-/deltid. Månad 2010M01 - 2026M08",
+          "text": "Genomsnittlig månadslön för månadsavlönade samt antal sysselsatta inom statlig sektor (KLS) efter myndighet, kön och hel-/deltid. Månad 2010M01 - 2026M09",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KLStabell14LpMan",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KLStabell14LpMan"
         },
         {
-          "text": "Genomsnittlig månadslön för månadsavlönade samt antal sysselsatta inom statlig sektor (KLS) efter näringsgren SNI2007, kön och hel-/deltid. Månad 2010M01 - 2026M08",
+          "text": "Genomsnittlig månadslön för månadsavlönade samt antal sysselsatta inom statlig sektor (KLS) efter näringsgren SNI2007, kön och hel-/deltid. Månad 2010M01 - 2026M09",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KLStab352007LpMan",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KLStab352007LpMan"
         }
@@ -196,12 +196,12 @@
           "Datum"
         ],
         [
-          "Genomsnittlig månadslön för månadsavlönade samt antal sysselsatta inom statlig sektor (KLS) efter myndighet, kön och hel-/deltid. Månad 2010M01 - 2026M08",
-          "2026-10-29"
+          "Genomsnittlig månadslön för månadsavlönade samt antal sysselsatta inom statlig sektor (KLS) efter myndighet, kön och hel-/deltid. Månad 2010M01 - 2026M09",
+          "2026-11-30"
         ],
         [
-          "Genomsnittlig månadslön för månadsavlönade samt antal sysselsatta inom statlig sektor (KLS) efter näringsgren SNI2007, kön och hel-/deltid. Månad 2010M01 - 2026M08",
-          "2026-10-29"
+          "Genomsnittlig månadslön för månadsavlönade samt antal sysselsatta inom statlig sektor (KLS) efter näringsgren SNI2007, kön och hel-/deltid. Månad 2010M01 - 2026M09",
+          "2026-11-30"
         ]
       ]
     },

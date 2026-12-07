@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/UF0209",
     "response_url": "https://www.scb.se/UF0209",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/hogskolevasende/internationell-studentmobilitet-i-hogskolan/",
-    "fetched_at": "2026-11-30T03:35:39.272868Z",
+    "fetched_at": "2026-12-07T03:34:50.282154Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "b1a9a968222704ce62c34afeb67e70b66c4f0b50613c11feb3ee76837b59cf30",
+    "content_sha256": "1527bc657ee4fa739f6514647121dfef085b7f03771072ef982b9026f18221fe",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/uf0209",
   "summary": "Statistiken visar bland annat antal in- och utresande studenter efter kön och ålder, antal utbytesstudenter och så kallade freemover-studenter, samt antal betalande studenter efter geografiskt område och land.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-12-01",
-  "next_publication_date": "2026-12-01",
+  "next_publication_text": "Nästa publicering: 2027-10-21",
+  "next_publication_date": "2027-10-21",
   "responsible_agency": {
     "label": "Universitetskanslersämbetet",
     "link": {
@@ -43,12 +43,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-12-01",
+        "Nästa publicering: 2027-10-21",
         "Statistiken visar bland annat antal in- och utresande studenter efter kön och ålder, antal utbytesstudenter och så kallade freemover-studenter, samt antal betalande studenter efter geografiskt område och land."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-12-01",
+          "text": "Nästa publicering: 2027-10-21",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=UF0209&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=UF0209&period=Forward1Year"
         }
@@ -152,6 +152,11 @@
       "paragraphs": [],
       "links": [
         {
+          "text": "Universitet och högskolor. Internationell studentmobilitet i högskolan 2025/26",
+          "href": "/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/hogskolevasende/internationell-studentmobilitet-i-hogskolan/pong/publikationer/universitet-och-hogskolor.-internationell-studentmobilitet-i-hogskolan-202526",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/hogskolevasende/internationell-studentmobilitet-i-hogskolan/pong/publikationer/universitet-och-hogskolor.-internationell-studentmobilitet-i-hogskolan-202526"
+        },
+        {
           "text": "Universitet och högskolor. Internationell studentmobilitet i högskolan 2024/25",
           "href": "/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/hogskolevasende/internationell-studentmobilitet-i-hogskolan/pong/publikationer/universitet-och-hogskolor.-internationell-studentmobilitet-i-hogskolan-202425",
           "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/hogskolevasende/internationell-studentmobilitet-i-hogskolan/pong/publikationer/universitet-och-hogskolor.-internationell-studentmobilitet-i-hogskolan-202425"
@@ -222,6 +227,11 @@
           "Titel",
           "",
           "Datum"
+        ],
+        [
+          "Universitet och högskolor. Internationell studentmobilitet i högskolan 2025/26",
+          "",
+          "2026-12-01"
         ],
         [
           "Universitet och högskolor. Internationell studentmobilitet i högskolan 2024/25",

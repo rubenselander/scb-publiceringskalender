@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/PR0101",
     "response_url": "https://www.scb.se/PR0101",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/priser-och-ekonomiska-tendenser/priser/konsumentprisindex-kpi/",
-    "fetched_at": "2026-11-30T03:34:21.963084Z",
+    "fetched_at": "2026-12-07T03:33:36.107197Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "a931eeda3bb382a98f319d10fa7812c1a9e1a9acfa0d713f6141514cf16c6636",
+    "content_sha256": "4c4a5e71410f2d07390e7043c7e116a927b46d21b013c4404df5cc1d0acd93bc",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/pr0101",
   "summary": "Indexet mäter den genomsnittliga prisutvecklingen för hela den privata inhemska konsumtionen, de priser konsumenten faktiskt betalar. KPI är det vanliga måttet för kompensations- och inflationsberäkningar i Sverige.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-12-04",
-  "next_publication_date": "2026-12-04",
+  "next_publication_text": "Nästa publicering: 2026-12-11",
+  "next_publication_date": "2026-12-11",
   "responsible_agency": null,
   "notices": [
     "KPI byter klassifikation och basår",
@@ -41,12 +41,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-12-04",
+        "Nästa publicering: 2026-12-11",
         "Indexet mäter den genomsnittliga prisutvecklingen för hela den privata inhemska konsumtionen, de priser konsumenten faktiskt betalar. KPI är det vanliga måttet för kompensations- och inflationsberäkningar i Sverige."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-12-04",
+          "text": "Nästa publicering: 2026-12-11",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=PR0101&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=PR0101&period=Forward1Year"
         }
@@ -174,14 +174,14 @@
         }
       ],
       "paragraphs": [
-        "2026-11-12",
-        "Inflationstakten enligt KPI var 0,9 procent i oktober 2026, vilket var en nedgång från 1,1 procent i september. Månadsförändringen från september till oktober var 0,0 procent enligt KPI. Inflationstakten enligt KPIF (Konsumentprisindex med fast ränta) var 1,1 procent i oktober, en nedgång från 1,5 procent i september."
+        "2026-12-04",
+        "Den preliminära inflationstakten enligt KPI för november 2026 var 1,9 procent, vilket var en uppgång från 0,9 procent i oktober. Månadsförändringen för KPI från oktober till november var 0,6 procent. Den ordinarie publiceringen för november sker den 11 december."
       ],
       "links": [
         {
-          "text": "Inflationstakten enligt KPI var 0,9 procent i oktober 2026",
-          "href": "/hitta-statistik/statistik-efter-amne/priser-och-ekonomiska-tendenser/priser/konsumentprisindex-kpi/pong/statistiknyhet/konsumentprisindex-kpi-oktober-2026/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/priser-och-ekonomiska-tendenser/priser/konsumentprisindex-kpi/pong/statistiknyhet/konsumentprisindex-kpi-oktober-2026/"
+          "text": "Snabb-KPI: Inflationstakten 1,9 procent i november 2026",
+          "href": "/hitta-statistik/statistik-efter-amne/priser-och-ekonomiska-tendenser/priser/konsumentprisindex-kpi/pong/statistiknyhet/snabb-kpi-november-2026/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/priser-och-ekonomiska-tendenser/priser/konsumentprisindex-kpi/pong/statistiknyhet/snabb-kpi-november-2026/"
         },
         {
           "text": "Alla statistiknyheter för denna statistik",
@@ -438,11 +438,6 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPI1980Bransle"
         },
         {
-          "text": "Konsumentprisindex (KPI)/Levnadskostnadsindex utan direkta skatter och sociala förmåner, juli 1914=100. År 1914 - 2025",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPILevindexAr",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPILevindexAr"
-        },
-        {
           "text": "Konsumentprisindex (KPI), totalt, 1980=100 (uppdateras ej efter 2025M12). Månad 1980M01 - 2025M12",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPItotM",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPItotM"
@@ -499,10 +494,6 @@
         [
           "Konsumentprisindex (KPI), el och bränsle, 1980=100.  Månad 2026M01 - 2026M10",
           "2026-11-12"
-        ],
-        [
-          "Konsumentprisindex (KPI)/Levnadskostnadsindex utan direkta skatter och sociala förmåner, juli 1914=100. År 1914 - 2025",
-          "2026-01-15"
         ],
         [
           "Konsumentprisindex (KPI), totalt, 1980=100 (uppdateras ej efter 2025M12). Månad 1980M01 - 2025M12",
@@ -567,11 +558,6 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIKS2020"
         },
         {
-          "text": "Konsumentprisindex med konstant skatt (KPI-KS), årsmedeltal, 1980=100. År 1980 - 2025",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIKSAr",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIKSAr"
-        },
-        {
           "text": "Konsumentprisindex med konstant skatt (KPI-KS), 1980=100 (uppdateras ej efter 2025M12). Månad 1980M01 - 2025M12",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIKS",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIKS"
@@ -589,10 +575,6 @@
         [
           "Konsumentprisindex med konstant skatt (KPI-KS), 2020=100. Månad 1980M01 - 2026M10",
           "2026-11-12"
-        ],
-        [
-          "Konsumentprisindex med konstant skatt (KPI-KS), årsmedeltal, 1980=100. År 1980 - 2025",
-          "2026-01-15"
         ],
         [
           "Konsumentprisindex med konstant skatt (KPI-KS), 1980=100 (uppdateras ej efter 2025M12). Månad 1980M01 - 2025M12",
@@ -870,11 +852,6 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HIKP2025"
         },
         {
-          "text": "Harmoniserat konsumentprisindex, 2015=100. År 1996 - 2025",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HIKPAR22015",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HIKPAR22015"
-        },
-        {
           "text": "Harmoniserat konsumentprisindex (HIKP), 2015=100 (uppdateras ej efter 2025M12). Månad 1996M01 - 2025M12",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HIKP",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HIKP"
@@ -892,10 +869,6 @@
         [
           "Harmoniserat konsumentprisindex (HIKP), 2025=100. Månad 1996M01 - 2026M10",
           "2026-11-12"
-        ],
-        [
-          "Harmoniserat konsumentprisindex, 2015=100. År 1996 - 2025",
-          "2026-01-15"
         ],
         [
           "Harmoniserat konsumentprisindex (HIKP), 2015=100 (uppdateras ej efter 2025M12). Månad 1996M01 - 2025M12",
@@ -948,11 +921,6 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HIKPKS2025"
         },
         {
-          "text": "Harmoniserat konsumentprisindex - KS, 2015=100. År 2003 - 2025",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HIKPCTAR22015",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HIKPCTAR22015"
-        },
-        {
           "text": "Harmoniserat konsumentprisindex med konstant skatt (HIKP-KS), 2015=100 (uppdateras ej efter 2025M12). Månad 2002M12 - 2025M12",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HIKPKS",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HIKPKS"
@@ -970,10 +938,6 @@
         [
           "Harmoniserat konsumentprisindex med konstant skatt (HIKP-KS), 2025=100. Månad 2002M12 - 2026M10",
           "2026-11-12"
-        ],
-        [
-          "Harmoniserat konsumentprisindex - KS, 2015=100. År 2003 - 2025",
-          "2026-01-15"
         ],
         [
           "Harmoniserat konsumentprisindex med konstant skatt (HIKP-KS), 2015=100 (uppdateras ej efter 2025M12). Månad 2002M12 - 2025M12",
@@ -1021,22 +985,22 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Snabb-KPI: preliminära förändringstal för KPI, KPIF och KPIF-XE (två decimaler). Månad 2024M08 - 2026M10",
+          "text": "Snabb-KPI: preliminära förändringstal för KPI, KPIF och KPIF-XE (två decimaler). Månad 2024M08 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SnabbKPI",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SnabbKPI"
         },
         {
-          "text": "Snabb-KPI: preliminära förändringstal för KPI, KPIF och KPIF-XE (en decimal). Månad 2024M09 - 2026M10",
+          "text": "Snabb-KPI: preliminära förändringstal för KPI, KPIF och KPIF-XE (en decimal). Månad 2024M09 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SnabbKPI1d",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SnabbKPI1d"
         },
         {
-          "text": "Snabb-KPI: Preliminära förändringstal, avdelningar (COICOP) enligt KPI. Månad 2026M01 - 2026M10",
+          "text": "Snabb-KPI: Preliminära förändringstal, avdelningar (COICOP) enligt KPI. Månad 2026M01 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SnabbKPIAvdelningar",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SnabbKPIAvdelningar"
         },
         {
-          "text": "Snabb-KPI: Preliminära förändringstal, analysgrupper KPIF. Månad 2026M01 - 2026M10",
+          "text": "Snabb-KPI: Preliminära förändringstal, analysgrupper KPIF. Månad 2026M01 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SnabbKPIFSA",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SnabbKPIFSA"
         }
@@ -1051,20 +1015,20 @@
           "Datum"
         ],
         [
-          "Snabb-KPI: preliminära förändringstal för KPI, KPIF och KPIF-XE (två decimaler). Månad 2024M08 - 2026M10",
-          "2026-11-05"
+          "Snabb-KPI: preliminära förändringstal för KPI, KPIF och KPIF-XE (två decimaler). Månad 2024M08 - 2026M11",
+          "2026-12-04"
         ],
         [
-          "Snabb-KPI: preliminära förändringstal för KPI, KPIF och KPIF-XE (en decimal). Månad 2024M09 - 2026M10",
-          "2026-11-05"
+          "Snabb-KPI: preliminära förändringstal för KPI, KPIF och KPIF-XE (en decimal). Månad 2024M09 - 2026M11",
+          "2026-12-04"
         ],
         [
-          "Snabb-KPI: Preliminära förändringstal, avdelningar (COICOP) enligt KPI. Månad 2026M01 - 2026M10",
-          "2026-11-05"
+          "Snabb-KPI: Preliminära förändringstal, avdelningar (COICOP) enligt KPI. Månad 2026M01 - 2026M11",
+          "2026-12-04"
         ],
         [
-          "Snabb-KPI: Preliminära förändringstal, analysgrupper KPIF. Månad 2026M01 - 2026M10",
-          "2026-11-05"
+          "Snabb-KPI: Preliminära förändringstal, analysgrupper KPIF. Månad 2026M01 - 2026M11",
+          "2026-12-04"
         ]
       ]
     },
@@ -1177,24 +1141,9 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Konsumentprisindex (KPI) fastställda årsmedeltal, totalt, 1980=100. År 1980 - 2025",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIFastAmed",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIFastAmed"
-        },
-        {
           "text": "Konsumentprisindex (KPI) årsmedeltal, totalt, 2020=100. År 2005 - 2025",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPI2020Amed",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPI2020Amed"
-        },
-        {
-          "text": "Konsumentprisindex (KPI) årsmedeltal totalt, skuggindextal, 1980=100. År 1980 - 2025",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPISkuggAr",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPISkuggAr"
-        },
-        {
-          "text": "Konsumentprisindex (KPI) årsmedeltal efter varu-/tjänstegrupp (COICOP), 1980=100. År 1980 - 2025",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPICOI80Ar",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPICOI80Ar"
         }
       ],
       "table_headers": [
@@ -1207,20 +1156,8 @@
           "Datum"
         ],
         [
-          "Konsumentprisindex (KPI) fastställda årsmedeltal, totalt, 1980=100. År 1980 - 2025",
-          "2026-01-15"
-        ],
-        [
           "Konsumentprisindex (KPI) årsmedeltal, totalt, 2020=100. År 2005 - 2025",
           "2026-09-14"
-        ],
-        [
-          "Konsumentprisindex (KPI) årsmedeltal totalt, skuggindextal, 1980=100. År 1980 - 2025",
-          "2026-01-15"
-        ],
-        [
-          "Konsumentprisindex (KPI) årsmedeltal efter varu-/tjänstegrupp (COICOP), 1980=100. År 1980 - 2025",
-          "2026-01-15"
         ]
       ]
     },
@@ -1264,6 +1201,41 @@
       "paragraphs": [],
       "links": [
         {
+          "text": "Konsumentprisindex (KPI) fastställda årsmedeltal, totalt, 1980=100 (uppdateras ej efter 2025). År 1980 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIFastAmed",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIFastAmed"
+        },
+        {
+          "text": "Konsumentprisindex med konstant skatt (KPI-KS), årsmedeltal, 1980=100 (uppdateras ej efter 2025). År 1980 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIKSAr",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIKSAr"
+        },
+        {
+          "text": "Harmoniserat konsumentprisindex, 2015=100 (uppdateras ej efter 2025). År 1996 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HIKPAR22015",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HIKPAR22015"
+        },
+        {
+          "text": "Harmoniserat konsumentprisindex - KS, 2015=100 (uppdateras ej efter 2025). År 2003 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HIKPCTAR22015",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HIKPCTAR22015"
+        },
+        {
+          "text": "Konsumentprisindex (KPI) årsmedeltal totalt, skuggindextal, 1980=100 (uppdateras ej efter 2025). År 1980 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPISkuggAr",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPISkuggAr"
+        },
+        {
+          "text": "Konsumentprisindex (KPI) årsmedeltal efter varu-/tjänstegrupp (COICOP), 1980=100 (uppdateras ej efter 2025). År 1980 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPICOI80Ar",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPICOI80Ar"
+        },
+        {
+          "text": "Konsumentprisindex (KPI)/Levnadskostnadsindex utan direkta skatter och sociala förmåner, juli 1914=100 (uppdateras ej efter 2025). År 1914 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPILevindexAr",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPILevindexAr"
+        },
+        {
           "text": "Konsumentprisindex (KPI) totalt, fastställda tal, 1980=100 (uppdateras ej efter 2005M12). Månad 1980M01 - 2005M12",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIFastM",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIFastM"
@@ -1274,17 +1246,17 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPISkuggM"
         },
         {
-          "text": "Nettoprisindex (NPI), 1980=100. Månad 1980M01 - 2013M12",
+          "text": "Nettoprisindex (NPI), 1980=100 (uppdateras ej efter 2013M12). Månad 1980M01 - 2013M12",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NPIM",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NPIM"
         },
         {
-          "text": "Nettoprisindex (NPI) årsmedeltal, 1980=100. År 1980 - 2013",
+          "text": "Nettoprisindex (NPI) årsmedeltal, 1980=100 (uppdateras ej efter 2013). År 1980 - 2013",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NPIAr",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NPIAr"
         },
         {
-          "text": "Nettoprisindex (NPI), månadsförändring. Månad 1980M01 - 2013M12",
+          "text": "Nettoprisindex (NPI), månadsförändring (uppdateras ej efter 2013M12). Månad 1980M01 - 2013M12",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NPIFFMP",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NPIFFMP"
         },
@@ -1294,22 +1266,22 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NPI12M"
         },
         {
-          "text": "Underliggande inflation, tolvmånaderstal enligt KPIX. Månad 1980M01 - 2015M12",
+          "text": "Underliggande inflation, tolvmånaderstal enligt KPIX (uppdateras ej efter 2015M12). Månad 1980M01 - 2015M12",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIX12M",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIX12M"
         },
         {
-          "text": "Underliggande inflation, tolvmånaderstal enligt UNDINHX. Månad 1980M01 - 2007M09",
+          "text": "Underliggande inflation, tolvmånaderstal enligt UNDINHX (uppdateras ej efter 2007M09). Månad 1980M01 - 2007M09",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/UNDINHX12MNy",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/UNDINHX12MNy"
         },
         {
-          "text": "Underliggande inflation, 1-månadsförändring enligt KPIX. Månad 1980M01 - 2015M12",
+          "text": "Underliggande inflation, 1-månadsförändring enligt KPIX (uppdateras ej efter 2015M12). Månad 1980M01 - 2015M12",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIXFM",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIXFM"
         },
         {
-          "text": "Underliggande inflation, 1-månadsförändring enligt UNDINHX. Månad 1980M01 - 2007M09",
+          "text": "Underliggande inflation, 1-månadsförändring enligt UNDINHX (uppdateras ej efter 2007M09). Månad 1980M01 - 2007M09",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/UNDINHXFM",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/UNDINHXFM"
         },
@@ -1334,6 +1306,34 @@
           "Datum"
         ],
         [
+          "Konsumentprisindex (KPI) fastställda årsmedeltal, totalt, 1980=100 (uppdateras ej efter 2025). År 1980 - 2025",
+          "2026-01-15"
+        ],
+        [
+          "Konsumentprisindex med konstant skatt (KPI-KS), årsmedeltal, 1980=100 (uppdateras ej efter 2025). År 1980 - 2025",
+          "2026-01-15"
+        ],
+        [
+          "Harmoniserat konsumentprisindex, 2015=100 (uppdateras ej efter 2025). År 1996 - 2025",
+          "2026-01-15"
+        ],
+        [
+          "Harmoniserat konsumentprisindex - KS, 2015=100 (uppdateras ej efter 2025). År 2003 - 2025",
+          "2026-01-15"
+        ],
+        [
+          "Konsumentprisindex (KPI) årsmedeltal totalt, skuggindextal, 1980=100 (uppdateras ej efter 2025). År 1980 - 2025",
+          "2026-01-15"
+        ],
+        [
+          "Konsumentprisindex (KPI) årsmedeltal efter varu-/tjänstegrupp (COICOP), 1980=100 (uppdateras ej efter 2025). År 1980 - 2025",
+          "2026-01-15"
+        ],
+        [
+          "Konsumentprisindex (KPI)/Levnadskostnadsindex utan direkta skatter och sociala förmåner, juli 1914=100 (uppdateras ej efter 2025). År 1914 - 2025",
+          "2026-01-15"
+        ],
+        [
           "Konsumentprisindex (KPI) totalt, fastställda tal, 1980=100 (uppdateras ej efter 2005M12). Månad 1980M01 - 2005M12",
           "2006-01-12"
         ],
@@ -1342,15 +1342,15 @@
           "2022-12-14"
         ],
         [
-          "Nettoprisindex (NPI), 1980=100. Månad 1980M01 - 2013M12",
+          "Nettoprisindex (NPI), 1980=100 (uppdateras ej efter 2013M12). Månad 1980M01 - 2013M12",
           "2014-01-14"
         ],
         [
-          "Nettoprisindex (NPI) årsmedeltal, 1980=100. År 1980 - 2013",
+          "Nettoprisindex (NPI) årsmedeltal, 1980=100 (uppdateras ej efter 2013). År 1980 - 2013",
           "2014-01-14"
         ],
         [
-          "Nettoprisindex (NPI), månadsförändring. Månad 1980M01 - 2013M12",
+          "Nettoprisindex (NPI), månadsförändring (uppdateras ej efter 2013M12). Månad 1980M01 - 2013M12",
           "2014-01-14"
         ],
         [
@@ -1358,19 +1358,19 @@
           "2005-01-13"
         ],
         [
-          "Underliggande inflation, tolvmånaderstal enligt KPIX. Månad 1980M01 - 2015M12",
+          "Underliggande inflation, tolvmånaderstal enligt KPIX (uppdateras ej efter 2015M12). Månad 1980M01 - 2015M12",
           "2016-01-14"
         ],
         [
-          "Underliggande inflation, tolvmånaderstal enligt UNDINHX. Månad 1980M01 - 2007M09",
+          "Underliggande inflation, tolvmånaderstal enligt UNDINHX (uppdateras ej efter 2007M09). Månad 1980M01 - 2007M09",
           "2007-10-11"
         ],
         [
-          "Underliggande inflation, 1-månadsförändring enligt KPIX. Månad 1980M01 - 2015M12",
+          "Underliggande inflation, 1-månadsförändring enligt KPIX (uppdateras ej efter 2015M12). Månad 1980M01 - 2015M12",
           "2016-01-14"
         ],
         [
-          "Underliggande inflation, 1-månadsförändring enligt UNDINHX. Månad 1980M01 - 2007M09",
+          "Underliggande inflation, 1-månadsförändring enligt UNDINHX (uppdateras ej efter 2007M09). Månad 1980M01 - 2007M09",
           "2007-10-11"
         ],
         [

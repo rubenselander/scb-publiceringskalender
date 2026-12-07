@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/FM0001",
     "response_url": "https://www.scb.se/FM0001",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/betalningsbalans-och-utlandsstallning/betalningsbalans-och-utlandsstallning/betalningsbalansen-bop/",
-    "fetched_at": "2026-11-30T03:31:55.808514Z",
+    "fetched_at": "2026-12-07T03:30:55.513619Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "d098be15ef9cfabedf99059e6122871dab07287a0f098a236f3a9a43eedf1434",
+    "content_sha256": "ae1225852fb7b17a6801da57367ea2b6af18ab864186009e06761a37327aa385",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/fm0001",
   "summary": "Statistiken visar reala och finansiella transaktioner gentemot utlandet. Betalningsbalansen delas in i bytesbalansen, kapitalbalansen och den finansiella balansen. Utlandsställningen visar ett lands totala nettoskuldsättning.",
   "official_statistics_marker": null,
-  "next_publication_text": "Nästa publicering: 2026-12-04",
-  "next_publication_date": "2026-12-04",
+  "next_publication_text": "Nästa publicering: 2027-01-25",
+  "next_publication_date": "2027-01-25",
   "responsible_agency": {
     "label": "Sveriges riksbank",
     "link": {
@@ -47,12 +47,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-12-04",
+        "Nästa publicering: 2027-01-25",
         "Statistiken visar reala och finansiella transaktioner gentemot utlandet. Betalningsbalansen delas in i bytesbalansen, kapitalbalansen och den finansiella balansen. Utlandsställningen visar ett lands totala nettoskuldsättning."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-12-04",
+          "text": "Nästa publicering: 2027-01-25",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=FM0001&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=FM0001&period=Forward1Year"
         }
@@ -137,9 +137,9 @@
       ],
       "paragraphs": [
         "Bytesbalans",
-        "126,2",
+        "72,3",
         "miljarder kronor",
-        "Referenstid: kvartal 2 2026"
+        "Referenstid: kvartal 3 2026"
       ],
       "links": [],
       "table_headers": [],
@@ -160,9 +160,9 @@
       ],
       "paragraphs": [
         "Finansiell balans",
-        "215,7",
+        "108,9",
         "miljarder kronor",
-        "Referenstid: kvartal 2 2026"
+        "Referenstid: kvartal 3 2026"
       ],
       "links": [],
       "table_headers": [],
@@ -183,9 +183,9 @@
       ],
       "paragraphs": [
         "Utlandsställning",
-        "5 300,7",
+        "5 628,3",
         "miljarder kronor",
-        "Referenstid: kvartal 2 2026"
+        "Referenstid: kvartal 3 2026"
       ],
       "links": [],
       "table_headers": [],
@@ -205,14 +205,14 @@
         }
       ],
       "paragraphs": [
-        "2026-11-05",
-        "Värdet av svenska direktinvesteringstillgångar i utlandet uppgick vid utgången av 2025 till 5 508 miljarder kronor, vilket motsvarar en minskning med 4 procent jämfört med föregående år. Minskningen kan främst härledas till kronans förstärkning under året. Under samma period ökade värdet av utländska direktinvesteringar i Sverige med 1 procent och uppgick till 4 710 miljarder kronor. Avkastningen på svenska direktinvesteringar i utlandet uppgick under 2025 till 532 miljarder kronor, en minskning med 2 procent jämfört med föregående år. Avkastningen på utländska direktinvesteringar i Sverige ökade däremot med 11 procent och uppgick till 368 miljarder kronor."
+        "2026-12-04",
+        "Sveriges utlandsställning har en fortsatt stark utveckling likt de senaste åren, till stor del drivet av en ökning av portföljinvesteringar i utlandet. Finansiella balansen visar nettoutlåning motsvarande 108,9 miljarder kronor. Störst positiv nettopåverkan kommer från portföljinvesteringar följt av finansiella derivat."
       ],
       "links": [
         {
-          "text": "Svenska direktinvesteringstillgångar minskar för första gången sedan 2017",
-          "href": "/hitta-statistik/statistik-efter-amne/betalningsbalans-och-utlandsstallning/betalningsbalans-och-utlandsstallning/betalningsbalansen-bop/pong/statistiknyhet/betalningsbalansen-2025/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/betalningsbalans-och-utlandsstallning/betalningsbalans-och-utlandsstallning/betalningsbalansen-bop/pong/statistiknyhet/betalningsbalansen-2025/"
+          "text": "Sveriges nettotillgång mot utlandet fortsätter att öka",
+          "href": "/hitta-statistik/statistik-efter-amne/betalningsbalans-och-utlandsstallning/betalningsbalans-och-utlandsstallning/betalningsbalansen-bop/pong/statistiknyhet/betalningsbalansen-kv3-2026/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/betalningsbalans-och-utlandsstallning/betalningsbalans-och-utlandsstallning/betalningsbalansen-bop/pong/statistiknyhet/betalningsbalansen-kv3-2026/"
         },
         {
           "text": "Alla statistiknyheter för denna statistik",
@@ -292,12 +292,12 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Betalningsbalansen (korrigerad 2026-10-19)",
-          "href": "/hitta-statistik/statistik-efter-amne/betalningsbalans-och-utlandsstallning/betalningsbalans-och-utlandsstallning/betalningsbalansen-bop/pong/tabell-och-diagram/aktuella-tabeller/betalningsbalansen2/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/betalningsbalans-och-utlandsstallning/betalningsbalans-och-utlandsstallning/betalningsbalansen-bop/pong/tabell-och-diagram/aktuella-tabeller/betalningsbalansen2/"
+          "text": "Betalningsbalansen",
+          "href": "/hitta-statistik/statistik-efter-amne/betalningsbalans-och-utlandsstallning/betalningsbalans-och-utlandsstallning/betalningsbalansen-bop/pong/tabell-och-diagram/aktuella-tabeller/betalningsbalansen/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/betalningsbalans-och-utlandsstallning/betalningsbalans-och-utlandsstallning/betalningsbalansen-bop/pong/tabell-och-diagram/aktuella-tabeller/betalningsbalansen/"
         },
         {
-          "text": "Utlandsställning (korrigerad 2026-10-19)",
+          "text": "Utlandsställning",
           "href": "/hitta-statistik/statistik-efter-amne/betalningsbalans-och-utlandsstallning/betalningsbalans-och-utlandsstallning/betalningsbalansen-bop/pong/tabell-och-diagram/aktuella-tabeller/utlandsstallning/",
           "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/betalningsbalans-och-utlandsstallning/betalningsbalans-och-utlandsstallning/betalningsbalansen-bop/pong/tabell-och-diagram/aktuella-tabeller/utlandsstallning/"
         }
@@ -314,14 +314,14 @@
           "Datum"
         ],
         [
-          "Betalningsbalansen (korrigerad 2026-10-19)",
+          "Betalningsbalansen",
           "Tabell",
-          "2026-09-04"
+          "2026-12-04"
         ],
         [
-          "Utlandsställning (korrigerad 2026-10-19)",
+          "Utlandsställning",
           "Tabell",
-          "2026-09-04"
+          "2026-12-04"
         ]
       ]
     },
@@ -463,12 +463,12 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001BytBAr"
         },
         {
-          "text": "Betalningsbalans. Bytesbalans. Export och import landsgruppsfördelad efter Intra/extra EU samt kontopost. Kvartal 1982K1 - 2026K2",
+          "text": "Betalningsbalans. Bytesbalans. Export och import landsgruppsfördelad efter Intra/extra EU samt kontopost. Kvartal 1982K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001BytBKv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001BytBKv"
         },
         {
-          "text": "Betalningsbalans. Finansiell balans. Transaktioner efter typ av investering och kontopost. Kvartal 1982K1 - 2026K2",
+          "text": "Betalningsbalans. Finansiell balans. Transaktioner efter typ av investering och kontopost. Kvartal 1982K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001FinansBKv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001FinansBKv"
         },
@@ -478,27 +478,27 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001FinansBAr"
         },
         {
-          "text": "Betalningsbalans. Primärinkomst. Export och import efter kontopost. Kvartal 1982K1 - 2026K2",
+          "text": "Betalningsbalans. Primärinkomst. Export och import efter kontopost. Kvartal 1982K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001PInkomstKv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001PInkomstKv"
         },
         {
-          "text": "Betalningsbalans. Revideringar efter kontopost. Kvartal 1990K1 - 2026K1",
+          "text": "Betalningsbalans. Revideringar efter kontopost. Kvartal 1990K1 - 2026K2",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001BetBalRevKv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001BetBalRevKv"
         },
         {
-          "text": "Betalningsbalans. Sekundärinkomst och kapitalbalans. Transaktioner efter kontopost. Kvartal 1982K1 - 2026K2",
+          "text": "Betalningsbalans. Sekundärinkomst och kapitalbalans. Transaktioner efter kontopost. Kvartal 1982K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001SInkomstKv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001SInkomstKv"
         },
         {
-          "text": "Betalningsbalans. Säsongsrensad bytesbalans och kapitalbalans. Transaktioner efter kontopost. Kvartal 2012K1 - 2026K2",
+          "text": "Betalningsbalans. Säsongsrensad bytesbalans och kapitalbalans. Transaktioner efter kontopost. Kvartal 2012K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001BetBSasKv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001BetBSasKv"
         },
         {
-          "text": "Betalningsbalans. Transaktioner efter kontopost. Kvartal 1982K1 - 2026K2",
+          "text": "Betalningsbalans. Transaktioner efter kontopost. Kvartal 1982K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001BetBalKv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001BetBalKv"
         },
@@ -519,43 +519,43 @@
         ],
         [
           "Betalningsbalans. Bytesbalans. Export och import landgruppsfördelad efter intra/extra EU samt kontopost. År 1982 - 2025",
-          "2026-09-04"
+          "2026-12-04"
         ],
         [
-          "Betalningsbalans. Bytesbalans. Export och import landsgruppsfördelad efter Intra/extra EU samt kontopost. Kvartal 1982K1 - 2026K2",
-          "2026-09-04"
+          "Betalningsbalans. Bytesbalans. Export och import landsgruppsfördelad efter Intra/extra EU samt kontopost. Kvartal 1982K1 - 2026K3",
+          "2026-12-04"
         ],
         [
-          "Betalningsbalans. Finansiell balans. Transaktioner efter typ av investering och kontopost. Kvartal 1982K1 - 2026K2",
-          "2026-09-18"
+          "Betalningsbalans. Finansiell balans. Transaktioner efter typ av investering och kontopost. Kvartal 1982K1 - 2026K3",
+          "2026-12-04"
         ],
         [
           "Betalningsbalans. Finansiell balans. Transaktioner efter typ av investering och kontopost. År 1982 - 2025",
-          "2026-09-04"
+          "2026-12-04"
         ],
         [
-          "Betalningsbalans. Primärinkomst. Export och import efter kontopost. Kvartal 1982K1 - 2026K2",
-          "2026-09-04"
+          "Betalningsbalans. Primärinkomst. Export och import efter kontopost. Kvartal 1982K1 - 2026K3",
+          "2026-12-04"
         ],
         [
-          "Betalningsbalans. Revideringar efter kontopost. Kvartal 1990K1 - 2026K1",
-          "2026-09-04"
+          "Betalningsbalans. Revideringar efter kontopost. Kvartal 1990K1 - 2026K2",
+          "2026-12-04"
         ],
         [
-          "Betalningsbalans. Sekundärinkomst och kapitalbalans. Transaktioner efter kontopost. Kvartal 1982K1 - 2026K2",
-          "2026-09-04"
+          "Betalningsbalans. Sekundärinkomst och kapitalbalans. Transaktioner efter kontopost. Kvartal 1982K1 - 2026K3",
+          "2026-12-04"
         ],
         [
-          "Betalningsbalans. Säsongsrensad bytesbalans och kapitalbalans. Transaktioner efter kontopost. Kvartal 2012K1 - 2026K2",
-          "2026-09-04"
+          "Betalningsbalans. Säsongsrensad bytesbalans och kapitalbalans. Transaktioner efter kontopost. Kvartal 2012K1 - 2026K3",
+          "2026-12-04"
         ],
         [
-          "Betalningsbalans. Transaktioner efter kontopost. Kvartal 1982K1 - 2026K2",
-          "2026-09-18"
+          "Betalningsbalans. Transaktioner efter kontopost. Kvartal 1982K1 - 2026K3",
+          "2026-12-04"
         ],
         [
           "Betalningsbalans. Transaktioner efter kontopost. År 1982 - 2025",
-          "2026-09-04"
+          "2026-12-04"
         ]
       ]
     },
@@ -599,17 +599,17 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Utlandsställning. Revideringar efter kontopost. Kvartal 2011K1 - 2026K1",
+          "text": "Utlandsställning. Revideringar efter kontopost. Kvartal 2011K1 - 2026K2",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001UtlRevKv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001UtlRevKv"
         },
         {
-          "text": "Utlandsställning. Räntebärande skuld efter kontopost (fördelad efter sektor och löptid). Kvartal 1997K4 - 2026K2",
+          "text": "Utlandsställning. Räntebärande skuld efter kontopost (fördelad efter sektor och löptid). Kvartal 1997K4 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001RSkuldKv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001RSkuldKv"
         },
         {
-          "text": "Utlandsställning. Tillgångar och skulder efter sektor och kontopost. Kvartal 2006K1 - 2026K2",
+          "text": "Utlandsställning. Tillgångar och skulder efter sektor och kontopost. Kvartal 2006K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001UtlSektorKv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001UtlSektorKv"
         },
@@ -619,7 +619,7 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001UtlSektorAr"
         },
         {
-          "text": "Utlandsställning. Tillgångar och skulder efter valuta och kontopost. Kvartal 2006K1 - 2026K2",
+          "text": "Utlandsställning. Tillgångar och skulder efter valuta och kontopost. Kvartal 2006K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001UtlTSVKKv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001UtlTSVKKv"
         },
@@ -644,32 +644,32 @@
           "Datum"
         ],
         [
-          "Utlandsställning. Revideringar efter kontopost. Kvartal 2011K1 - 2026K1",
-          "2026-09-04"
+          "Utlandsställning. Revideringar efter kontopost. Kvartal 2011K1 - 2026K2",
+          "2026-12-04"
         ],
         [
-          "Utlandsställning. Räntebärande skuld efter kontopost (fördelad efter sektor och löptid). Kvartal 1997K4 - 2026K2",
-          "2026-09-18"
+          "Utlandsställning. Räntebärande skuld efter kontopost (fördelad efter sektor och löptid). Kvartal 1997K4 - 2026K3",
+          "2026-12-04"
         ],
         [
-          "Utlandsställning. Tillgångar och skulder efter sektor och kontopost. Kvartal 2006K1 - 2026K2",
-          "2026-09-18"
+          "Utlandsställning. Tillgångar och skulder efter sektor och kontopost. Kvartal 2006K1 - 2026K3",
+          "2026-12-04"
         ],
         [
           "Utlandsställning. Tillgångar och skulder efter sektor och kontopost. År 1982 - 2025",
-          "2026-09-04"
+          "2026-12-04"
         ],
         [
-          "Utlandsställning. Tillgångar och skulder efter valuta och kontopost. Kvartal 2006K1 - 2026K2",
-          "2026-09-18"
+          "Utlandsställning. Tillgångar och skulder efter valuta och kontopost. Kvartal 2006K1 - 2026K3",
+          "2026-12-04"
         ],
         [
           "Utlandsställning. Tillgångar och skulder efter valuta och kontopost. År 1982 - 2025",
-          "2026-09-04"
+          "2026-12-04"
         ],
         [
           "Utlandsställning. Tillgångar och skulder med direktinvesteringar till marknadsvärde, efter valuta och kontopost. År 1997 - 2025",
-          "2026-09-04"
+          "2026-12-04"
         ]
       ]
     },
@@ -713,7 +713,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Portföljinvesteringar. Nettoflöden efter denomineringsvaluta och kontopost. Kvartal 1998K1 - 2026K2",
+          "text": "Portföljinvesteringar. Nettoflöden efter denomineringsvaluta och kontopost. Kvartal 1998K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001PIKv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001PIKv"
         },
@@ -728,7 +728,7 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001DepM"
         },
         {
-          "text": "Portföljinvesteringar. Utlandets innehav av svenska räntebärande värdepapper efter typ av innehav, sektor och löptid. Kvartal 2019K1 - 2026K2",
+          "text": "Portföljinvesteringar. Utlandets innehav av svenska räntebärande värdepapper efter typ av innehav, sektor och löptid. Kvartal 2019K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001DepK",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001DepK"
         },
@@ -768,20 +768,20 @@
           "Datum"
         ],
         [
-          "Portföljinvesteringar. Nettoflöden efter denomineringsvaluta och kontopost. Kvartal 1998K1 - 2026K2",
-          "2026-09-18"
+          "Portföljinvesteringar. Nettoflöden efter denomineringsvaluta och kontopost. Kvartal 1998K1 - 2026K3",
+          "2026-12-04"
         ],
         [
           "Portföljinvesteringar. Nettoflöden efter denomineringsvaluta och kontopost. År 1998 - 2025",
-          "2026-09-04"
+          "2026-12-04"
         ],
         [
           "Portföljinvesteringar. Utlandets innehav av svenska räntebärande värdepapper efter typ av innehav, sektor och löptid (uppdateras ej). Månad 2006M11 - 2021M06",
           "2021-08-12"
         ],
         [
-          "Portföljinvesteringar. Utlandets innehav av svenska räntebärande värdepapper efter typ av innehav, sektor och löptid. Kvartal 2019K1 - 2026K2",
-          "2026-09-18"
+          "Portföljinvesteringar. Utlandets innehav av svenska räntebärande värdepapper efter typ av innehav, sektor och löptid. Kvartal 2019K1 - 2026K3",
+          "2026-12-04"
         ],
         [
           "Svenska portföljinvesteringar i utlandet efter land och värdepapper. Halvår 2002H2 - 2025H2",
@@ -865,12 +865,12 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001SNI07T03"
         },
         {
-          "text": "Direktinvesteringar. Nettotransaktion efter investeringspost. Kvartal 1998K1 - 2026K2",
+          "text": "Direktinvesteringar. Nettotransaktion efter investeringspost. Kvartal 1998K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001T01",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001T01"
         },
         {
-          "text": "Direktinvesteringar. Nettotransaktion efter land Kvartal 1998K1 - 2026K2",
+          "text": "Direktinvesteringar. Nettotransaktion efter land Kvartal 1998K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001T04Kvb",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FM0001T04Kvb"
         },
@@ -923,19 +923,19 @@
         ],
         [
           "Direktinvesteringar. Nettotransaktion efter bransch SNI 2007. År 2008 - 2025",
-          "2026-09-04"
+          "2026-12-04"
         ],
         [
-          "Direktinvesteringar. Nettotransaktion efter investeringspost. Kvartal 1998K1 - 2026K2",
-          "2026-09-04"
+          "Direktinvesteringar. Nettotransaktion efter investeringspost. Kvartal 1998K1 - 2026K3",
+          "2026-12-04"
         ],
         [
-          "Direktinvesteringar. Nettotransaktion efter land Kvartal 1998K1 - 2026K2",
-          "2026-09-04"
+          "Direktinvesteringar. Nettotransaktion efter land Kvartal 1998K1 - 2026K3",
+          "2026-12-04"
         ],
         [
           "Direktinvesteringar. Nettotransaktion efter land.  År 1998 - 2025",
-          "2026-09-04"
+          "2026-12-04"
         ],
         [
           "Direktinvesteringar. Tillgångar efter bransch SNI 2007. År 2008 - 2025",

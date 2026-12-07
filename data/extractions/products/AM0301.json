@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/AM0301",
     "response_url": "https://www.scb.se/AM0301",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/arbetsmarknad/loner-och-arbetskostnader/arbetskostnadsindex-for-arbetare-och-tjansteman-inom-privat-sektor-aki/",
-    "fetched_at": "2026-11-30T03:31:17.468860Z",
+    "fetched_at": "2026-12-07T03:30:18.313540Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "66aa9fb4f717ace25f4a652f1961274336bf0749ff883d24f48e4f8aee2c8fb1",
+    "content_sha256": "f0115fb652f44802b42a5635f0c267ab2f4f2b3cab57a0cd188d349d5de78396",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/am0301",
   "summary": "AKI mäter och beskriver utvecklingen av den totala arbetskostnaden för arbetare och tjänstemän för olika branscher inom privat sektor månadsvis. Arbetskostnaden består av lön inklusive rörliga lönetillägg, förmåner, sjuklön och arbetsgivaravgifter. Indextalen används för att göra prisjusteringar enligt avtal mellan företag, för att bedöma det nationella ekonomiska läget och för indexreglering av avtal.",
   "official_statistics_marker": null,
-  "next_publication_text": "Nästa publicering: 2026-11-30",
-  "next_publication_date": "2026-11-30",
+  "next_publication_text": "Nästa publicering: 2026-12-22",
+  "next_publication_date": "2026-12-22",
   "responsible_agency": null,
   "notices": [],
   "tags": [],
@@ -36,12 +36,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-11-30",
+        "Nästa publicering: 2026-12-22",
         "AKI mäter och beskriver utvecklingen av den totala arbetskostnaden för arbetare och tjänstemän för olika branscher inom privat sektor månadsvis. Arbetskostnaden består av lön inklusive rörliga lönetillägg, förmåner, sjuklön och arbetsgivaravgifter. Indextalen används för att göra prisjusteringar enligt avtal mellan företag, för att bedöma det nationella ekonomiska läget och för indexreglering av avtal."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-11-30",
+          "text": "Nästa publicering: 2026-12-22",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=AM0301&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=AM0301&period=Forward1Year"
         }
@@ -90,14 +90,14 @@
           "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/arbetsmarknad/loner-och-arbetskostnader/arbetskostnadsindex-for-arbetare-och-tjansteman-inom-privat-sektor-aki/pong/tabell-och-diagram/tidsserie-aki-for-tjansteman-definitiva-siffror2/"
         },
         {
-          "text": "Arbetskostnader för arbetare under augusti 2025",
-          "href": "/hitta-statistik/statistik-efter-amne/arbetsmarknad/loner-och-arbetskostnader/arbetskostnadsindex-for-arbetare-och-tjansteman-inom-privat-sektor-aki/pong/tabell-och-diagram/arbetskostnader-for-arbetare-under-augusti-2025/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/arbetsmarknad/loner-och-arbetskostnader/arbetskostnadsindex-for-arbetare-och-tjansteman-inom-privat-sektor-aki/pong/tabell-och-diagram/arbetskostnader-for-arbetare-under-augusti-2025/"
+          "text": "Arbetskostnader för arbetare under september 2025",
+          "href": "/hitta-statistik/statistik-efter-amne/arbetsmarknad/loner-och-arbetskostnader/arbetskostnadsindex-for-arbetare-och-tjansteman-inom-privat-sektor-aki/pong/tabell-och-diagram/arbetskostnader-for-arbetare-under-september-2025/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/arbetsmarknad/loner-och-arbetskostnader/arbetskostnadsindex-for-arbetare-och-tjansteman-inom-privat-sektor-aki/pong/tabell-och-diagram/arbetskostnader-for-arbetare-under-september-2025/"
         },
         {
-          "text": "Arbetskostnader för tjänstemän under augusti 2025",
-          "href": "/hitta-statistik/statistik-efter-amne/arbetsmarknad/loner-och-arbetskostnader/arbetskostnadsindex-for-arbetare-och-tjansteman-inom-privat-sektor-aki/pong/tabell-och-diagram/arbetskostnader-for-tjansteman-under-augusti-2025/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/arbetsmarknad/loner-och-arbetskostnader/arbetskostnadsindex-for-arbetare-och-tjansteman-inom-privat-sektor-aki/pong/tabell-och-diagram/arbetskostnader-for-tjansteman-under-augusti-2025/"
+          "text": "Arbetskostnader för tjänstemän under september 2025",
+          "href": "/hitta-statistik/statistik-efter-amne/arbetsmarknad/loner-och-arbetskostnader/arbetskostnadsindex-for-arbetare-och-tjansteman-inom-privat-sektor-aki/pong/tabell-och-diagram/arbetskostnader-for-tjansteman-under-september-2025/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/arbetsmarknad/loner-och-arbetskostnader/arbetskostnadsindex-for-arbetare-och-tjansteman-inom-privat-sektor-aki/pong/tabell-och-diagram/arbetskostnader-for-tjansteman-under-september-2025/"
         },
         {
           "text": "Tidsserie löneindex (LÖI) för arbetare preliminära siffror",
@@ -134,57 +134,57 @@
         [
           "Arbetskostnadsindex och dess förändringstakt",
           "Tabell",
-          "2026-10-29"
+          "2026-11-30"
         ],
         [
           "Tidsserie AKI för arbetare preliminära siffror",
           "Tabell",
-          "2026-10-29"
+          "2026-11-30"
         ],
         [
           "Tidsserie AKI för arbetare definitiva siffror",
           "Tabell",
-          "2026-10-29"
+          "2026-11-30"
         ],
         [
           "Tidsserie AKI för tjänstemän preliminära siffror",
           "Tabell",
-          "2026-10-29"
+          "2026-11-30"
         ],
         [
           "Tidsserie AKI för tjänstemän definitiva siffror",
           "Tabell",
-          "2026-10-29"
+          "2026-11-30"
         ],
         [
-          "Arbetskostnader för arbetare under augusti 2025",
+          "Arbetskostnader för arbetare under september 2025",
           "Tabell",
-          "2026-10-29"
+          "2026-11-30"
         ],
         [
-          "Arbetskostnader för tjänstemän under augusti 2025",
+          "Arbetskostnader för tjänstemän under september 2025",
           "Tabell",
-          "2026-10-29"
+          "2026-11-30"
         ],
         [
           "Tidsserie löneindex (LÖI) för arbetare preliminära siffror",
           "Tabell",
-          "2026-10-29"
+          "2026-11-30"
         ],
         [
           "Tidsserie löneindex (LÖI) för arbetare definitiva siffror",
           "Tabell",
-          "2026-10-29"
+          "2026-11-30"
         ],
         [
           "Tidsserie löneindex (LÖI) för tjänstemän preliminära siffror",
           "Tabell",
-          "2026-10-29"
+          "2026-11-30"
         ],
         [
           "Tidsserie löneindex (LÖI) för tjänstemän definitiva siffror",
           "Tabell",
-          "2026-10-29"
+          "2026-11-30"
         ]
       ]
     },
@@ -228,12 +228,12 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Arbetskostnadsindex för arbetare, privat sektor (AKI) efter näringsgren enligt SNI 2007. Månad 2008M01 - 2026M08",
+          "text": "Arbetskostnadsindex för arbetare, privat sektor (AKI) efter näringsgren enligt SNI 2007. Månad 2008M01 - 2026M09",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AKIAM07",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AKIAM07"
         },
         {
-          "text": "Arbetskostnadsindex för tjänstemän, privat sektor (AKI) efter näringsgren SNI 2007. Månad 2008M01 - 2026M08",
+          "text": "Arbetskostnadsindex för tjänstemän, privat sektor (AKI) efter näringsgren SNI 2007. Månad 2008M01 - 2026M09",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AKITM07",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AKITM07"
         }
@@ -248,12 +248,12 @@
           "Datum"
         ],
         [
-          "Arbetskostnadsindex för arbetare, privat sektor (AKI) efter näringsgren enligt SNI 2007. Månad 2008M01 - 2026M08",
-          "2026-10-29"
+          "Arbetskostnadsindex för arbetare, privat sektor (AKI) efter näringsgren enligt SNI 2007. Månad 2008M01 - 2026M09",
+          "2026-11-30"
         ],
         [
-          "Arbetskostnadsindex för tjänstemän, privat sektor (AKI) efter näringsgren SNI 2007. Månad 2008M01 - 2026M08",
-          "2026-10-29"
+          "Arbetskostnadsindex för tjänstemän, privat sektor (AKI) efter näringsgren SNI 2007. Månad 2008M01 - 2026M09",
+          "2026-11-30"
         ]
       ]
     },
@@ -297,12 +297,12 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Löneindex för arbetare, privat sektor (LÖI) efter näringsgren SNI 2007. Månad 2008M01 - 2026M08",
+          "text": "Löneindex för arbetare, privat sektor (LÖI) efter näringsgren SNI 2007. Månad 2008M01 - 2026M09",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LOIAK07",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LOIAK07"
         },
         {
-          "text": "Löneindex för tjänstemän, privat sektor (LÖI) efter näringsgren SNI 2007. Månad 2008M01 - 2026M08",
+          "text": "Löneindex för tjänstemän, privat sektor (LÖI) efter näringsgren SNI 2007. Månad 2008M01 - 2026M09",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LOITK07",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LOITK07"
         }
@@ -317,12 +317,12 @@
           "Datum"
         ],
         [
-          "Löneindex för arbetare, privat sektor (LÖI) efter näringsgren SNI 2007. Månad 2008M01 - 2026M08",
-          "2026-10-29"
+          "Löneindex för arbetare, privat sektor (LÖI) efter näringsgren SNI 2007. Månad 2008M01 - 2026M09",
+          "2026-11-30"
         ],
         [
-          "Löneindex för tjänstemän, privat sektor (LÖI) efter näringsgren SNI 2007. Månad 2008M01 - 2026M08",
-          "2026-10-29"
+          "Löneindex för tjänstemän, privat sektor (LÖI) efter näringsgren SNI 2007. Månad 2008M01 - 2026M09",
+          "2026-11-30"
         ]
       ]
     },
@@ -498,7 +498,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Arbetskostnadsindex (AKI), förändring från motsvarande månad föregående år. Månad 2009M01 - 2026M08",
+          "text": "Arbetskostnadsindex (AKI), förändring från motsvarande månad föregående år. Månad 2009M01 - 2026M09",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SnabbStatAM0301",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/SnabbStatAM0301"
         }
@@ -513,8 +513,8 @@
           "Datum"
         ],
         [
-          "Arbetskostnadsindex (AKI), förändring från motsvarande månad föregående år. Månad 2009M01 - 2026M08",
-          "2026-10-29"
+          "Arbetskostnadsindex (AKI), förändring från motsvarande månad föregående år. Månad 2009M01 - 2026M09",
+          "2026-11-30"
         ]
       ]
     },

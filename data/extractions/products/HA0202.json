@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/HA0202",
     "response_url": "https://www.scb.se/HA0202",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/naringsverksamhet-och-utrikeshandel/utrikeshandel/utrikeshandel-med-tjanster/",
-    "fetched_at": "2026-11-30T03:32:04.307294Z",
+    "fetched_at": "2026-12-07T03:31:08.262680Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "5cf79f8864cce66dfddd64257e052f455f32ca020ee02913147b18302167daa4",
+    "content_sha256": "3af94d79f178dfac4279efdfbc2ac4fcfec3199e06bba678521c58181b6e2d84",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/ha0202",
   "summary": "Statistiken visar Sveriges utrikeshandel med tjänster fördelat efter tjänsteslag (kontopost) och värdemässigt största länder. Denna statistik ingår i såväl statistiken om Betalningsbalansen som i Nationalräkenskaperna.",
   "official_statistics_marker": null,
-  "next_publication_text": "Nästa publicering: 2026-12-02",
-  "next_publication_date": "2026-12-02",
+  "next_publication_text": "Nästa publicering: 2027-03-03",
+  "next_publication_date": "2027-03-03",
   "responsible_agency": {
     "label": "Sveriges riksbank",
     "link": {
@@ -43,12 +43,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-12-02",
+        "Nästa publicering: 2027-03-03",
         "Statistiken visar Sveriges utrikeshandel med tjänster fördelat efter tjänsteslag (kontopost) och värdemässigt största länder. Denna statistik ingår i såväl statistiken om Betalningsbalansen som i Nationalräkenskaperna."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-12-02",
+          "text": "Nästa publicering: 2027-03-03",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=HA0202&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=HA0202&period=Forward1Year"
         }
@@ -92,9 +92,9 @@
       ],
       "paragraphs": [
         "Tjänstehandelsnetto",
-        "-13 357",
+        "-24 748",
         "miljoner kronor",
-        "Referenstid: kvartal 2 2026"
+        "Referenstid: kvartal 3 2026"
       ],
       "links": [],
       "table_headers": [],
@@ -115,9 +115,9 @@
       ],
       "paragraphs": [
         "Export av tjänster",
-        "350 503",
+        "357 544",
         "miljoner kronor",
-        "Referenstid: kvartal 2 2026"
+        "Referenstid: kvartal 3 2026"
       ],
       "links": [],
       "table_headers": [],
@@ -137,7 +137,7 @@
         }
       ],
       "paragraphs": [
-        "9,0 %",
+        "7,7 %",
         "jämfört med samma period föregående år"
       ],
       "links": [],
@@ -159,9 +159,9 @@
       ],
       "paragraphs": [
         "Import av tjänster",
-        "363 860",
+        "382 292",
         "miljoner kronor",
-        "Referenstid: kvartal 2 2026"
+        "Referenstid: kvartal 3 2026"
       ],
       "links": [],
       "table_headers": [],
@@ -181,7 +181,7 @@
         }
       ],
       "paragraphs": [
-        "2,2 %",
+        "6,2 %",
         "jämfört med samma period föregående år"
       ],
       "links": [],
@@ -202,14 +202,14 @@
         }
       ],
       "paragraphs": [
-        "2026-09-02",
-        "Efter en period med starkare utveckling inom tjänsteimporten är det under andra kvartalet i stället tjänsteexporten som uppvisar en bredare och starkare utveckling."
+        "2026-12-02",
+        "Såväl tjänsteexporten som tjänsteimporten fortsätter att öka under årets tredje kvartal. Exporten ökar mer vilket stärker tjänstebalansen. Trots det kvarstår ett underskott i tjänstebalansen i och med den högre totala importnivån."
       ],
       "links": [
         {
-          "text": "Tjänsteexporten stärker nettot",
-          "href": "/hitta-statistik/statistik-efter-amne/naringsverksamhet-och-utrikeshandel/utrikeshandel/utrikeshandel-med-tjanster/pong/statistiknyhet/utrikeshandel-med-tjanster-kvartal-2-2026/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/naringsverksamhet-och-utrikeshandel/utrikeshandel/utrikeshandel-med-tjanster/pong/statistiknyhet/utrikeshandel-med-tjanster-kvartal-2-2026/"
+          "text": "Tjänstehandeln växer",
+          "href": "/hitta-statistik/statistik-efter-amne/naringsverksamhet-och-utrikeshandel/utrikeshandel/utrikeshandel-med-tjanster/pong/statistiknyhet/utrikeshandel-med-tjanster-kvartal-3-2026/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/naringsverksamhet-och-utrikeshandel/utrikeshandel/utrikeshandel-med-tjanster/pong/statistiknyhet/utrikeshandel-med-tjanster-kvartal-3-2026/"
         },
         {
           "text": "Alla statistiknyheter för denna statistik",
@@ -263,12 +263,12 @@
         }
       ],
       "paragraphs": [
-        "Tjänstehandel i miljoner kronor, export och import efter tjänsteslag. Kvartal 1982K1 - 2026K2",
-        "2026-09-02"
+        "Tjänstehandel i miljoner kronor, export och import efter tjänsteslag. Kvartal 1982K1 - 2026K3",
+        "2026-12-02"
       ],
       "links": [
         {
-          "text": "Tjänstehandel i miljoner kronor, export och import efter tjänsteslag. Kvartal 1982K1 - 2026K2",
+          "text": "Tjänstehandel i miljoner kronor, export och import efter tjänsteslag. Kvartal 1982K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HA0202TjanstHKvN",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HA0202TjanstHKvN"
         }
@@ -291,7 +291,7 @@
       ],
       "paragraphs": [
         "Tjänstehandel i miljoner kronor, export och import efter tjänsteslag. År 1982 - 2025",
-        "2026-09-02"
+        "2026-12-02"
       ],
       "links": [
         {
@@ -317,12 +317,12 @@
         }
       ],
       "paragraphs": [
-        "Tjänstehandel i miljoner kronor, export och import efter land. Kvartal 2004K1 - 2026K2",
-        "2026-09-02"
+        "Tjänstehandel i miljoner kronor, export och import efter land. Kvartal 2004K1 - 2026K3",
+        "2026-12-02"
       ],
       "links": [
         {
-          "text": "Tjänstehandel i miljoner kronor, export och import efter land. Kvartal 2004K1 - 2026K2",
+          "text": "Tjänstehandel i miljoner kronor, export och import efter land. Kvartal 2004K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HA0202TjLandKv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HA0202TjLandKv"
         }
@@ -345,7 +345,7 @@
       ],
       "paragraphs": [
         "Tjänstehandel i miljoner kronor, export och import efter land. År 2004 - 2025",
-        "2026-09-02"
+        "2026-12-02"
       ],
       "links": [
         {
@@ -372,7 +372,7 @@
       ],
       "paragraphs": [
         "Tjänstehandel i miljoner kronor, export och import efter tjänsteslag och land. År 2013 - 2025",
-        "2026-09-02"
+        "2026-12-02"
       ],
       "links": [
         {
@@ -398,12 +398,12 @@
         }
       ],
       "paragraphs": [
-        "Nyckeltal för utrikeshandel med tjänster 2013K1 - 2026K2",
-        "2026-09-02"
+        "Nyckeltal för utrikeshandel med tjänster 2013K1 - 2026K3",
+        "2026-12-02"
       ],
       "links": [
         {
-          "text": "Nyckeltal för utrikeshandel med tjänster 2013K1 - 2026K2",
+          "text": "Nyckeltal för utrikeshandel med tjänster 2013K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NTHA0202N",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NTHA0202N"
         }

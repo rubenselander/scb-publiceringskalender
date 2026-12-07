@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/NV2001",
     "response_url": "https://www.scb.se/NV2001",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/naringsverksamhet-och-utrikeshandel/utrikeshandel/utrikeshandel-ovrigt/",
-    "fetched_at": "2026-11-30T03:34:11.594644Z",
+    "fetched_at": "2026-12-07T03:33:25.717882Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "8e7ce0ecdf3d0c1232569d5e9bbb6416668b6dba27b3f539020a3251f1cf7c01",
+    "content_sha256": "b0acad1b1f3f3789fc478550fb5c087c725826f5a3cbcdbd16e7877a9ee69bd3",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/nv2001",
   "summary": "Statistiken som visas här är ett komplement till det som publiceras löpande om Sveriges utrikeshandel med varor och tjänster. Syftet är att ge en fördjupad bild av de underlag som tas fram och löpande publiceras om utrikeshandeln.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-12-04",
-  "next_publication_date": "2026-12-04",
+  "next_publication_text": "Nästa publicering: 2026-12-28",
+  "next_publication_date": "2026-12-28",
   "responsible_agency": null,
   "notices": [
     "TIC (Trade in goods by invoicing currency) visar Sveriges varuhandel med länder utanför EU, fördelad på faktureringsvalutor. Uppgifterna som används i TIC hämtas från de import- och exportdeklarationer som företagen lämnar till Tullverket. Statistiken publicerades för första gången den 21 oktober 2026, både i tabellform och som en statistiknyhet. Dessa finns att ta del av längre ner på sidan.  Statistiken kommer framöver att publiceras en gång per år under våren.",
@@ -43,12 +43,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-12-04",
+        "Nästa publicering: 2026-12-28",
         "Statistiken som visas här är ett komplement till det som publiceras löpande om Sveriges utrikeshandel med varor och tjänster. Syftet är att ge en fördjupad bild av de underlag som tas fram och löpande publiceras om utrikeshandeln."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-12-04",
+          "text": "Nästa publicering: 2026-12-28",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=NV2001&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=NV2001&period=Forward1Year"
         }
@@ -200,14 +200,14 @@
         }
       ],
       "paragraphs": [
-        "2026-10-21",
-        "De varor som Sverige importerar och exporterar faktureras i många olika valutor. Diagrammen presenterar Sveriges varuhandel med länder utanför EU fördelat på faktureringsvalutorna US dollar (USD), euro (EUR), svenska kronor (SEK) och övriga valutor (OTH) för år 2025."
+        "2026-12-04",
+        "Under de senaste åren har en rad händelser i världen inträffat, exempelvis en världsomfattande pandemi, geopolitiska konflikter och en period av ekonomisk osäkerhet av bland annat en snabbt stigande inflation. Detta kan antas medföra förändringar i den globala marknaden för utrikeshandeln med varor runtom i världen, speciellt för ett handelsberoende land som Sverige."
       ],
       "links": [
         {
-          "text": "Faktureringsvaluta 2025",
-          "href": "/hitta-statistik/statistik-efter-amne/naringsverksamhet-och-utrikeshandel/utrikeshandel/utrikeshandel-ovrigt/pong/statistiknyhet/faktureringsvaluta-2025/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/naringsverksamhet-och-utrikeshandel/utrikeshandel/utrikeshandel-ovrigt/pong/statistiknyhet/faktureringsvaluta-2025/"
+          "text": "Stabil handelsutveckling trots varierande omvärldsläge",
+          "href": "/hitta-statistik/statistik-efter-amne/naringsverksamhet-och-utrikeshandel/utrikeshandel/utrikeshandel-ovrigt/pong/statistiknyhet/handelsutveckling-utrikeshandeln-med-varor/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/naringsverksamhet-och-utrikeshandel/utrikeshandel/utrikeshandel-ovrigt/pong/statistiknyhet/handelsutveckling-utrikeshandeln-med-varor/"
         },
         {
           "text": "Alla statistiknyheter för denna statistik",

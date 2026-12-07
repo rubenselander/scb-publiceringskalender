@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "started_at": "2026-11-30T03:31:02.997323+00:00",
+  "started_at": "2026-12-07T03:30:03.278026+00:00",
   "sources": {
     "products": {
       "source": "products",
@@ -1413,8 +1413,8 @@
           "error": null
         },
         "NV0801": {
-          "status": "fresh",
-          "error": null
+          "status": "retained",
+          "error": "GET https://www.scb.se/NV0801: HTTP 404, 11530 bytes"
         },
         "NV0802": {
           "status": "fresh",

@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/FM5001",
     "response_url": "https://www.scb.se/FM5001",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/finansmarknad/finansmarknadsstatistik/finansmarknadsstatistik/",
-    "fetched_at": "2026-11-30T03:32:01.679613Z",
+    "fetched_at": "2026-12-07T03:31:02.253309Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "8106fe61c2d0691000cb81ebcfd7c584bb017895dca954ccc9bd4e9932fbae8a",
+    "content_sha256": "7bb2a57569335021db953107044143a0667df38bc05a71127e180c70163431c4",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -110,7 +110,8 @@
       "paragraphs": [
         "Tillväxttakten för utlåning till hushåll",
         "3,5 %",
-        "Referenstid: oktober 2026 jämfört med samma period föregående år"
+        "Jämfört med samma månad föregående år",
+        "Referenstid: oktober 2026"
       ],
       "links": [],
       "table_headers": [],
@@ -132,6 +133,7 @@
       "paragraphs": [
         "Tillväxttakten för utlåning till icke-finansiella företag",
         "4,4 %",
+        "Jämfört med samma månad föregående år",
         "Referenstid: oktober 2026"
       ],
       "links": [],

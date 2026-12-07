@@ -1409,8 +1409,8 @@
       "error": null
     },
     "NV0801": {
-      "status": "fresh",
-      "error": null
+      "status": "retained",
+      "error": "GET https://www.scb.se/NV0801: HTTP 404, 11530 bytes"
     },
     "NV0802": {
       "status": "fresh",

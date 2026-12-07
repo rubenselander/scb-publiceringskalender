@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/JO0603",
     "response_url": "https://www.scb.se/JO0603",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/jord-och-skogsbruk-fiske/jordbrukets-produktion/skord-av-potatis/",
-    "fetched_at": "2026-11-30T03:32:44.809561Z",
+    "fetched_at": "2026-12-07T03:31:56.089309Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "6dfa54dc72bddb339d20b5d7eeaca2192e1f61361dda189f45b4e27de7ee10be",
+    "content_sha256": "b31b280f21ff92593c13853614505082b6211ba30ee69056818274a73f7a1d16",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/jo0603",
   "summary": "Statistiken visar hektarskördar och totala skördar av matpotatis och stärkelsepotatis per län, produktionsområde och riket.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-12-04",
-  "next_publication_date": "2026-12-04",
+  "next_publication_text": "Nästa publicering: 2027-04-15",
+  "next_publication_date": "2027-04-15",
   "responsible_agency": {
     "label": "Jordbruksverket",
     "link": {
@@ -43,12 +43,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-12-04",
+        "Nästa publicering: 2027-04-15",
         "Statistiken visar hektarskördar och totala skördar av matpotatis och stärkelsepotatis per län, produktionsområde och riket."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-12-04",
+          "text": "Nästa publicering: 2027-04-15",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=JO0603&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=JO0603&period=Forward1Year"
         }
@@ -120,14 +120,14 @@
         }
       ],
       "paragraphs": [
-        "2025-12-05",
-        "Skörden av matpotatis i Sverige var 547 000 ton och skörden av stärkelsepotatis var 459 000 ton, enligt den preliminära statistiken för 2025."
+        "2026-12-04",
+        "Preliminär statistik för 2026 visar att skörden av stärkelsepotatis uppgick till rekordhöga 580 000 ton. Den stora skörden berodde främst på att arealen stärkelsepotatis var den största som hittills redovisats. Samtidigt minskade totalskörden av matpotatis i Sverige."
       ],
       "links": [
         {
-          "text": "Rekordskörd för stärkelsepotatis",
-          "href": "/hitta-statistik/statistik-efter-amne/jord-och-skogsbruk-fiske/jordbrukets-produktion/skord-av-potatis/pong/statistiknyhet/skord-av-potatis-2025.-preliminara-uppgifter",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/jord-och-skogsbruk-fiske/jordbrukets-produktion/skord-av-potatis/pong/statistiknyhet/skord-av-potatis-2025.-preliminara-uppgifter"
+          "text": "Skörden av stärkelsepotatis ökade till rekordnivå 2026",
+          "href": "/hitta-statistik/statistik-efter-amne/jord-och-skogsbruk-fiske/jordbrukets-produktion/skord-av-potatis/pong/statistiknyhet/skord-av-potatis-2026.-preliminara-uppgifter",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/jord-och-skogsbruk-fiske/jordbrukets-produktion/skord-av-potatis/pong/statistiknyhet/skord-av-potatis-2026.-preliminara-uppgifter"
         },
         {
           "text": "Alla statistiknyheter för denna statistik",
@@ -207,12 +207,12 @@
         [
           "Totalskördar av matpotatis",
           "Diagram",
-          "2026-04-22"
+          "2026-12-04"
         ],
         [
           "Hektarskördar av matpotatis",
           "Tabell",
-          "2025-12-05"
+          "2026-12-04"
         ]
       ]
     },
@@ -392,6 +392,7 @@
         }
       ],
       "paragraphs": [
+        "2026 (pdf)",
         "2025 (pdf)",
         "2024 (pdf)",
         "2023 (pdf)",
@@ -420,6 +421,11 @@
         "2000 (pdf)"
       ],
       "links": [
+        {
+          "text": "2026 (pdf)",
+          "href": "/contentassets/5314c2bc702042bb81710a19ca22d97a/jo0603_kd_2026_stv_261204.pdf",
+          "url": "https://www.scb.se/contentassets/5314c2bc702042bb81710a19ca22d97a/jo0603_kd_2026_stv_261204.pdf"
+        },
         {
           "text": "2025 (pdf)",
           "href": "/contentassets/5314c2bc702042bb81710a19ca22d97a/jo0603-kd-2024-260422.pdf",
@@ -573,6 +579,7 @@
         }
       ],
       "paragraphs": [
+        "2026 (pdf)",
         "2025 (pdf)",
         "2024 (pdf)",
         "2023 (pdf)",
@@ -583,6 +590,11 @@
         "2018 (pdf)"
       ],
       "links": [
+        {
+          "text": "2026 (pdf)",
+          "href": "/contentassets/5314c2bc702042bb81710a19ca22d97a/jo0603_staf_2026_stv_261204.pdf",
+          "url": "https://www.scb.se/contentassets/5314c2bc702042bb81710a19ca22d97a/jo0603_staf_2026_stv_261204.pdf"
+        },
         {
           "text": "2025 (pdf)",
           "href": "/contentassets/5314c2bc702042bb81710a19ca22d97a/jo0603-staf-2025-260422.pdf",

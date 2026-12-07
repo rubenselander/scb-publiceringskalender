@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/AM9906",
     "response_url": "https://www.scb.se/AM9906",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/arbetsmarknad/ovrigt/regionala-matchningsindikatorer/",
-    "fetched_at": "2026-11-30T03:31:26.063437Z",
+    "fetched_at": "2026-12-07T03:30:25.513641Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "1d03fc18eb06d1bb2cd11ea9cfa8e2df2109c24c048a189ae9447f823da2895e",
+    "content_sha256": "1262ca8ec312e9c354975f8e9fb7b612d1b9e31c96de65033f806f70d92905aa",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/am9906",
   "summary": "Regionala matchningsindikatorer är en databas som innehåller statistik om kompetensförsörjning på regional nivå.",
   "official_statistics_marker": null,
-  "next_publication_text": "Nästa publicering: 2026-12-02",
-  "next_publication_date": "2026-12-02",
+  "next_publication_text": "Nästa publicering: 2027-03-03",
+  "next_publication_date": "2027-03-03",
   "responsible_agency": null,
   "notices": [],
   "tags": [],
@@ -36,12 +36,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-12-02",
+        "Nästa publicering: 2027-03-03",
         "Regionala matchningsindikatorer är en databas som innehåller statistik om kompetensförsörjning på regional nivå."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-12-02",
+          "text": "Nästa publicering: 2027-03-03",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=AM9906&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=AM9906&period=Forward1Year"
         }
@@ -201,12 +201,12 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/RegionInd19M2N1"
         },
         {
-          "text": "Lediga jobb (E1) efter region och sektor. Kvartal 2024K2 - 2026K2",
+          "text": "Lediga jobb (E1) efter region och sektor. Kvartal 2024K2 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/RegionIndE1KN",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/RegionIndE1KN"
         },
         {
-          "text": "Aggregerad matchning (M1). Lediga jobb, arbetslösa och antal i arbetskraften efter region. Kvartal 2024K2 - 2026K2",
+          "text": "Aggregerad matchning (M1). Lediga jobb, arbetslösa och antal i arbetskraften efter region. Kvartal 2024K2 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/RegionIndM1KN",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/RegionIndM1KN"
         },
@@ -244,12 +244,12 @@
           "2026-06-24"
         ],
         [
-          "Lediga jobb (E1) efter region och sektor. Kvartal 2024K2 - 2026K2",
-          "2026-09-02"
+          "Lediga jobb (E1) efter region och sektor. Kvartal 2024K2 - 2026K3",
+          "2026-12-02"
         ],
         [
-          "Aggregerad matchning (M1). Lediga jobb, arbetslösa och antal i arbetskraften efter region. Kvartal 2024K2 - 2026K2",
-          "2026-09-02"
+          "Aggregerad matchning (M1). Lediga jobb, arbetslösa och antal i arbetskraften efter region. Kvartal 2024K2 - 2026K3",
+          "2026-12-02"
         ],
         [
           "Matchning – yrke (E5). Matchning mellan yrke och utbildning bland anställda 20–69 år efter region, yrke och kön/ålder/födelseland (dagbefolkning). År 2019 - 2024",

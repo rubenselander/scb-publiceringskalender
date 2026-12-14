@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/HS0114",
     "response_url": "https://www.scb.se/HS0114",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/halso--och-sjukvard/halsa-och-sjukdomar/hjartinfarkter/",
-    "fetched_at": "2026-12-07T03:31:28.338954Z",
+    "fetched_at": "2026-12-14T03:36:20.811190Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "1e8eb459f3bcd06e1bd957b09845d066dae3af2f08285dc31c09c742390144d0",
+    "content_sha256": "9c96301c6a238459026637e189c7dbb117631a4a122a6e3420a0ca41df8d2ff5",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/hs0114",
   "summary": "Statistiken visar antal personer som vårdats i sluten vård för akut hjärtinfarkt och uppgifter om avlidna med hjärtinfarkt som dödsorsak efter ålder, kön och län.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: Ingen planerad",
-  "next_publication_date": null,
+  "next_publication_text": "Nästa publicering: 2027-11-23",
+  "next_publication_date": "2027-11-23",
   "responsible_agency": {
     "label": "Socialstyrelsen (SoS)",
     "link": {
@@ -43,10 +43,16 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: Ingen planerad",
+        "Nästa publicering: 2027-11-23",
         "Statistiken visar antal personer som vårdats i sluten vård för akut hjärtinfarkt och uppgifter om avlidna med hjärtinfarkt som dödsorsak efter ålder, kön och län."
       ],
-      "links": [],
+      "links": [
+        {
+          "text": "Nästa publicering: 2027-11-23",
+          "href": "/hitta-statistik/publiceringskalendern/?prodKod=HS0114&period=Forward1Year",
+          "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=HS0114&period=Forward1Year"
+        }
+      ],
       "table_headers": [],
       "table_rows": []
     },

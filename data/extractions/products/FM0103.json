@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/FM0103",
     "response_url": "https://www.scb.se/FM0103",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/finansrakenskaper/finansrakenskaper-kvartal-och-ar/",
-    "fetched_at": "2026-12-07T03:30:56.857203Z",
+    "fetched_at": "2026-12-14T03:36:02.488880Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "59fb70e8a838c62f79edb855b01dc46b86c68d256bd3f2e604c12c7e70a313ad",
+    "content_sha256": "9ed4478fad1474f18e8f8241c63c78b86295b92681bbfb11422cd3c58b7e1b1b",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -432,14 +432,14 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Finansräkenskaper efter sektor och kontopost (SNA68). År 1970 - 1997",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FirArD",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FirArD"
-        },
-        {
           "text": "Finansräkenskaper efter sektor, kontopost och motsektor (ENS95). År 1995 - 2013",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FirArB",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FirArB"
+        },
+        {
+          "text": "Finansräkenskaper efter sektor och kontopost (SNA68). År 1970 - 1997",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FirArD",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FirArD"
         },
         {
           "text": "Finansräkenskaper efter sektor, kontopost och motsektor (ENS95). Kvartal 1996K1 - 2014K1",
@@ -457,12 +457,12 @@
           "Datum"
         ],
         [
-          "Finansräkenskaper efter sektor och kontopost (SNA68). År 1970 - 1997",
-          "2009-06-12"
-        ],
-        [
           "Finansräkenskaper efter sektor, kontopost och motsektor (ENS95). År 1995 - 2013",
           "2014-06-18"
+        ],
+        [
+          "Finansräkenskaper efter sektor och kontopost (SNA68). År 1970 - 1997",
+          "2009-06-12"
         ],
         [
           "Finansräkenskaper efter sektor, kontopost och motsektor (ENS95). Kvartal 1996K1 - 2014K1",

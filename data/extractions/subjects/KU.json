@@ -9,10 +9,10 @@
     "requested_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/kultur-bibliotek-och-fritid/",
     "response_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/kultur-bibliotek-och-fritid/",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/kultur-bibliotek-och-fritid/",
-    "fetched_at": "2026-12-07T03:35:28.447639Z",
+    "fetched_at": "2026-12-14T03:40:00.616490Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "8591c792bceddecbdf6043a310b87f60ce7f190e84825789696363d4ca744e66",
+    "content_sha256": "8e3ef49bcd53817478121b8a6eb9ab7ade93860e0a347c62629075aa46ac8bc6",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -77,6 +77,18 @@
       "source_anchor": null,
       "source_url": null,
       "products": [
+        {
+          "link": {
+            "text": "Film på bio",
+            "href": "/hitta-statistik/statistik-efter-amne/kultur-bibliotek-och-fritid/kulturens-verksamheter/film-pa-bio/",
+            "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/kultur-bibliotek-och-fritid/kulturens-verksamheter/film-pa-bio/"
+          },
+          "product_code": null,
+          "product_code_source": "unknown",
+          "summary": "Statistiken omfattar huvudsakligen uppgifter om antal besök, unika filmer, visningar samt biografer och salonger. Uppgifter om besök och visningar redovisas fördelat på exempelvis filmens ursprung, premiärårtal och typ av film. Uppgifter om biografer och salonger redovisas huvudsakligen på läns- och kommunnivå, samt per kommungruppering (SKR).",
+          "responsible_agency_text": "Statistikansvarig myndighet: Myndigheten för kulturanalys",
+          "tags_text": null
+        },
         {
           "link": {
             "text": "Museer",

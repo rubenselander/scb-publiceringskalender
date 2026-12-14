@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/EN0109",
     "response_url": "https://www.scb.se/EN0109",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/energi/tillforsel-och-anvandning-av-energi/oljeleveranser--kommunvis-redovisning/",
-    "fetched_at": "2026-12-07T03:30:40.179537Z",
+    "fetched_at": "2026-12-14T03:35:47.322381Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "1106f9923b3ecfc06383e9c0928fde7e69974247724444f5e81bee072f59a5e9",
+    "content_sha256": "8dd7ec1d56772c0e03a11d6026d6860c32e63bdef1714c005849e8af92215f80",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -19,7 +19,7 @@
   "product_code_source": "calendar",
   "title": "Oljeleveranser – kommunvis redovisning",
   "short_address": "https://www.scb.se/en0109",
-  "summary": "Statistiken visar leveranser av motorbensin, dieselbränsle, eldningsoljor, etanol, HVO och FAME till slutliga förbrukare per kommun och län.",
+  "summary": "Statistiken redovisar företagens leveranser, via deras egna återförsäljare, av motorbensin, diesel, eldningsoljor, etanol, HVO och FAME fördelat på kommun.",
   "official_statistics_marker": "Sveriges officiella statistik",
   "next_publication_text": "Nästa publicering: 2027-06-18",
   "next_publication_date": "2027-06-18",
@@ -44,7 +44,7 @@
       ],
       "paragraphs": [
         "Nästa publicering: 2027-06-18",
-        "Statistiken visar leveranser av motorbensin, dieselbränsle, eldningsoljor, etanol, HVO och FAME till slutliga förbrukare per kommun och län."
+        "Statistiken redovisar företagens leveranser, via deras egna återförsäljare, av motorbensin, diesel, eldningsoljor, etanol, HVO och FAME fördelat på kommun."
       ],
       "links": [
         {

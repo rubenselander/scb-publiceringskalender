@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/BE0101",
     "response_url": "https://www.scb.se/BE0101",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/befolkningens-sammansattning-och-utveckling/befolkningsstatistik/",
-    "fetched_at": "2026-12-07T03:30:27.064687Z",
+    "fetched_at": "2026-12-14T03:35:34.894715Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "e9543fd2e90d568c5d6a076b669d3265c1dc3bed1e9d128d5503b18409b0be97",
+    "content_sha256": "96a0eba33459d5a479d387103c6add2a7c9c5d392c91a46fcadf98a291b23319",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/be0101",
   "summary": "Statistiken visar folkmängd och befolkningsförändringar, till exempel födda, döda och in‑ och utflyttade och finns bland annat per län, kommun, kön, ålder, civilstånd, födelseland och medborgarskapsland. Statistiken baseras på de uppgifter om folkbokförda personer som Skatteverket lämnar till SCB.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-12-07",
-  "next_publication_date": "2026-12-07",
+  "next_publication_text": "Nästa publicering: 2027-01-13",
+  "next_publication_date": "2027-01-13",
   "responsible_agency": null,
   "notices": [
     "Nyhet: Ny metod för integritetsskydd i befolkningsstatistiken",
@@ -39,12 +39,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-12-07",
+        "Nästa publicering: 2027-01-13",
         "Statistiken visar folkmängd och befolkningsförändringar, till exempel födda, döda och in‑ och utflyttade och finns bland annat per län, kommun, kön, ålder, civilstånd, födelseland och medborgarskapsland. Statistiken baseras på de uppgifter om folkbokförda personer som Skatteverket lämnar till SCB."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-12-07",
+          "text": "Nästa publicering: 2027-01-13",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=BE0101&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=BE0101&period=Forward1Year"
         }
@@ -94,8 +94,8 @@
       ],
       "paragraphs": [
         "Folkmängd",
-        "10 621 725",
-        "Referenstid: september 2026"
+        "10 623 148",
+        "Referenstid: oktober 2026"
       ],
       "links": [],
       "table_headers": [],
@@ -467,7 +467,7 @@
         [
           "Asylsökande samt sökande enligt massflyktsdirektivet",
           "Excel-fil",
-          "2026-11-11"
+          "2026-12-07"
         ]
       ]
     },
@@ -574,7 +574,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Folkmängden per månad efter region, ålder och kön.  År 2025M01 - 2026M09",
+          "text": "Folkmängden per månad efter region, ålder och kön.  År 2025M01 - 2026M10",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/BefolkManadCKM",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/BefolkManadCKM"
         },
@@ -624,7 +624,7 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FkvotHVD"
         },
         {
-          "text": "Folkmängden den 1 november efter region, ålder och kön.  År 2025",
+          "text": "Folkmängden den 1 november efter region, ålder och kön.  År 2025 - 2026",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FolkmangdNovCKM",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/FolkmangdNovCKM"
         },
@@ -644,8 +644,8 @@
           "Datum"
         ],
         [
-          "Folkmängden per månad efter region, ålder och kön.  År 2025M01 - 2026M09",
-          "2026-11-11"
+          "Folkmängden per månad efter region, ålder och kön.  År 2025M01 - 2026M10",
+          "2026-12-07"
         ],
         [
           "Folkmängden per månad efter region, ålder och kön. År 2000M01 - 2024M12",
@@ -684,8 +684,8 @@
           "2026-03-24"
         ],
         [
-          "Folkmängden den 1 november efter region, ålder och kön.  År 2025",
-          "2025-12-10"
+          "Folkmängden den 1 november efter region, ålder och kön.  År 2025 - 2026",
+          "2026-12-08"
         ],
         [
           "Folkmängden den 1 november efter region, ålder och kön. År 2002 - 2024",
@@ -733,7 +733,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Befolkningsstatistik efter region och kön.  Månad 2025M01 - 2026M09",
+          "text": "Befolkningsstatistik efter region och kön.  Månad 2025M01 - 2026M10",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MBefStatRegionCKM",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MBefStatRegionCKM"
         },
@@ -783,8 +783,8 @@
           "Datum"
         ],
         [
-          "Befolkningsstatistik efter region och kön.  Månad 2025M01 - 2026M09",
-          "2026-11-11"
+          "Befolkningsstatistik efter region och kön.  Månad 2025M01 - 2026M10",
+          "2026-12-07"
         ],
         [
           "Befolkningsstatistik efter region och kön. Månad 2000M01 - 2024M12",
@@ -979,7 +979,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Döda efter region, ålder och kön.  Vecka 2025V01 - 2026V39",
+          "text": "Döda efter region, ålder och kön.  Vecka 2025V01 - 2026V43",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/DodaVeckaRegionCKM",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/DodaVeckaRegionCKM"
         },
@@ -1079,8 +1079,8 @@
           "Datum"
         ],
         [
-          "Döda efter region, ålder och kön.  Vecka 2025V01 - 2026V39",
-          "2026-11-11"
+          "Döda efter region, ålder och kön.  Vecka 2025V01 - 2026V43",
+          "2026-12-07"
         ],
         [
           "Döda efter region, ålder och kön. Vecka 1999V52 - 2024V52",
@@ -2059,7 +2059,7 @@
         ],
         [
           "Antal giftermål och skilsmässor per månad efter region.  År 2025 - 2026",
-          "2026-11-11"
+          "2026-12-07"
         ],
         [
           "Antal giftermål och skilsmässor per månad efter region. År 2000 - 2024",
@@ -2620,7 +2620,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Nyckeltal och förändringstal för befolkningsstatistik 2016M09 - 2026M09",
+          "text": "Nyckeltal och förändringstal för befolkningsstatistik 2016M09 - 2026M10",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NTBE0101",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NTBE0101"
         }
@@ -2635,8 +2635,8 @@
           "Datum"
         ],
         [
-          "Nyckeltal och förändringstal för befolkningsstatistik 2016M09 - 2026M09",
-          "2026-11-11"
+          "Nyckeltal och förändringstal för befolkningsstatistik 2016M09 - 2026M10",
+          "2026-12-07"
         ]
       ]
     },

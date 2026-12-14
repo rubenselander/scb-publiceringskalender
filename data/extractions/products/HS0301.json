@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/HS0301",
     "response_url": "https://www.scb.se/HS0301",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/halso--och-sjukvard/dodsorsaker/dodsorsaker/",
-    "fetched_at": "2026-12-07T03:31:33.549560Z",
+    "fetched_at": "2026-12-14T03:36:24.946213Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "863e791935cb80eb572c5658e7a25ec110a67ec43bf1bcc40e03da09506136bf",
+    "content_sha256": "989de728ca17b3662733157bf0f0feb17fbd4cd240e56057daa908c63729b243",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/hs0301",
   "summary": "Statistiken visar bland annat dödsorsaker fördelat på ålder och kön och dödsorsaker under första levnadsåret fördelat på ålder och kön.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: Ingen planerad",
-  "next_publication_date": null,
+  "next_publication_text": "Nästa publicering: 2027-09-07",
+  "next_publication_date": "2027-09-07",
   "responsible_agency": {
     "label": "Socialstyrelsen (SoS)",
     "link": {
@@ -43,10 +43,16 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: Ingen planerad",
+        "Nästa publicering: 2027-09-07",
         "Statistiken visar bland annat dödsorsaker fördelat på ålder och kön och dödsorsaker under första levnadsåret fördelat på ålder och kön."
       ],
-      "links": [],
+      "links": [
+        {
+          "text": "Nästa publicering: 2027-09-07",
+          "href": "/hitta-statistik/publiceringskalendern/?prodKod=HS0301&period=Forward1Year",
+          "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=HS0301&period=Forward1Year"
+        }
+      ],
       "table_headers": [],
       "table_rows": []
     },

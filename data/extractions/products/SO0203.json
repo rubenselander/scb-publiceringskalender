@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/SO0203",
     "response_url": "https://www.scb.se/SO0203",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/socialtjanst/individ-och-familjeomsorg/ekonomiskt-bistand-arsstatistik/",
-    "fetched_at": "2026-12-07T03:34:08.867658Z",
+    "fetched_at": "2026-12-14T03:38:51.307748Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "b2d87cea0c89a12d7c0010caa2ddfd79930902ac8dd5caf077a9d05939f27895",
+    "content_sha256": "1a74a838a58c6512a7af5654e87b1418e3fb0fb32d99577a9d70196687b16884",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/so0203",
   "summary": "Statistiken ger en samlad bild av omfattningen av ekonomiskt bistånd i form av försörjningsstöd eller annat ekonomiskt bistånd enligt Socialtjänstlagen (SoL) och utbetald introduktionsersättning för flyktingar (introduktionsersättning redovisas mellan åren 1993–2011).",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: Ingen planerad",
-  "next_publication_date": null,
+  "next_publication_text": "Nästa publicering: 2027-06-10",
+  "next_publication_date": "2027-06-10",
   "responsible_agency": {
     "label": "Socialstyrelsen (SoS)",
     "link": {
@@ -43,10 +43,16 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: Ingen planerad",
+        "Nästa publicering: 2027-06-10",
         "Statistiken ger en samlad bild av omfattningen av ekonomiskt bistånd i form av försörjningsstöd eller annat ekonomiskt bistånd enligt Socialtjänstlagen (SoL) och utbetald introduktionsersättning för flyktingar (introduktionsersättning redovisas mellan åren 1993–2011)."
       ],
-      "links": [],
+      "links": [
+        {
+          "text": "Nästa publicering: 2027-06-10",
+          "href": "/hitta-statistik/publiceringskalendern/?prodKod=SO0203&period=Forward1Year",
+          "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=SO0203&period=Forward1Year"
+        }
+      ],
       "table_headers": [],
       "table_rows": []
     },

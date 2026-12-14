@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/NV1401",
     "response_url": "https://www.scb.se/NV1401",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/naringsverksamhet-och-utrikeshandel/foretagens-demografi/konkurser-och-offentliga-ackord/",
-    "fetched_at": "2026-12-07T03:33:21.807058Z",
+    "fetched_at": "2026-12-14T03:38:07.753729Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "94645cdfa5f565651f2fd383d9e51a6b1d2160687774027f5cd367ca0b7a3186",
+    "content_sha256": "a81f93f7f1bb5aed25b11613eae9d4b864cf6ca602b1038ab0b175d01ee96fd1",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/nv1401",
   "summary": "Statistiken visar utvecklingen av antal konkurser och antal berörda anställda efter region, näringsgren, storleksklass och företagsform.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-12-10",
-  "next_publication_date": "2026-12-10",
+  "next_publication_text": "Nästa publicering: 2027-01-12",
+  "next_publication_date": "2027-01-12",
   "responsible_agency": {
     "label": "Tillväxtanalys",
     "link": {
@@ -43,12 +43,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-12-10",
+        "Nästa publicering: 2027-01-12",
         "Statistiken visar utvecklingen av antal konkurser och antal berörda anställda efter region, näringsgren, storleksklass och företagsform."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-12-10",
+          "text": "Nästa publicering: 2027-01-12",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=NV1401&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=NV1401&period=Forward1Year"
         }

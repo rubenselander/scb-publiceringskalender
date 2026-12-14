@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/HS0119",
     "response_url": "https://www.scb.se/HS0119",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/halso--och-sjukvard/halsa-och-sjukdomar/statistik-om-tandhalsa/",
-    "fetched_at": "2026-12-07T03:31:30.199740Z",
+    "fetched_at": "2026-12-14T03:36:22.331784Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "1bb12a1d64fab09d9cd2ebfdd566207e8def2c1dff7ca8ff3cfad330fccf82de",
+    "content_sha256": "be272ccf39b4b0efa9096c85e41cdd7a331469f286ba76aba63c4d8dceab2670",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/hs0119",
   "summary": "Syftet med statistiken är att följa tandvård och tandhälsans utveckling över tid i Sverige. Statistiken används bland annat för forskning och och till utveckling av kvalitetsindikatorer, uppföljningar och utvärderingar.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: Ingen planerad",
-  "next_publication_date": null,
+  "next_publication_text": "Nästa publicering: 2027-05-18",
+  "next_publication_date": "2027-05-18",
   "responsible_agency": {
     "label": "Socialstyrelsen (SoS)",
     "link": {
@@ -43,10 +43,16 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: Ingen planerad",
+        "Nästa publicering: 2027-05-18",
         "Syftet med statistiken är att följa tandvård och tandhälsans utveckling över tid i Sverige. Statistiken används bland annat för forskning och och till utveckling av kvalitetsindikatorer, uppföljningar och utvärderingar."
       ],
-      "links": [],
+      "links": [
+        {
+          "text": "Nästa publicering: 2027-05-18",
+          "href": "/hitta-statistik/publiceringskalendern/?prodKod=HS0119&period=Forward1Year",
+          "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=HS0119&period=Forward1Year"
+        }
+      ],
       "table_headers": [],
       "table_rows": []
     },

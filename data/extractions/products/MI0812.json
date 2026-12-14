@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/MI0812",
     "response_url": "https://www.scb.se/MI0812",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/markanvandning/strandnara-markanvandning/",
-    "fetched_at": "2026-12-07T03:32:52.155984Z",
+    "fetched_at": "2026-12-14T03:37:39.353773Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "7f5a17b777bd468c3b8ffc5370f2bfa6e9bb11894afd6dbb68958f40aaf6db9c",
+    "content_sha256": "14a992a0c654d9fbf966b84ff7534db7338cbafc0fa27ac8489795aa00d5a352",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/mi0812",
   "summary": "Statistiken beskriver arealer, bebyggelse och befolkning för områden nära vatten. Statistiken avser både Sveriges kust och områden längs med sjöar och vattendrag, samt på öar.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-12-10",
-  "next_publication_date": "2026-12-10",
+  "next_publication_text": "Nästa publicering: 2027-12-20",
+  "next_publication_date": "2027-12-20",
   "responsible_agency": null,
   "notices": [],
   "tags": [],
@@ -36,12 +36,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-12-10",
+        "Nästa publicering: 2027-12-20",
         "Statistiken beskriver arealer, bebyggelse och befolkning för områden nära vatten. Statistiken avser både Sveriges kust och områden längs med sjöar och vattendrag, samt på öar."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-12-10",
+          "text": "Nästa publicering: 2027-12-20",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=MI0812&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=MI0812&period=Forward1Year"
         }
@@ -276,22 +276,22 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Byggnader i strandnära läge efter region och byggnadstyp. År 2018 - 2023",
+          "text": "Byggnader i strandnära läge efter region och byggnadstyp. År 2018 - 2024",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0812T01",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0812T01"
         },
         {
-          "text": "Nya byggnader i strandnära läge, efter region, byggnadstyp och tillkomstår. År 2018 - 2023",
+          "text": "Nya byggnader i strandnära läge, efter region, byggnadstyp och tillkomstår. År 2018 - 2024",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0812T02",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0812T02"
         },
         {
-          "text": "Strandlinje med bebyggelse, i kilometer, efter region. År 2018 - 2023",
+          "text": "Strandlinje med bebyggelse, i kilometer, efter region. År 2018 - 2024",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0812T03",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0812T03"
         },
         {
-          "text": "Strandlinje med ny bebyggelse, i kilometer, efter region. År 2018 - 2023",
+          "text": "Strandlinje med ny bebyggelse, i kilometer, efter region. År 2018 - 2024",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0812T03B",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/MI0812T03B"
         }
@@ -306,20 +306,20 @@
           "Datum"
         ],
         [
-          "Byggnader i strandnära läge efter region och byggnadstyp. År 2018 - 2023",
-          "2025-12-18"
+          "Byggnader i strandnära läge efter region och byggnadstyp. År 2018 - 2024",
+          "2026-12-10"
         ],
         [
-          "Nya byggnader i strandnära läge, efter region, byggnadstyp och tillkomstår. År 2018 - 2023",
-          "2025-12-18"
+          "Nya byggnader i strandnära läge, efter region, byggnadstyp och tillkomstår. År 2018 - 2024",
+          "2026-12-10"
         ],
         [
-          "Strandlinje med bebyggelse, i kilometer, efter region. År 2018 - 2023",
-          "2025-12-18"
+          "Strandlinje med bebyggelse, i kilometer, efter region. År 2018 - 2024",
+          "2026-12-10"
         ],
         [
-          "Strandlinje med ny bebyggelse, i kilometer, efter region. År 2018 - 2023",
-          "2025-12-18"
+          "Strandlinje med ny bebyggelse, i kilometer, efter region. År 2018 - 2024",
+          "2026-12-10"
         ]
       ]
     },
@@ -901,6 +901,7 @@
         }
       ],
       "paragraphs": [
+        "2024 (pdf)",
         "2023 (pdf)",
         "2022 (pdf)",
         "2021 (pdf)",
@@ -914,6 +915,11 @@
         "1997 (pdf)"
       ],
       "links": [
+        {
+          "text": "2024 (pdf)",
+          "href": "/contentassets/9fe9b2bd0d8042b5807593cb28dc54ed/mi0812_kd_2024a01_261210.pdf",
+          "url": "https://www.scb.se/contentassets/9fe9b2bd0d8042b5807593cb28dc54ed/mi0812_kd_2024a01_261210.pdf"
+        },
         {
           "text": "2023 (pdf)",
           "href": "/contentassets/9fe9b2bd0d8042b5807593cb28dc54ed/mi0812_kd_2023a01_251218.pdf",
@@ -1165,6 +1171,7 @@
         }
       ],
       "paragraphs": [
+        "2024 (pdf)",
         "2023 (pdf)",
         "2022 (pdf)",
         "2021 (pdf)",
@@ -1177,6 +1184,11 @@
         "2005 (pdf)"
       ],
       "links": [
+        {
+          "text": "2024 (pdf)",
+          "href": "/contentassets/9fe9b2bd0d8042b5807593cb28dc54ed/mi0812_staf_2024_261210.pdf",
+          "url": "https://www.scb.se/contentassets/9fe9b2bd0d8042b5807593cb28dc54ed/mi0812_staf_2024_261210.pdf"
+        },
         {
           "text": "2023 (pdf)",
           "href": "/contentassets/9fe9b2bd0d8042b5807593cb28dc54ed/mi0812_staf_2023_251218.pdf",

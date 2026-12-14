@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "started_at": "2026-12-07T03:30:03.278026+00:00",
+  "started_at": "2026-12-14T03:35:15.033957+00:00",
   "sources": {
     "products": {
       "source": "products",
@@ -597,12 +597,12 @@
           "error": "GET https://www.scb.se/HS0203: HTTP 404, 11530 bytes"
         },
         "HS0204": {
-          "status": "fresh",
+          "status": "no_longer_listed",
           "error": null
         },
         "HS0205": {
-          "status": "fresh",
-          "error": null
+          "status": "retained",
+          "error": "GET https://www.scb.se/HS0205: HTTP 404, 11530 bytes"
         },
         "HS0206": {
           "status": "fresh",
@@ -953,6 +953,10 @@
           "error": null
         },
         "KU0501": {
+          "status": "fresh",
+          "error": null
+        },
+        "KU0701": {
           "status": "fresh",
           "error": null
         },
@@ -1549,8 +1553,8 @@
           "error": "GET https://www.scb.se/OV9901: HTTP 404, 11530 bytes"
         },
         "OV9998": {
-          "status": "fresh",
-          "error": null
+          "status": "retained",
+          "error": "GET https://www.scb.se/OV9998: HTTP 404, 11530 bytes"
         },
         "OV9999": {
           "status": "fresh",

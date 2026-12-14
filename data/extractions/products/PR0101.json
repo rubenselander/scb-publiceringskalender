@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/PR0101",
     "response_url": "https://www.scb.se/PR0101",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/priser-och-ekonomiska-tendenser/priser/konsumentprisindex-kpi/",
-    "fetched_at": "2026-12-07T03:33:36.107197Z",
+    "fetched_at": "2026-12-14T03:38:21.345689Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "4c4a5e71410f2d07390e7043c7e116a927b46d21b013c4404df5cc1d0acd93bc",
+    "content_sha256": "f672e29db134b8aee6badbf791c0b68d32a5d799a40d9219b80aac68ecda1787",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/pr0101",
   "summary": "Indexet mäter den genomsnittliga prisutvecklingen för hela den privata inhemska konsumtionen, de priser konsumenten faktiskt betalar. KPI är det vanliga måttet för kompensations- och inflationsberäkningar i Sverige.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-12-11",
-  "next_publication_date": "2026-12-11",
+  "next_publication_text": "Nästa publicering: 2027-01-08",
+  "next_publication_date": "2027-01-08",
   "responsible_agency": null,
   "notices": [
     "KPI byter klassifikation och basår",
@@ -41,12 +41,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-12-11",
+        "Nästa publicering: 2027-01-08",
         "Indexet mäter den genomsnittliga prisutvecklingen för hela den privata inhemska konsumtionen, de priser konsumenten faktiskt betalar. KPI är det vanliga måttet för kompensations- och inflationsberäkningar i Sverige."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-12-11",
+          "text": "Nästa publicering: 2027-01-08",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=PR0101&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=PR0101&period=Forward1Year"
         }
@@ -108,8 +108,8 @@
       ],
       "paragraphs": [
         "Inflationstakt enligt KPI",
-        "0,9 %",
-        "Referenstid: oktober 2026 jämfört med samma period föregående år"
+        "1,9 %",
+        "Referenstid: november 2026 jämfört med samma period föregående år"
       ],
       "links": [],
       "table_headers": [],
@@ -130,9 +130,9 @@
       ],
       "paragraphs": [
         "Konsumentprisindex (KPI)",
-        "125,97",
+        "126,7",
         "Index 2020=100",
-        "Referenstid: oktober 2026"
+        "Referenstid: november 2026"
       ],
       "links": [],
       "table_headers": [],
@@ -153,8 +153,8 @@
       ],
       "paragraphs": [
         "Inflationstakt enligt KPIF",
-        "1,1 %",
-        "Referenstid: oktober 2026 jämfört med samma period föregående år"
+        "1,9 %",
+        "Referenstid: november 2026 jämfört med samma period föregående år"
       ],
       "links": [],
       "table_headers": [],
@@ -174,14 +174,14 @@
         }
       ],
       "paragraphs": [
-        "2026-12-04",
-        "Den preliminära inflationstakten enligt KPI för november 2026 var 1,9 procent, vilket var en uppgång från 0,9 procent i oktober. Månadsförändringen för KPI från oktober till november var 0,6 procent. Den ordinarie publiceringen för november sker den 11 december."
+        "2026-12-11",
+        "Inflationstakten enligt KPI var 1,9 procent i november 2026, vilket var en uppgång från 0,9 procent i oktober. Månadsförändringen från oktober till november var 0,6 procent enligt KPI. Inflationstakten enligt KPIF (Konsumentprisindex med fast ränta) var 1,9 procent i november, en uppgång från 1,1 procent i oktober."
       ],
       "links": [
         {
-          "text": "Snabb-KPI: Inflationstakten 1,9 procent i november 2026",
-          "href": "/hitta-statistik/statistik-efter-amne/priser-och-ekonomiska-tendenser/priser/konsumentprisindex-kpi/pong/statistiknyhet/snabb-kpi-november-2026/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/priser-och-ekonomiska-tendenser/priser/konsumentprisindex-kpi/pong/statistiknyhet/snabb-kpi-november-2026/"
+          "text": "Inflationstakten enligt KPI var 1,9 procent i november 2026",
+          "href": "/hitta-statistik/statistik-efter-amne/priser-och-ekonomiska-tendenser/priser/konsumentprisindex-kpi/pong/statistiknyhet/konsumentprisindex-kpi-november-2026/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/priser-och-ekonomiska-tendenser/priser/konsumentprisindex-kpi/pong/statistiknyhet/konsumentprisindex-kpi-november-2026/"
         },
         {
           "text": "Alla statistiknyheter för denna statistik",
@@ -261,7 +261,7 @@
         [
           "Konsumentprisindex (2020=100), fastställda tal",
           "Tabell",
-          "2026-11-12"
+          "2026-12-11"
         ],
         [
           "Konsumentprisindex (1980=100), fastställda tal (Uppdateras ej efter 2025)",
@@ -349,7 +349,7 @@
         [
           "KPI, historiska tal, 1830–",
           "Tabell",
-          "2026-11-12"
+          "2026-12-11"
         ],
         [
           "Prisnivån i Sverige 1830–2025",
@@ -403,37 +403,37 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Konsumentprisindex (KPI), totalt, 2020=100. Månad 1980M01 - 2026M10",
+          "text": "Konsumentprisindex (KPI), totalt, 2020=100. Månad 1980M01 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPI2020M",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPI2020M"
         },
         {
-          "text": "Konsumentprisindex (KPI) efter avdelningar (COICOP), 2020=100. Månad 1980M01 - 2026M10",
+          "text": "Konsumentprisindex (KPI) efter avdelningar (COICOP), 2020=100. Månad 1980M01 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPI2020COICOP2M",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPI2020COICOP2M"
         },
         {
-          "text": "Konsumentprisindex (KPI) enligt COICOP (alla nivåer), 2020=100. Månad 1980M01 - 2026M10",
+          "text": "Konsumentprisindex (KPI) enligt COICOP (alla nivåer), 2020=100. Månad 1980M01 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPI2020COICOPM",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPI2020COICOPM"
         },
         {
-          "text": "Konsumentprisindex (KPI), livsmedel och alkoholfria drycker, 2020=100. Månad 2026M01 - 2026M10",
+          "text": "Konsumentprisindex (KPI), livsmedel och alkoholfria drycker, 2020=100. Månad 2026M01 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPI2020EPG01M",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPI2020EPG01M"
         },
         {
-          "text": "Ombasade serier för fastställda KPI-tal. Månad 1980M01 - 2026M10",
+          "text": "Ombasade serier för fastställda KPI-tal. Månad 1980M01 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPI2020M1980",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPI2020M1980"
         },
         {
-          "text": "Konsumentprisindex (KPI)/Levnadskostnadsindex utan direkta skatter och sociala förmåner, juli 1914=100. Månad 1914M01 - 2026M10",
+          "text": "Konsumentprisindex (KPI)/Levnadskostnadsindex utan direkta skatter och sociala förmåner, juli 1914=100. Månad 1914M01 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPILevindexM",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPILevindexM"
         },
         {
-          "text": "Konsumentprisindex (KPI), el och bränsle, 1980=100.  Månad 2026M01 - 2026M10",
+          "text": "Konsumentprisindex (KPI), el och bränsle, 1980=100.  Månad 2026M01 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPI1980Bransle",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPI1980Bransle"
         },
@@ -468,32 +468,32 @@
           "Datum"
         ],
         [
-          "Konsumentprisindex (KPI), totalt, 2020=100. Månad 1980M01 - 2026M10",
-          "2026-11-12"
+          "Konsumentprisindex (KPI), totalt, 2020=100. Månad 1980M01 - 2026M11",
+          "2026-12-11"
         ],
         [
-          "Konsumentprisindex (KPI) efter avdelningar (COICOP), 2020=100. Månad 1980M01 - 2026M10",
-          "2026-11-12"
+          "Konsumentprisindex (KPI) efter avdelningar (COICOP), 2020=100. Månad 1980M01 - 2026M11",
+          "2026-12-11"
         ],
         [
-          "Konsumentprisindex (KPI) enligt COICOP (alla nivåer), 2020=100. Månad 1980M01 - 2026M10",
-          "2026-11-12"
+          "Konsumentprisindex (KPI) enligt COICOP (alla nivåer), 2020=100. Månad 1980M01 - 2026M11",
+          "2026-12-11"
         ],
         [
-          "Konsumentprisindex (KPI), livsmedel och alkoholfria drycker, 2020=100. Månad 2026M01 - 2026M10",
-          "2026-11-12"
+          "Konsumentprisindex (KPI), livsmedel och alkoholfria drycker, 2020=100. Månad 2026M01 - 2026M11",
+          "2026-12-11"
         ],
         [
-          "Ombasade serier för fastställda KPI-tal. Månad 1980M01 - 2026M10",
-          "2026-11-12"
+          "Ombasade serier för fastställda KPI-tal. Månad 1980M01 - 2026M11",
+          "2026-12-11"
         ],
         [
-          "Konsumentprisindex (KPI)/Levnadskostnadsindex utan direkta skatter och sociala förmåner, juli 1914=100. Månad 1914M01 - 2026M10",
-          "2026-11-12"
+          "Konsumentprisindex (KPI)/Levnadskostnadsindex utan direkta skatter och sociala förmåner, juli 1914=100. Månad 1914M01 - 2026M11",
+          "2026-12-11"
         ],
         [
-          "Konsumentprisindex (KPI), el och bränsle, 1980=100.  Månad 2026M01 - 2026M10",
-          "2026-11-12"
+          "Konsumentprisindex (KPI), el och bränsle, 1980=100.  Månad 2026M01 - 2026M11",
+          "2026-12-11"
         ],
         [
           "Konsumentprisindex (KPI), totalt, 1980=100 (uppdateras ej efter 2025M12). Månad 1980M01 - 2025M12",
@@ -553,7 +553,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Konsumentprisindex med konstant skatt (KPI-KS), 2020=100. Månad 1980M01 - 2026M10",
+          "text": "Konsumentprisindex med konstant skatt (KPI-KS), 2020=100. Månad 1980M01 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIKS2020",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIKS2020"
         },
@@ -573,8 +573,8 @@
           "Datum"
         ],
         [
-          "Konsumentprisindex med konstant skatt (KPI-KS), 2020=100. Månad 1980M01 - 2026M10",
-          "2026-11-12"
+          "Konsumentprisindex med konstant skatt (KPI-KS), 2020=100. Månad 1980M01 - 2026M11",
+          "2026-12-11"
         ],
         [
           "Konsumentprisindex med konstant skatt (KPI-KS), 1980=100 (uppdateras ej efter 2025M12). Månad 1980M01 - 2025M12",
@@ -622,17 +622,17 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Konsumentprisindex med fast ränta (KPIF), 2020=100. Månad 1987M01 - 2026M10",
+          "text": "Konsumentprisindex med fast ränta (KPIF), 2020=100. Månad 1987M01 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIF2020",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIF2020"
         },
         {
-          "text": "Konsumentprisindex med fast ränta (KPIF) efter avdelningar (COICOP), 2020=100. Månad 1987M01 - 2026M10",
+          "text": "Konsumentprisindex med fast ränta (KPIF) efter avdelningar (COICOP), 2020=100. Månad 1987M01 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIF2020COICOP2M",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIF2020COICOP2M"
         },
         {
-          "text": "Konsumentprisindex med fast ränta (KPIF) enligt COICOP (alla nivåer), 2020=100. Månad 1987M01 - 2026M10",
+          "text": "Konsumentprisindex med fast ränta (KPIF) enligt COICOP (alla nivåer), 2020=100. Månad 1987M01 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIF2020COICOPM",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIF2020COICOPM"
         },
@@ -652,16 +652,16 @@
           "Datum"
         ],
         [
-          "Konsumentprisindex med fast ränta (KPIF), 2020=100. Månad 1987M01 - 2026M10",
-          "2026-11-12"
+          "Konsumentprisindex med fast ränta (KPIF), 2020=100. Månad 1987M01 - 2026M11",
+          "2026-12-11"
         ],
         [
-          "Konsumentprisindex med fast ränta (KPIF) efter avdelningar (COICOP), 2020=100. Månad 1987M01 - 2026M10",
-          "2026-11-12"
+          "Konsumentprisindex med fast ränta (KPIF) efter avdelningar (COICOP), 2020=100. Månad 1987M01 - 2026M11",
+          "2026-12-11"
         ],
         [
-          "Konsumentprisindex med fast ränta (KPIF) enligt COICOP (alla nivåer), 2020=100. Månad 1987M01 - 2026M10",
-          "2026-11-12"
+          "Konsumentprisindex med fast ränta (KPIF) enligt COICOP (alla nivåer), 2020=100. Månad 1987M01 - 2026M11",
+          "2026-12-11"
         ],
         [
           "Konsumentprisindex med fast ränta (KPIF), 1987=100 (uppdateras ej efter 2025M12). Månad 1987M01 - 2025M12",
@@ -709,7 +709,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Konsumentprisindex med fast ränta och konstant skatt (KPIF-KS), 2020=100. Månad 1987M01 - 2026M10",
+          "text": "Konsumentprisindex med fast ränta och konstant skatt (KPIF-KS), 2020=100. Månad 1987M01 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIFKS2020",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIFKS2020"
         },
@@ -729,8 +729,8 @@
           "Datum"
         ],
         [
-          "Konsumentprisindex med fast ränta och konstant skatt (KPIF-KS), 2020=100. Månad 1987M01 - 2026M10",
-          "2026-11-12"
+          "Konsumentprisindex med fast ränta och konstant skatt (KPIF-KS), 2020=100. Månad 1987M01 - 2026M11",
+          "2026-12-11"
         ],
         [
           "Konsumentprisindex med fast ränta och konstant skatt (KPIF-KS), 1987=100 (uppdateras ej efter 2025M12). Månad 1987M01 - 2025M12",
@@ -778,7 +778,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Konsumentprisindex med fast ränta exklusive energi (KPIF-XE), 2020=100. Månad 1987M01 - 2026M10",
+          "text": "Konsumentprisindex med fast ränta exklusive energi (KPIF-XE), 2020=100. Månad 1987M01 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIFXE2020",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIFXE2020"
         },
@@ -798,8 +798,8 @@
           "Datum"
         ],
         [
-          "Konsumentprisindex med fast ränta exklusive energi (KPIF-XE), 2020=100. Månad 1987M01 - 2026M10",
-          "2026-11-12"
+          "Konsumentprisindex med fast ränta exklusive energi (KPIF-XE), 2020=100. Månad 1987M01 - 2026M11",
+          "2026-12-11"
         ],
         [
           "Konsumentprisindex med fast ränta exklusive energi (KPIF-XE), 1987=100 (uppdateras ej efter 2025M12). Månad 1987M01 - 2025M12",
@@ -847,7 +847,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Harmoniserat konsumentprisindex (HIKP), 2025=100. Månad 1996M01 - 2026M10",
+          "text": "Harmoniserat konsumentprisindex (HIKP), 2025=100. Månad 1996M01 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HIKP2025",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HIKP2025"
         },
@@ -867,8 +867,8 @@
           "Datum"
         ],
         [
-          "Harmoniserat konsumentprisindex (HIKP), 2025=100. Månad 1996M01 - 2026M10",
-          "2026-11-12"
+          "Harmoniserat konsumentprisindex (HIKP), 2025=100. Månad 1996M01 - 2026M11",
+          "2026-12-11"
         ],
         [
           "Harmoniserat konsumentprisindex (HIKP), 2015=100 (uppdateras ej efter 2025M12). Månad 1996M01 - 2025M12",
@@ -916,7 +916,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Harmoniserat konsumentprisindex med konstant skatt (HIKP-KS), 2025=100. Månad 2002M12 - 2026M10",
+          "text": "Harmoniserat konsumentprisindex med konstant skatt (HIKP-KS), 2025=100. Månad 2002M12 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HIKPKS2025",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/HIKPKS2025"
         },
@@ -936,8 +936,8 @@
           "Datum"
         ],
         [
-          "Harmoniserat konsumentprisindex med konstant skatt (HIKP-KS), 2025=100. Månad 2002M12 - 2026M10",
-          "2026-11-12"
+          "Harmoniserat konsumentprisindex med konstant skatt (HIKP-KS), 2025=100. Månad 2002M12 - 2026M11",
+          "2026-12-11"
         ],
         [
           "Harmoniserat konsumentprisindex med konstant skatt (HIKP-KS), 2015=100 (uppdateras ej efter 2025M12). Månad 2002M12 - 2025M12",
@@ -1519,37 +1519,37 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Detaljerad tabell: Konsumentprisindex (KPI) enligt COICOP (alla nivåer), 2020=100. Månad 1980M01 - 2026M10",
+          "text": "Detaljerad tabell: Konsumentprisindex (KPI) enligt COICOP (alla nivåer), 2020=100. Månad 1980M01 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPI2020COICOPMA",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPI2020COICOPMA"
         },
         {
-          "text": "Detaljerad tabell: Konsumentprisindex med fast ränta (KPIF) enligt COICOP (alla nivåer), 2020=100. Månad 1987M01 - 2026M10",
+          "text": "Detaljerad tabell: Konsumentprisindex med fast ränta (KPIF) enligt COICOP (alla nivåer), 2020=100. Månad 1987M01 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIF2020COICOPMA",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIF2020COICOPMA"
         },
         {
-          "text": "Detaljerad tabell: KPI/KPIF, COICOP 04.2 del av boende (EPG), 2020=100. Månad 1980M01 - 2026M10",
+          "text": "Detaljerad tabell: KPI/KPIF, COICOP 04.2 del av boende (EPG), 2020=100. Månad 1980M01 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPI2020EPG04MA",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPI2020EPG04MA"
         },
         {
-          "text": "Detaljerad tabell: KPI specialaggregat för varor och tjänster, 2020=100. Månad 1980M01 - 2026M10",
+          "text": "Detaljerad tabell: KPI specialaggregat för varor och tjänster, 2020=100. Månad 1980M01 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPI2020SA1MA",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPI2020SA1MA"
         },
         {
-          "text": "Detaljerad tabell: KPIF specialaggregat för varor och tjänster, 2020=100. Månad 1987M01 - 2026M10",
+          "text": "Detaljerad tabell: KPIF specialaggregat för varor och tjänster, 2020=100. Månad 1987M01 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIF2020SA1MA",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIF2020SA1MA"
         },
         {
-          "text": "Detaljerad tabell: KPIF analysgrupper, 2020=100. Månad 1987M01 - 2026M10",
+          "text": "Detaljerad tabell: KPIF analysgrupper, 2020=100. Månad 1987M01 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIF2020SA2MA",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIF2020SA2MA"
         },
         {
-          "text": "Detaljerad tabell: Konstanta skatter och räntor, 2020=100. Månad 1987M01 - 2026M10",
+          "text": "Detaljerad tabell: Konstanta skatter och räntor, 2020=100. Månad 1987M01 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIF2020SA3MA",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KPIF2020SA3MA"
         },
@@ -1599,32 +1599,32 @@
           "Datum"
         ],
         [
-          "Detaljerad tabell: Konsumentprisindex (KPI) enligt COICOP (alla nivåer), 2020=100. Månad 1980M01 - 2026M10",
-          "2026-11-12"
+          "Detaljerad tabell: Konsumentprisindex (KPI) enligt COICOP (alla nivåer), 2020=100. Månad 1980M01 - 2026M11",
+          "2026-12-11"
         ],
         [
-          "Detaljerad tabell: Konsumentprisindex med fast ränta (KPIF) enligt COICOP (alla nivåer), 2020=100. Månad 1987M01 - 2026M10",
-          "2026-11-12"
+          "Detaljerad tabell: Konsumentprisindex med fast ränta (KPIF) enligt COICOP (alla nivåer), 2020=100. Månad 1987M01 - 2026M11",
+          "2026-12-11"
         ],
         [
-          "Detaljerad tabell: KPI/KPIF, COICOP 04.2 del av boende (EPG), 2020=100. Månad 1980M01 - 2026M10",
-          "2026-11-12"
+          "Detaljerad tabell: KPI/KPIF, COICOP 04.2 del av boende (EPG), 2020=100. Månad 1980M01 - 2026M11",
+          "2026-12-11"
         ],
         [
-          "Detaljerad tabell: KPI specialaggregat för varor och tjänster, 2020=100. Månad 1980M01 - 2026M10",
-          "2026-11-12"
+          "Detaljerad tabell: KPI specialaggregat för varor och tjänster, 2020=100. Månad 1980M01 - 2026M11",
+          "2026-12-11"
         ],
         [
-          "Detaljerad tabell: KPIF specialaggregat för varor och tjänster, 2020=100. Månad 1987M01 - 2026M10",
-          "2026-11-12"
+          "Detaljerad tabell: KPIF specialaggregat för varor och tjänster, 2020=100. Månad 1987M01 - 2026M11",
+          "2026-12-11"
         ],
         [
-          "Detaljerad tabell: KPIF analysgrupper, 2020=100. Månad 1987M01 - 2026M10",
-          "2026-11-12"
+          "Detaljerad tabell: KPIF analysgrupper, 2020=100. Månad 1987M01 - 2026M11",
+          "2026-12-11"
         ],
         [
-          "Detaljerad tabell: Konstanta skatter och räntor, 2020=100. Månad 1987M01 - 2026M10",
-          "2026-11-12"
+          "Detaljerad tabell: Konstanta skatter och räntor, 2020=100. Månad 1987M01 - 2026M11",
+          "2026-12-11"
         ],
         [
           "Detaljerad tabell: Konsumentprisindex (KPI) enligt COICOP (alla nivåer), 2020=100. År 1980 - 2024",

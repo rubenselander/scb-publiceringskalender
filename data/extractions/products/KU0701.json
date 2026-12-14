@@ -1,0 +1,96 @@
+{
+  "record_type": "product_page",
+  "provenance": {
+    "requested_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/kultur-bibliotek-och-fritid/kulturens-verksamheter/film-pa-bio/",
+    "response_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/kultur-bibliotek-och-fritid/kulturens-verksamheter/film-pa-bio/",
+    "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/kultur-bibliotek-och-fritid/kulturens-verksamheter/film-pa-bio/",
+    "fetched_at": "2026-12-14T03:39:52.838458Z",
+    "http_status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "content_sha256": "56ff359a3d0f5e5359417e452488988b363f2b4e70e09d700724df824cb97915",
+    "request_method": "GET",
+    "request_parameters": {},
+    "request_json_body": null,
+    "source_selector": "#pageContent",
+    "capture_scope": "complete_page",
+    "warnings": []
+  },
+  "product_code": "KU0701",
+  "product_code_source": "page_short_address",
+  "title": "Film på bio",
+  "short_address": "https://www.scb.se/ku0701",
+  "summary": "Statistiken omfattar huvudsakligen uppgifter om antal besök, unika filmer, visningar samt biografer och salonger. Uppgifter om besök och visningar redovisas fördelat på exempelvis filmens ursprung, premiärårtal och typ av film. Uppgifter om biografer och salonger redovisas huvudsakligen på läns- och kommunnivå, samt per kommungruppering (SKR).",
+  "official_statistics_marker": "Sveriges officiella statistik",
+  "next_publication_text": "Nästa publicering: 2027-09-30",
+  "next_publication_date": "2027-09-30",
+  "responsible_agency": {
+    "label": "Myndigheten för kulturanalys",
+    "link": {
+      "text": "Myndigheten för kulturanalys",
+      "href": "http://www.kulturanalys.se/statistik/",
+      "url": "http://www.kulturanalys.se/statistik/"
+    }
+  },
+  "notices": [],
+  "tags": [],
+  "sections": [
+    {
+      "heading_path": [
+        {
+          "text": "Film på bio",
+          "level": 1,
+          "anchor": "h1"
+        }
+      ],
+      "paragraphs": [
+        "Nästa publicering: 2027-09-30",
+        "Statistiken omfattar huvudsakligen uppgifter om antal besök, unika filmer, visningar samt biografer och salonger. Uppgifter om besök och visningar redovisas fördelat på exempelvis filmens ursprung, premiärårtal och typ av film. Uppgifter om biografer och salonger redovisas huvudsakligen på läns- och kommunnivå, samt per kommungruppering (SKR)."
+      ],
+      "links": [
+        {
+          "text": "Nästa publicering: 2027-09-30",
+          "href": "/hitta-statistik/publiceringskalendern/?prodKod=KU0701&period=Forward1Year",
+          "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=KU0701&period=Forward1Year"
+        }
+      ],
+      "table_headers": [],
+      "table_rows": []
+    },
+    {
+      "heading_path": [
+        {
+          "text": "Film på bio",
+          "level": 1,
+          "anchor": "h1"
+        }
+      ],
+      "paragraphs": [
+        "För den här statistiken ansvarar: Myndigheten för kulturanalys"
+      ],
+      "links": [
+        {
+          "text": "Myndigheten för kulturanalys",
+          "href": "http://www.kulturanalys.se/statistik/",
+          "url": "http://www.kulturanalys.se/statistik/"
+        }
+      ],
+      "table_headers": [],
+      "table_rows": []
+    },
+    {
+      "heading_path": [
+        {
+          "text": "Film på bio",
+          "level": 1,
+          "anchor": "h1"
+        }
+      ],
+      "paragraphs": [
+        "Kortadress till denna sida: https://www.scb.se/ku0701"
+      ],
+      "links": [],
+      "table_headers": [],
+      "table_rows": []
+    }
+  ]
+}

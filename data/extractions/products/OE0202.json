@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/OE0202",
     "response_url": "https://www.scb.se/OE0202",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/offentlig-ekonomi/statlig-upplaning-och-statsskuld/den-svenska-statsskulden/",
-    "fetched_at": "2026-12-07T03:33:30.206673Z",
+    "fetched_at": "2026-12-14T03:38:15.800498Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "bb1ba6ffe428c5d75afd4c90634d4593f7366f98838703bbdb2ce5c896d8191a",
+    "content_sha256": "b743900c811939b685a7fb393cc01f70189bb24e471cf3d51a793482c6015f1a",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/oe0202",
   "summary": "Statistiken visar statsskuldens storlek, sammansättning och förändring över tid.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-12-07",
-  "next_publication_date": "2026-12-07",
+  "next_publication_text": "Nästa publicering: 2027-01-12",
+  "next_publication_date": "2027-01-12",
   "responsible_agency": {
     "label": "Riksgälden",
     "link": {
@@ -43,12 +43,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-12-07",
+        "Nästa publicering: 2027-01-12",
         "Statistiken visar statsskuldens storlek, sammansättning och förändring över tid."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-12-07",
+          "text": "Nästa publicering: 2027-01-12",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=OE0202&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=OE0202&period=Forward1Year"
         }
@@ -138,7 +138,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Statsskulden fördelad på marknader. Månad 1970M01 - 2026M10",
+          "text": "Statsskulden fördelad på marknader. Månad 1970M01 - 2026M11",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/StatsskuldNy",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/StatsskuldNy"
         },
@@ -158,8 +158,8 @@
           "Datum"
         ],
         [
-          "Statsskulden fördelad på marknader. Månad 1970M01 - 2026M10",
-          "2026-11-09"
+          "Statsskulden fördelad på marknader. Månad 1970M01 - 2026M11",
+          "2026-12-08"
         ],
         [
           "Statsskulden efter kontopost (uppdateras ej). Månad 1970M01 - 2024M09",

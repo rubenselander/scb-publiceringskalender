@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/BO0303",
     "response_url": "https://www.scb.se/BO0303",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/boende-bebyggelse-och-mark/bostader-och-boende/outhyrda-bostadslagenheter-i-flerbostadshus/",
-    "fetched_at": "2026-12-07T03:30:31.689935Z",
+    "fetched_at": "2026-12-14T03:35:39.539086Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "157b4bfb972b0ca09785b046730ef3048c4ae4632faff586d61284113808ef22",
+    "content_sha256": "ae6358cfd178effbd64104e1e0421250f26da90b7c9414842d18e6ab39c12239",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -194,19 +194,9 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OuthLghPrivAllmAr0"
         },
         {
-          "text": "Bestånd och lediga lägenheter i flerbostadshus efter region och färdigställandeår (uppdateras ej). År 2003 - 2017",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OuthLghPrivAllmAr",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OuthLghPrivAllmAr"
-        },
-        {
           "text": "Bestånd och lediga lägenheter i flerbostadshus efter region och lägenhetstyp. År 2019 - 2024",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OuthPrivAllmTypLgh0",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OuthPrivAllmTypLgh0"
-        },
-        {
-          "text": "Bestånd och lediga lägenheter i flerbostadshus efter region och lägenhetstyp (uppdateras ej). År 2003 - 2017",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OuthPrivAllmTypLgh",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OuthPrivAllmTypLgh"
         },
         {
           "text": "Lediga lägenheter i flerbostadshus, allmännyttiga bostadsföretag efter region och färdigställandeår 2019 - 2024",
@@ -214,19 +204,9 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OuthAllm0"
         },
         {
-          "text": "Lediga lägenheter i flerbostadshus, allmännyttiga bostadsföretag efter region och  färdigställandeår (uppdateras ej) 2000M09 - 2017M09",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OuthAllm",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OuthAllm"
-        },
-        {
           "text": "Lediga lägenheter i flerbostadshus, allmännyttiga bostadsföretag efter region och lägenhetstyp 2019 - 2024",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OuthAllmLghTypKom0",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OuthAllmLghTypKom0"
-        },
-        {
-          "text": "Lediga lägenheter i flerbostadshus, allmännyttiga bostadsföretag efter region och lägenhetstyp (uppdateras ej) 2000M09 - 2017M09",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OuthAllmLghTypKom",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OuthAllmLghTypKom"
         },
         {
           "text": "Outhyrda lägenheter 1 mars och 1 september i flerbostadshus, allmännyttiga, efter orsak till outhyrd lägenhet och färdigställandeår 2000M09 - 2024M09",
@@ -253,32 +233,16 @@
           "2024-12-10"
         ],
         [
-          "Bestånd och lediga lägenheter i flerbostadshus efter region och färdigställandeår (uppdateras ej). År 2003 - 2017",
-          "2020-01-23"
-        ],
-        [
           "Bestånd och lediga lägenheter i flerbostadshus efter region och lägenhetstyp. År 2019 - 2024",
           "2024-12-10"
-        ],
-        [
-          "Bestånd och lediga lägenheter i flerbostadshus efter region och lägenhetstyp (uppdateras ej). År 2003 - 2017",
-          "2017-12-21"
         ],
         [
           "Lediga lägenheter i flerbostadshus, allmännyttiga bostadsföretag efter region och färdigställandeår 2019 - 2024",
           "2024-12-10"
         ],
         [
-          "Lediga lägenheter i flerbostadshus, allmännyttiga bostadsföretag efter region och  färdigställandeår (uppdateras ej) 2000M09 - 2017M09",
-          "2017-12-21"
-        ],
-        [
           "Lediga lägenheter i flerbostadshus, allmännyttiga bostadsföretag efter region och lägenhetstyp 2019 - 2024",
           "2024-12-10"
-        ],
-        [
-          "Lediga lägenheter i flerbostadshus, allmännyttiga bostadsföretag efter region och lägenhetstyp (uppdateras ej) 2000M09 - 2017M09",
-          "2017-12-21"
         ],
         [
           "Outhyrda lägenheter 1 mars och 1 september i flerbostadshus, allmännyttiga, efter orsak till outhyrd lägenhet och färdigställandeår 2000M09 - 2024M09",
@@ -306,7 +270,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Äldre tabeller som inte uppdateras, 2001-2002",
+          "text": "Äldre tabeller som inte uppdateras, 2000–2017",
           "href": "Javascript:void(0)",
           "url": "Javascript:void(0)"
         }
@@ -329,6 +293,26 @@
       ],
       "paragraphs": [],
       "links": [
+        {
+          "text": "Bestånd och lediga lägenheter i flerbostadshus efter region och färdigställandeår (uppdateras ej). År 2003 - 2017",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OuthLghPrivAllmAr",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OuthLghPrivAllmAr"
+        },
+        {
+          "text": "Bestånd och lediga lägenheter i flerbostadshus efter region och lägenhetstyp (uppdateras ej). År 2003 - 2017",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OuthPrivAllmTypLgh",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OuthPrivAllmTypLgh"
+        },
+        {
+          "text": "Lediga lägenheter i flerbostadshus, allmännyttiga bostadsföretag efter region och  färdigställandeår (uppdateras ej) 2000M09 - 2017M09",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OuthAllm",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OuthAllm"
+        },
+        {
+          "text": "Lediga lägenheter i flerbostadshus, allmännyttiga bostadsföretag efter region och lägenhetstyp (uppdateras ej) 2000M09 - 2017M09",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OuthAllmLghTypKom",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OuthAllmLghTypKom"
+        },
         {
           "text": "Lediga lägenheter i flerbostadshus efter region, ägarkategori och färdigställandeår. År 2001 - 2002",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/OuthPrivAllm",
@@ -353,6 +337,22 @@
         [
           "Namn",
           "Datum"
+        ],
+        [
+          "Bestånd och lediga lägenheter i flerbostadshus efter region och färdigställandeår (uppdateras ej). År 2003 - 2017",
+          "2020-01-23"
+        ],
+        [
+          "Bestånd och lediga lägenheter i flerbostadshus efter region och lägenhetstyp (uppdateras ej). År 2003 - 2017",
+          "2017-12-21"
+        ],
+        [
+          "Lediga lägenheter i flerbostadshus, allmännyttiga bostadsföretag efter region och  färdigställandeår (uppdateras ej) 2000M09 - 2017M09",
+          "2017-12-21"
+        ],
+        [
+          "Lediga lägenheter i flerbostadshus, allmännyttiga bostadsföretag efter region och lägenhetstyp (uppdateras ej) 2000M09 - 2017M09",
+          "2017-12-21"
         ],
         [
           "Lediga lägenheter i flerbostadshus efter region, ägarkategori och färdigställandeår. År 2001 - 2002",

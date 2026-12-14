@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/HS0206",
     "response_url": "https://www.scb.se/HS0206",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/halso--och-sjukvard/halso-och-sjukvard/statistik-om-legitimerad-halso--och-sjukvardspersonal-samt-arbetsmarknadsstatus/",
-    "fetched_at": "2026-12-07T03:31:32.424852Z",
+    "fetched_at": "2026-12-14T03:36:24.017388Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "ebb92075d0adad557e6fafc0a0bed9e404252ea6e5ad2219b2f6fee5c58090a9",
+    "content_sha256": "3b6726759b4aef4f7af8875dccb05904a50efc4fb635c82e74dcd61777a57850",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/hs0206",
   "summary": "Statistiken innehåller arbetsmarknadsstatus för samtlig legitimerad hälso- och sjukvårdspersonal och specialistbevisinnehavare, samt inom vilken näringsgren de är sysselsatta.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: Ingen planerad",
-  "next_publication_date": null,
+  "next_publication_text": "Nästa publicering: 2027-09-15",
+  "next_publication_date": "2027-09-15",
   "responsible_agency": {
     "label": "Socialstyrelsen (SoS)",
     "link": {
@@ -43,10 +43,16 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: Ingen planerad",
+        "Nästa publicering: 2027-09-15",
         "Statistiken innehåller arbetsmarknadsstatus för samtlig legitimerad hälso- och sjukvårdspersonal och specialistbevisinnehavare, samt inom vilken näringsgren de är sysselsatta."
       ],
-      "links": [],
+      "links": [
+        {
+          "text": "Nästa publicering: 2027-09-15",
+          "href": "/hitta-statistik/publiceringskalendern/?prodKod=HS0206&period=Forward1Year",
+          "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=HS0206&period=Forward1Year"
+        }
+      ],
       "table_headers": [],
       "table_rows": []
     },

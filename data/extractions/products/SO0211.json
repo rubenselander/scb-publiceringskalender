@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/SO0211",
     "response_url": "https://www.scb.se/SO0211",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/socialtjanst/individ-och-familjeomsorg/statistik-om-socialtjanstinsatser-till-barn-och-unga/",
-    "fetched_at": "2026-12-07T03:34:11.738352Z",
+    "fetched_at": "2026-12-14T03:38:53.949138Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "2ef9eca61b59017f4f09ea726dd9a43f505fbd26418a74acb5d105e066038fc6",
+    "content_sha256": "991ea1a57d029a67a03ba0c4751b91667ae9c1eef329d045a0859205fc580d92",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/so0211",
   "summary": "Statistiken visar omfattningen av omedelbara omhändertaganden och placering i vård utanför det egna hemmet enligt Socialtjänstlagen (SoL) och Lagen med särskilda bestämmelser om vård av unga (LVU) för barm och unga i åldern 0-20 år. Statistiken innehåller även öppenvårdsinsatser enligt Socialtjänstlagen (SoL) för barn och unga i åldern 0-20 år",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: Ingen planerad",
-  "next_publication_date": null,
+  "next_publication_text": "Nästa publicering: 2027-09-21",
+  "next_publication_date": "2027-09-21",
   "responsible_agency": {
     "label": "Socialstyrelsen (SoS)",
     "link": {
@@ -43,10 +43,16 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: Ingen planerad",
+        "Nästa publicering: 2027-09-21",
         "Statistiken visar omfattningen av omedelbara omhändertaganden och placering i vård utanför det egna hemmet enligt Socialtjänstlagen (SoL) och Lagen med särskilda bestämmelser om vård av unga (LVU) för barm och unga i åldern 0-20 år. Statistiken innehåller även öppenvårdsinsatser enligt Socialtjänstlagen (SoL) för barn och unga i åldern 0-20 år"
       ],
-      "links": [],
+      "links": [
+        {
+          "text": "Nästa publicering: 2027-09-21",
+          "href": "/hitta-statistik/publiceringskalendern/?prodKod=SO0211&period=Forward1Year",
+          "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=SO0211&period=Forward1Year"
+        }
+      ],
       "table_headers": [],
       "table_rows": []
     },

@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/HS0107",
     "response_url": "https://www.scb.se/HS0107",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/halso--och-sjukvard/halsa-och-sjukdomar/graviditeter-forlossningar-och-nyfodda-barn/",
-    "fetched_at": "2026-12-07T03:31:26.383781Z",
+    "fetched_at": "2026-12-14T03:36:19.394201Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "bcd27fa2b16282168a2160988e2694fdcb7baf152783d9fa3d1aa3bacaefeae9",
+    "content_sha256": "e389ee5d83a59d76979788dc560462171aae6358a5ae9da427875837eed963bd",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/hs0107",
   "summary": "Rapporten omfattar alla graviditeter som lett till förlossning i Sverige med uppgifter om mödrarna (såsom ålder, rökvanor, BMI, läkemedel, förlossningssätt, smärtlindring, graviditetslängd, diagnoser och åtgärder) och de nyfödda barnen (såsom börd, födelsevikt, längd, Apgar och diagnoser).",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: Ingen planerad",
-  "next_publication_date": null,
+  "next_publication_text": "Nästa publicering: 2027-12-07",
+  "next_publication_date": "2027-12-07",
   "responsible_agency": {
     "label": "Socialstyrelsen (SoS)",
     "link": {
@@ -43,10 +43,16 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: Ingen planerad",
+        "Nästa publicering: 2027-12-07",
         "Rapporten omfattar alla graviditeter som lett till förlossning i Sverige med uppgifter om mödrarna (såsom ålder, rökvanor, BMI, läkemedel, förlossningssätt, smärtlindring, graviditetslängd, diagnoser och åtgärder) och de nyfödda barnen (såsom börd, födelsevikt, längd, Apgar och diagnoser)."
       ],
-      "links": [],
+      "links": [
+        {
+          "text": "Nästa publicering: 2027-12-07",
+          "href": "/hitta-statistik/publiceringskalendern/?prodKod=HS0107&period=Forward1Year",
+          "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=HS0107&period=Forward1Year"
+        }
+      ],
       "table_headers": [],
       "table_rows": []
     },

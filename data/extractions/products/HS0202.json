@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/HS0202",
     "response_url": "https://www.scb.se/HS0202",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/halso--och-sjukvard/halso-och-sjukvard/lakemedelsstatistik/",
-    "fetched_at": "2026-12-07T03:31:30.859344Z",
+    "fetched_at": "2026-12-14T03:36:22.855271Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "079d636b96f591c27e0fdb39250127e58b925ea71f6d63c8baf1579d2d4bd147",
+    "content_sha256": "64427e6e112697a9f1cc434ec93ebf62ea8b3bba47854c40e153d0d6a1ff3fd6",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/hs0202",
   "summary": "Statistiken visar bland annat uppgifter om antal patienter och totala kostnader för olika substanser och läkemedelsgrupper.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: Ingen planerad",
-  "next_publication_date": null,
+  "next_publication_text": "Nästa publicering: 2027-05-04",
+  "next_publication_date": "2027-05-04",
   "responsible_agency": {
     "label": "Socialstyrelsen (SoS)",
     "link": {
@@ -43,10 +43,16 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: Ingen planerad",
+        "Nästa publicering: 2027-05-04",
         "Statistiken visar bland annat uppgifter om antal patienter och totala kostnader för olika substanser och läkemedelsgrupper."
       ],
-      "links": [],
+      "links": [
+        {
+          "text": "Nästa publicering: 2027-05-04",
+          "href": "/hitta-statistik/publiceringskalendern/?prodKod=HS0202&period=Forward1Year",
+          "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=HS0202&period=Forward1Year"
+        }
+      ],
       "table_headers": [],
       "table_rows": []
     },

@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/NV0006",
     "response_url": "https://www.scb.se/NV0006",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/naringsverksamhet-och-utrikeshandel/foretagens-produktion-forsaljning-och-ekonomi--kortperiodisk-statistik/produktionsvardeindex/",
-    "fetched_at": "2026-12-07T03:33:10.100387Z",
+    "fetched_at": "2026-12-14T03:37:55.635935Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "cb393c160dec0cf7f6604532808fe6ede6b8de9ff5e1bbe35b8818f24cba2eb0",
+    "content_sha256": "10f3753c2f801e9e77ee5aafc3982ca3469b508428fe576058771c335a1cc527",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/nv0006",
   "summary": "Statistiken mäter månadsvis utvecklingen av svensk handel, tjänste- och varuproduktion. Undersökningen är samordnad med andra konjunkturbaserade undersökningar.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-12-10",
-  "next_publication_date": "2026-12-10",
+  "next_publication_text": "Nästa publicering: 2027-01-08",
+  "next_publication_date": "2027-01-08",
   "responsible_agency": null,
   "notices": [
     "Publiceringen av lagerkorrigerat produktionsvärdeindex har upphört. Statistik med liknande innehåll finns tillgängligt i produkten Ekonomisk statistik på Kvartal (ESK), där den benämns som näringslivets förädlingsvärde. Produktionsvärdeindex påverkas inte, utan kommer publiceras som vanligt.",
@@ -40,12 +40,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-12-10",
+        "Nästa publicering: 2027-01-08",
         "Statistiken mäter månadsvis utvecklingen av svensk handel, tjänste- och varuproduktion. Undersökningen är samordnad med andra konjunkturbaserade undersökningar."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-12-10",
+          "text": "Nästa publicering: 2027-01-08",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=NV0006&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=NV0006&period=Forward1Year"
         }
@@ -101,9 +101,9 @@
       ],
       "paragraphs": [
         "Produktionsvärdeindex (säsongrensat)",
-        "109,7",
+        "108,4",
         "Index 2021=100",
-        "Referenstid: september 2026"
+        "Referenstid: oktober 2026"
       ],
       "links": [],
       "table_headers": [],
@@ -123,7 +123,7 @@
         }
       ],
       "paragraphs": [
-        "1,1 %",
+        "0,7 %",
         "jämfört med samma period föregående år"
       ],
       "links": [],
@@ -144,7 +144,7 @@
         }
       ],
       "paragraphs": [
-        "-0,5 %",
+        "-0,6 %",
         "jämfört med föregående period"
       ],
       "links": [],
@@ -165,14 +165,14 @@
         }
       ],
       "paragraphs": [
-        "2026-11-10",
-        "Produktionsvärdeindex för det totala näringslivet minskade med 0,5 procent i september 2026 jämfört med augusti 2026 mätt i fasta priser, kalenderkorrigerade och säsongrensade tal. Jämfört med september 2025 ökade produktionen med 1,1 procent mätt i fasta priser och kalenderkorrigerade tal."
+        "2026-12-10",
+        "Produktionsvärdeindex för det totala näringslivet minskade med 0,6 procent i oktober 2026 jämfört med september 2026 mätt i fasta priser, kalenderkorrigerade och säsongrensade tal. Jämfört med oktober 2025 ökade produktionen med 0,7 procent mätt i fasta priser och kalenderkorrigerade tal."
       ],
       "links": [
         {
-          "text": "Minskad produktion inom näringslivet i september 2026",
-          "href": "/hitta-statistik/statistik-efter-amne/naringsverksamhet-och-utrikeshandel/foretagens-produktion-forsaljning-och-ekonomi--kortperiodisk-statistik/produktionsvardeindex/pong/statistiknyhet/produktionsvardeindex-pvi-september-2026/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/naringsverksamhet-och-utrikeshandel/foretagens-produktion-forsaljning-och-ekonomi--kortperiodisk-statistik/produktionsvardeindex/pong/statistiknyhet/produktionsvardeindex-pvi-september-2026/"
+          "text": "Minskad produktion inom näringslivet i oktober 2026",
+          "href": "/hitta-statistik/statistik-efter-amne/naringsverksamhet-och-utrikeshandel/foretagens-produktion-forsaljning-och-ekonomi--kortperiodisk-statistik/produktionsvardeindex/pong/statistiknyhet/produktionsvardeindex-pvi-oktober-2026/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/naringsverksamhet-och-utrikeshandel/foretagens-produktion-forsaljning-och-ekonomi--kortperiodisk-statistik/produktionsvardeindex/pong/statistiknyhet/produktionsvardeindex-pvi-oktober-2026/"
         },
         {
           "text": "Alla statistiknyheter för denna statistik",
@@ -272,32 +272,32 @@
         [
           "Produktionsvärdeindex",
           "Diagram",
-          "2026-11-10"
+          "2026-12-10"
         ],
         [
           "Produktionsvärdeindex (tjänstesektorn) och tjänsteproduktionsindex",
           "Diagram",
-          "2026-11-10"
+          "2026-12-10"
         ],
         [
           "Produktionsvärdeindex (industrin) och industriproduktionsindex",
           "Diagram",
-          "2026-11-10"
+          "2026-12-10"
         ],
         [
           "Kalenderkorrigerade detaljerade förändringstal",
           "Tabell",
-          "2026-11-10"
+          "2026-12-10"
         ],
         [
           "Säsongrensade detaljerade förändringstal",
           "Tabell",
-          "2026-11-10"
+          "2026-12-10"
         ],
         [
           "Produktionsvärdeindex, säsongrensad och kalenderkorrigerad",
           "Diagram",
-          "2026-11-10"
+          "2026-12-10"
         ]
       ]
     },
@@ -341,7 +341,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Produktionsvärdeindex (PVI), kedjeindex, 2021=100, efter näringsgren SNI2007. Månad 2010M01 - 2026M09",
+          "text": "Produktionsvärdeindex (PVI), kedjeindex, 2021=100, efter näringsgren SNI2007. Månad 2010M01 - 2026M10",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/PVI2015FastM07",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/PVI2015FastM07"
         }
@@ -356,8 +356,8 @@
           "Datum"
         ],
         [
-          "Produktionsvärdeindex (PVI), kedjeindex, 2021=100, efter näringsgren SNI2007. Månad 2010M01 - 2026M09",
-          "2026-11-10"
+          "Produktionsvärdeindex (PVI), kedjeindex, 2021=100, efter näringsgren SNI2007. Månad 2010M01 - 2026M10",
+          "2026-12-10"
         ]
       ]
     },

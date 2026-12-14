@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/EN0106",
     "response_url": "https://www.scb.se/EN0106",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/energi/tillforsel-och-anvandning-av-energi/kvartalsvis-branslestatistik/",
-    "fetched_at": "2026-12-07T03:30:38.510006Z",
+    "fetched_at": "2026-12-14T03:35:45.695694Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "f02250c4d78960abbcc279a676935ecbe36c5af5d0ac3b5dff6ddcdc31d9343a",
+    "content_sha256": "673dabb59f7e66f1e4682d602f9609b0f78b6264e284d9b99d7c322b08954f8e",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/en0106",
   "summary": "Statistiken visar bränsleanvändning och lager inom el-, gas- och värmeverk och inom utvinnings- och tillverkningsindustrin fördelat på bränsleslag och bransch.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-12-10",
-  "next_publication_date": "2026-12-10",
+  "next_publication_text": "Nästa publicering: 2027-03-11",
+  "next_publication_date": "2027-03-11",
   "responsible_agency": {
     "label": "Energimyndigheten",
     "link": {
@@ -43,12 +43,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-12-10",
+        "Nästa publicering: 2027-03-11",
         "Statistiken visar bränsleanvändning och lager inom el-, gas- och värmeverk och inom utvinnings- och tillverkningsindustrin fördelat på bränsleslag och bransch."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-12-10",
+          "text": "Nästa publicering: 2027-03-11",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=EN0106&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=EN0106&period=Forward1Year"
         }
@@ -117,17 +117,17 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Bränsleanvändning, terajoule (TJ), inom utvinning av mineral, tillverkningsindustri, el-, gas- och värmeverk efter näringsgren SNI 2007 och bränsletyp. Urvalsundersökning, se fotnoter. Kvartal 2009K1 - 2026K2",
+          "text": "Bränsleanvändning, terajoule (TJ), inom utvinning av mineral, tillverkningsindustri, el-, gas- och värmeverk efter näringsgren SNI 2007 och bränsletyp. Urvalsundersökning, se fotnoter. Kvartal 2009K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/BransleForbrTjKv07",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/BransleForbrTjKv07"
         },
         {
-          "text": "Bränsleanvändning inom mineralutvinnings- och tillverkningsindustri. Kvartal 2022K1 - 2026K2",
+          "text": "Bränsleanvändning inom mineralutvinnings- och tillverkningsindustri. Kvartal 2022K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/BransleanvMT",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/BransleanvMT"
         },
         {
-          "text": "Bränsleanvändning och tillförd el inom el-, gas- och värmeverk. Kvartal 2022K1 - 2026K2",
+          "text": "Bränsleanvändning och tillförd el inom el-, gas- och värmeverk. Kvartal 2022K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/BransleanvEGV",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/BransleanvEGV"
         },
@@ -137,12 +137,12 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/BransleForbrTjAr07"
         },
         {
-          "text": "Användning av el i elpannor efter näringsgren, MWh. Kvartal 2009K1 - 2026K2",
+          "text": "Användning av el i elpannor efter näringsgren, MWh. Kvartal 2009K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AnvElpannor",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/AnvElpannor"
         },
         {
-          "text": "Tillförsel och användning/förbrukning av naturgas inkl. LNG, miljoner m3. Kvartal 2022K1 - 2026K2",
+          "text": "Tillförsel och användning/förbrukning av naturgas inkl. LNG, miljoner m3. Kvartal 2022K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/TillforsAnvNaturgas",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/TillforsAnvNaturgas"
         }
@@ -157,28 +157,28 @@
           "Datum"
         ],
         [
-          "Bränsleanvändning, terajoule (TJ), inom utvinning av mineral, tillverkningsindustri, el-, gas- och värmeverk efter näringsgren SNI 2007 och bränsletyp. Urvalsundersökning, se fotnoter. Kvartal 2009K1 - 2026K2",
-          "2026-09-10"
+          "Bränsleanvändning, terajoule (TJ), inom utvinning av mineral, tillverkningsindustri, el-, gas- och värmeverk efter näringsgren SNI 2007 och bränsletyp. Urvalsundersökning, se fotnoter. Kvartal 2009K1 - 2026K3",
+          "2026-12-10"
         ],
         [
-          "Bränsleanvändning inom mineralutvinnings- och tillverkningsindustri. Kvartal 2022K1 - 2026K2",
-          "2026-09-10"
+          "Bränsleanvändning inom mineralutvinnings- och tillverkningsindustri. Kvartal 2022K1 - 2026K3",
+          "2026-12-10"
         ],
         [
-          "Bränsleanvändning och tillförd el inom el-, gas- och värmeverk. Kvartal 2022K1 - 2026K2",
-          "2026-09-10"
+          "Bränsleanvändning och tillförd el inom el-, gas- och värmeverk. Kvartal 2022K1 - 2026K3",
+          "2026-12-10"
         ],
         [
           "Bränsleanvändning, terajoule (TJ), inom utvinning av mineral, tillverkningsindustri, el-, gas- och värmeverk efter näringsgren SNI 2007 och bränsletyp.  År 2022 - 2025",
           "2026-03-12"
         ],
         [
-          "Användning av el i elpannor efter näringsgren, MWh. Kvartal 2009K1 - 2026K2",
-          "2026-09-10"
+          "Användning av el i elpannor efter näringsgren, MWh. Kvartal 2009K1 - 2026K3",
+          "2026-12-10"
         ],
         [
-          "Tillförsel och användning/förbrukning av naturgas inkl. LNG, miljoner m3. Kvartal 2022K1 - 2026K2",
-          "2026-09-10"
+          "Tillförsel och användning/förbrukning av naturgas inkl. LNG, miljoner m3. Kvartal 2022K1 - 2026K3",
+          "2026-12-10"
         ]
       ]
     },
@@ -222,14 +222,14 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Bränsleanvändning, terajoule (TJ), inom utvinning av mineral, tillverkningsindustri, el-, gas- och värmeverk efter näringsgren SNI 92/2002 och bränsletyp. Urvalsundersökning, se fotnoter. Kvartal 2002K1 - 2009K4",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/BransleForbrTjKv",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/BransleForbrTjKv"
-        },
-        {
           "text": "Bränsleanvändning inom utvinning av mineral, tillverkningsindustri, el-, gas- och värmeverk efter näringsgren SNI 92 och bränsletyp. Urvalsundersökning, se fotnoter. Kvartal 1992K1 - 2001K4",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/BransleForbrKv",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/BransleForbrKv"
+        },
+        {
+          "text": "Bränsleanvändning, terajoule (TJ), inom utvinning av mineral, tillverkningsindustri, el-, gas- och värmeverk efter näringsgren SNI 92/2002 och bränsletyp. Urvalsundersökning, se fotnoter. Kvartal 2002K1 - 2009K4",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/BransleForbrTjKv",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/BransleForbrTjKv"
         }
       ],
       "table_headers": [
@@ -242,12 +242,12 @@
           "Datum"
         ],
         [
-          "Bränsleanvändning, terajoule (TJ), inom utvinning av mineral, tillverkningsindustri, el-, gas- och värmeverk efter näringsgren SNI 92/2002 och bränsletyp. Urvalsundersökning, se fotnoter. Kvartal 2002K1 - 2009K4",
-          "2010-03-26"
-        ],
-        [
           "Bränsleanvändning inom utvinning av mineral, tillverkningsindustri, el-, gas- och värmeverk efter näringsgren SNI 92 och bränsletyp. Urvalsundersökning, se fotnoter. Kvartal 1992K1 - 2001K4",
           "2002-06-13"
+        ],
+        [
+          "Bränsleanvändning, terajoule (TJ), inom utvinning av mineral, tillverkningsindustri, el-, gas- och värmeverk efter näringsgren SNI 92/2002 och bränsletyp. Urvalsundersökning, se fotnoter. Kvartal 2002K1 - 2009K4",
+          "2010-03-26"
         ]
       ]
     },

@@ -593,12 +593,12 @@
       "error": "GET https://www.scb.se/HS0203: HTTP 404, 11530 bytes"
     },
     "HS0204": {
-      "status": "fresh",
+      "status": "no_longer_listed",
       "error": null
     },
     "HS0205": {
-      "status": "fresh",
-      "error": null
+      "status": "retained",
+      "error": "GET https://www.scb.se/HS0205: HTTP 404, 11530 bytes"
     },
     "HS0206": {
       "status": "fresh",
@@ -949,6 +949,10 @@
       "error": null
     },
     "KU0501": {
+      "status": "fresh",
+      "error": null
+    },
+    "KU0701": {
       "status": "fresh",
       "error": null
     },
@@ -1545,8 +1549,8 @@
       "error": "GET https://www.scb.se/OV9901: HTTP 404, 11530 bytes"
     },
     "OV9998": {
-      "status": "fresh",
-      "error": null
+      "status": "retained",
+      "error": "GET https://www.scb.se/OV9998: HTTP 404, 11530 bytes"
     },
     "OV9999": {
       "status": "fresh",

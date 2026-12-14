@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/HS0207",
     "response_url": "https://www.scb.se/HS0207",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/halso--och-sjukvard/halso-och-sjukvard/kommunal-halso-och-sjukvard-till-aldre/",
-    "fetched_at": "2026-12-07T03:31:32.953838Z",
+    "fetched_at": "2026-12-14T03:36:24.516192Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "0aa0a8bff4463047e787bbc756aa317f17288675d1855c4e84d0a2ccc7840f63",
+    "content_sha256": "e2528db9e153e48c66a8c9762e669da7eace5b4138ed68c17ee140397ef06adc",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/hs0207",
   "summary": "Statistiken visar hur många personer som fått kommunal hälso- och sjukvård bland annat fördelat på ålder och kön.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: Ingen planerad",
-  "next_publication_date": null,
+  "next_publication_text": "Nästa publicering: 2027-05-11",
+  "next_publication_date": "2027-05-11",
   "responsible_agency": {
     "label": "Socialstyrelsen (SoS)",
     "link": {
@@ -43,10 +43,16 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: Ingen planerad",
+        "Nästa publicering: 2027-05-11",
         "Statistiken visar hur många personer som fått kommunal hälso- och sjukvård bland annat fördelat på ålder och kön."
       ],
-      "links": [],
+      "links": [
+        {
+          "text": "Nästa publicering: 2027-05-11",
+          "href": "/hitta-statistik/publiceringskalendern/?prodKod=HS0207&period=Forward1Year",
+          "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=HS0207&period=Forward1Year"
+        }
+      ],
       "table_headers": [],
       "table_rows": []
     },

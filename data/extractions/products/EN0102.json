@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/EN0102",
     "response_url": "https://www.scb.se/EN0102",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/energi/tillforsel-och-anvandning-av-energi/energistatistik-for-smahus/",
-    "fetched_at": "2026-12-07T03:30:36.511054Z",
+    "fetched_at": "2026-12-14T03:35:44.347071Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "10877df73ae92be121c54df55118b5b15895aac32ad99210972f66eb1ce10744",
+    "content_sha256": "a6e0991bdd1d0106c16061581110e81cdd470e758a816ffbdd1562969736d156",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/en0102",
   "summary": "Statistiken visar uppvärmningssätt, energianvändning och uppvärmd area i permanentbebodda småhus.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-12-16",
-  "next_publication_date": "2026-12-16",
+  "next_publication_text": "Nästa publicering: 2027-02-03",
+  "next_publication_date": "2027-02-03",
   "responsible_agency": {
     "label": "Energimyndigheten",
     "link": {
@@ -43,12 +43,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-12-16",
+        "Nästa publicering: 2027-02-03",
         "Statistiken visar uppvärmningssätt, energianvändning och uppvärmd area i permanentbebodda småhus."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-12-16",
+          "text": "Nästa publicering: 2027-02-03",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=EN0102&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=EN0102&period=Forward1Year"
         }

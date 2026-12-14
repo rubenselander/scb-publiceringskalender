@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/SO0202",
     "response_url": "https://www.scb.se/SO0202",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/socialtjanst/individ-och-familjeomsorg/statistik-om-insatser-till-vuxna-personer-med-skadligt-bruk-och-beroende/",
-    "fetched_at": "2026-12-07T03:34:08.331709Z",
+    "fetched_at": "2026-12-14T03:38:50.905346Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "d3675612c194b2ceb5386b96bd197a7323536edc3ca0ec7acdc9e7448383ef66",
+    "content_sha256": "a0a21b5a6c408ac83052621e3b44eb3c695efb4ff3fabfa3a0aebbebbd116871",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/so0202",
   "summary": "Statistiken visar insatser avseende bistånd för boende, individuellt behovsprövade öppna insatser, frivillig institutionsvård, familjehemsvård och tvångsvård på institution för vuxna personer med missbruks- och beroendeproblem.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: Ingen planerad",
-  "next_publication_date": null,
+  "next_publication_text": "Nästa publicering: 2027-05-25",
+  "next_publication_date": "2027-05-25",
   "responsible_agency": {
     "label": "Socialstyrelsen (SoS)",
     "link": {
@@ -43,10 +43,16 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: Ingen planerad",
+        "Nästa publicering: 2027-05-25",
         "Statistiken visar insatser avseende bistånd för boende, individuellt behovsprövade öppna insatser, frivillig institutionsvård, familjehemsvård och tvångsvård på institution för vuxna personer med missbruks- och beroendeproblem."
       ],
-      "links": [],
+      "links": [
+        {
+          "text": "Nästa publicering: 2027-05-25",
+          "href": "/hitta-statistik/publiceringskalendern/?prodKod=SO0202&period=Forward1Year",
+          "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=SO0202&period=Forward1Year"
+        }
+      ],
       "table_headers": [],
       "table_rows": []
     },

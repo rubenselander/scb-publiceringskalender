@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/NV0501",
     "response_url": "https://www.scb.se/NV0501",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/naringsverksamhet-och-utrikeshandel/foretagens-produktion-forsaljning-och-ekonomi--kortperiodisk-statistik/industrins-orderingang-och-omsattning/",
-    "fetched_at": "2026-12-07T03:33:17.108784Z",
+    "fetched_at": "2026-12-14T03:38:02.895679Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "f1724e4d0e078fe256ab6b9c1cabe880cfe78ff59b778be72b8a518841c22163",
+    "content_sha256": "0c5c70f6a035dc057110f433965d84f773c8a619721b26ab62e4c65186a6e15a",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/nv0501",
   "summary": "Statistiken är urvals- och registerbaserad och avser att månadsvis mäta de kortsiktiga förändringarna i industrins orderingång och omsättning, såväl totalt som uppdelat på branscher och hemma- respektive exportmarknad. Undersökningen är samordnad med andra konjunkturbaserade undersökningar.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-12-10",
-  "next_publication_date": "2026-12-10",
+  "next_publication_text": "Nästa publicering: 2027-01-12",
+  "next_publication_date": "2027-01-12",
   "responsible_agency": null,
   "notices": [],
   "tags": [],
@@ -36,12 +36,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-12-10",
+        "Nästa publicering: 2027-01-12",
         "Statistiken är urvals- och registerbaserad och avser att månadsvis mäta de kortsiktiga förändringarna i industrins orderingång och omsättning, såväl totalt som uppdelat på branscher och hemma- respektive exportmarknad. Undersökningen är samordnad med andra konjunkturbaserade undersökningar."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-12-10",
+          "text": "Nästa publicering: 2027-01-12",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=NV0501&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=NV0501&period=Forward1Year"
         }
@@ -64,9 +64,9 @@
       ],
       "paragraphs": [
         "Industrins orderingång (säsongrensat)",
-        "110,2",
+        "101,1",
         "Index 2021=100",
-        "Referenstid: september 2026"
+        "Referenstid: oktober 2026"
       ],
       "links": [],
       "table_headers": [],
@@ -86,7 +86,7 @@
         }
       ],
       "paragraphs": [
-        "8,4 %",
+        "-6,8 %",
         "jämfört med samma period föregående år"
       ],
       "links": [],
@@ -107,7 +107,7 @@
         }
       ],
       "paragraphs": [
-        "1,8 %",
+        "-10,2 %",
         "jämfört med föregående period"
       ],
       "links": [],
@@ -128,14 +128,14 @@
         }
       ],
       "paragraphs": [
-        "2026-11-10",
-        "Industrins totala orderingång ökade med 1,8 procent i september 2026 jämfört med augusti 2026 mätt i fasta priser, kalenderkorrigerade och säsongrensade tal. Jämfört med september 2025 ökade orderingången med 8,4 procent mätt i fasta priser och kalenderkorrigerade tal."
+        "2026-12-10",
+        "Industrins totala orderingång minskade med 10,2 procent i oktober 2026 jämfört med september 2026 mätt i fasta priser, kalenderkorrigerade och säsongrensade tal. Jämfört med oktober 2025 minskade orderingången med 6,8 procent mätt i fasta priser och kalenderkorrigerade tal."
       ],
       "links": [
         {
-          "text": "Industrins orderingång ökade i september 2026",
-          "href": "/hitta-statistik/statistik-efter-amne/naringsverksamhet-och-utrikeshandel/foretagens-produktion-forsaljning-och-ekonomi--kortperiodisk-statistik/industrins-orderingang-och-omsattning/pong/statistiknyhet/industrins-orderingang-och-omsattning-september-2026/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/naringsverksamhet-och-utrikeshandel/foretagens-produktion-forsaljning-och-ekonomi--kortperiodisk-statistik/industrins-orderingang-och-omsattning/pong/statistiknyhet/industrins-orderingang-och-omsattning-september-2026/"
+          "text": "Industrins orderingång minskade i oktober 2026",
+          "href": "/hitta-statistik/statistik-efter-amne/naringsverksamhet-och-utrikeshandel/foretagens-produktion-forsaljning-och-ekonomi--kortperiodisk-statistik/industrins-orderingang-och-omsattning/pong/statistiknyhet/industrins-orderingang-och-omsattning-oktober-2026/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/naringsverksamhet-och-utrikeshandel/foretagens-produktion-forsaljning-och-ekonomi--kortperiodisk-statistik/industrins-orderingang-och-omsattning/pong/statistiknyhet/industrins-orderingang-och-omsattning-oktober-2026/"
         },
         {
           "text": "Alla statistiknyheter för denna statistik",
@@ -220,17 +220,17 @@
         [
           "Industrins orderingång",
           "Diagram",
-          "2026-11-10"
+          "2026-12-10"
         ],
         [
           "Industrins orderingång och produktion",
           "Diagram",
-          "2026-11-10"
+          "2026-12-10"
         ],
         [
           "Förändringstal",
           "Tabell",
-          "2026-11-10"
+          "2026-12-10"
         ]
       ]
     },
@@ -274,12 +274,12 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Industrins orderingång, 2021=100, efter marknad och näringsgren SNI2007. Månad 2000M01 - 2026M09",
+          "text": "Industrins orderingång, 2021=100, efter marknad och näringsgren SNI2007. Månad 2000M01 - 2026M10",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/IndOrd2010M",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/IndOrd2010M"
         },
         {
-          "text": "Industrins omsättning, 2021=100, efter marknad och näringsgren SNI2007. Månad 2000M01 - 2026M09",
+          "text": "Industrins omsättning, 2021=100, efter marknad och näringsgren SNI2007. Månad 2000M01 - 2026M10",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/IndLev2010M",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/IndLev2010M"
         }
@@ -294,12 +294,12 @@
           "Datum"
         ],
         [
-          "Industrins orderingång, 2021=100, efter marknad och näringsgren SNI2007. Månad 2000M01 - 2026M09",
-          "2026-11-10"
+          "Industrins orderingång, 2021=100, efter marknad och näringsgren SNI2007. Månad 2000M01 - 2026M10",
+          "2026-12-10"
         ],
         [
-          "Industrins omsättning, 2021=100, efter marknad och näringsgren SNI2007. Månad 2000M01 - 2026M09",
-          "2026-11-10"
+          "Industrins omsättning, 2021=100, efter marknad och näringsgren SNI2007. Månad 2000M01 - 2026M10",
+          "2026-12-10"
         ]
       ]
     },

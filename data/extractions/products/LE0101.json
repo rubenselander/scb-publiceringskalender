@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/LE0101",
     "response_url": "https://www.scb.se/LE0101",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/levnadsforhallanden/undersokningarna-av-levnadsforhallanden-ulf-silc/",
-    "fetched_at": "2026-12-07T03:32:23.374138Z",
+    "fetched_at": "2026-12-14T03:37:08.069283Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "2a8b6a5db3e811604e81fcbcb23c4bc07b65ee70079153649e3af720386a76df",
+    "content_sha256": "1ea082e0b620d7189e03a263ec7a4d2a13153a5538e88d34174f4205affbc0f8",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/le0101",
   "summary": "Statistiken beskriver levnadsförhållanden för Sveriges befolkning 16 år och äldre inom ett antal områden: hälsa, ekonomi, boende, sysselsättning, välbefinnande och tillit, fritid, sociala relationer, medborgerliga aktiviteter, trygghet och arbetsmiljö. Statistiken används bland annat till jämförelser mellan grupper, jämförelser över tid och vid internationella jämförelser.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-12-09",
-  "next_publication_date": "2026-12-09",
+  "next_publication_text": "Nästa publicering: 2027-02-05",
+  "next_publication_date": "2027-02-05",
   "responsible_agency": null,
   "notices": [],
   "tags": [],
@@ -36,12 +36,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-12-09",
+        "Nästa publicering: 2027-02-05",
         "Statistiken beskriver levnadsförhållanden för Sveriges befolkning 16 år och äldre inom ett antal områden: hälsa, ekonomi, boende, sysselsättning, välbefinnande och tillit, fritid, sociala relationer, medborgerliga aktiviteter, trygghet och arbetsmiljö. Statistiken används bland annat till jämförelser mellan grupper, jämförelser över tid och vid internationella jämförelser."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-12-09",
+          "text": "Nästa publicering: 2027-02-05",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=LE0101&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=LE0101&period=Forward1Year"
         }
@@ -270,14 +270,14 @@
         }
       ],
       "paragraphs": [
-        "2026-02-06",
-        "68 procent av befolkningen 16 år och äldre känner sig för det mesta eller alltid glada. Kvinnor och män är glada i lika stor utsträckning medan personer 65 år och äldre har högre andel som för det mesta eller alltid är glada än yngre."
+        "2026-12-09",
+        "Det finns skillnader i levnadsförhållanden mellan personer med funktionsnedsättning och övriga i befolkningen. Det är till exempel vanligare i gruppen personer med funktionsnedsättning än i övriga befolkningen att ha svårt eller mycket svårt att få ekonomin att gå ihop eller att ha svåra besvär av ängslan, oro eller ångest."
       ],
       "links": [
         {
-          "text": "En majoritet av befolkningen ofta glada",
-          "href": "/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/levnadsforhallanden/undersokningarna-av-levnadsforhallanden-ulf-silc/pong/statistiknyhet/undersokningarna-av-levnadsforhallanden-ulf-2025/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/levnadsforhallanden/undersokningarna-av-levnadsforhallanden-ulf-silc/pong/statistiknyhet/undersokningarna-av-levnadsforhallanden-ulf-2025/"
+          "text": "Skillnader i levnadsförhållanden mellan personer med funktionsnedsättning och övriga i befolkningen",
+          "href": "/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/levnadsforhallanden/undersokningarna-av-levnadsforhallanden-ulf-silc/pong/statistiknyhet/levnadsforhallanden-bland-personer-med-funktionsnedsattning---ett-urval-av-resultat/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/levnadsforhallanden/undersokningarna-av-levnadsforhallanden-ulf-silc/pong/statistiknyhet/levnadsforhallanden-bland-personer-med-funktionsnedsattning---ett-urval-av-resultat/"
         },
         {
           "text": "Alla statistiknyheter för denna statistik",
@@ -467,129 +467,6 @@
           "Vanligare att tjänstemän än arbetare är medlem i facklig organisation",
           "Diagram",
           "2026-02-06"
-        ]
-      ]
-    },
-    {
-      "heading_path": [
-        {
-          "text": "Undersökningarna av levnadsförhållanden (ULF)",
-          "level": 1,
-          "anchor": "h1"
-        },
-        {
-          "text": "Tabeller och diagram",
-          "level": 2,
-          "anchor": "_Tabellerochdiagram"
-        }
-      ],
-      "paragraphs": [],
-      "links": [
-        {
-          "text": "Statistik om personer med funktionsnedsättning",
-          "href": "javascript:void(0)",
-          "url": "javascript:void(0)"
-        }
-      ],
-      "table_headers": [],
-      "table_rows": []
-    },
-    {
-      "heading_path": [
-        {
-          "text": "Undersökningarna av levnadsförhållanden (ULF)",
-          "level": 1,
-          "anchor": "h1"
-        },
-        {
-          "text": "Tabeller och diagram",
-          "level": 2,
-          "anchor": "_Tabellerochdiagram"
-        }
-      ],
-      "paragraphs": [],
-      "links": [
-        {
-          "text": "Tabeller 2024",
-          "href": "/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/levnadsforhallanden/undersokningarna-av-levnadsforhallanden-ulf-silc/pong/tabell-och-diagram/statistik-om-personer-med-funktionsnedsattning/tabeller-2024/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/levnadsforhallanden/undersokningarna-av-levnadsforhallanden-ulf-silc/pong/tabell-och-diagram/statistik-om-personer-med-funktionsnedsattning/tabeller-2024/"
-        },
-        {
-          "text": "Tabeller 2022",
-          "href": "/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/levnadsforhallanden/undersokningarna-av-levnadsforhallanden-ulf-silc/pong/tabell-och-diagram/statistik-om-personer-med-funktionsnedsattning/tabeller-2022/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/levnadsforhallanden/undersokningarna-av-levnadsforhallanden-ulf-silc/pong/tabell-och-diagram/statistik-om-personer-med-funktionsnedsattning/tabeller-2022/"
-        },
-        {
-          "text": "Tabeller 2021",
-          "href": "/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/levnadsforhallanden/undersokningarna-av-levnadsforhallanden-ulf-silc/pong/tabell-och-diagram/statistik-om-personer-med-funktionsnedsattning/tabeller-2021/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/levnadsforhallanden/undersokningarna-av-levnadsforhallanden-ulf-silc/pong/tabell-och-diagram/statistik-om-personer-med-funktionsnedsattning/tabeller-2021/"
-        },
-        {
-          "text": "Tabeller 2018–2019",
-          "href": "/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/levnadsforhallanden/undersokningarna-av-levnadsforhallanden-ulf-silc/pong/tabell-och-diagram/statistik-om-personer-med-funktionsnedsattning/tabeller-20182019/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/levnadsforhallanden/undersokningarna-av-levnadsforhallanden-ulf-silc/pong/tabell-och-diagram/statistik-om-personer-med-funktionsnedsattning/tabeller-20182019/"
-        },
-        {
-          "text": "Tabeller 2016–2017",
-          "href": "/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/levnadsforhallanden/undersokningarna-av-levnadsforhallanden-ulf-silc/pong/tabell-och-diagram/statistik-om-personer-med-funktionsnedsattning/tabeller-2016-2017/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/levnadsforhallanden/undersokningarna-av-levnadsforhallanden-ulf-silc/pong/tabell-och-diagram/statistik-om-personer-med-funktionsnedsattning/tabeller-2016-2017/"
-        },
-        {
-          "text": "Tabeller 2014–2015",
-          "href": "/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/levnadsforhallanden/undersokningarna-av-levnadsforhallanden-ulf-silc/pong/tabell-och-diagram/statistik-om-personer-med-funktionsnedsattning/tabeller-20142015/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/levnadsforhallanden/undersokningarna-av-levnadsforhallanden-ulf-silc/pong/tabell-och-diagram/statistik-om-personer-med-funktionsnedsattning/tabeller-20142015/"
-        },
-        {
-          "text": "Tabeller 2008–2011",
-          "href": "/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/levnadsforhallanden/undersokningarna-av-levnadsforhallanden-ulf-silc/pong/tabell-och-diagram/statistik-om-personer-med-funktionsnedsattning/tabeller-20082011/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/levnadsforhallanden/undersokningarna-av-levnadsforhallanden-ulf-silc/pong/tabell-och-diagram/statistik-om-personer-med-funktionsnedsattning/tabeller-20082011/"
-        }
-      ],
-      "table_headers": [
-        "Namn",
-        "Typ",
-        "Datum"
-      ],
-      "table_rows": [
-        [
-          "Namn",
-          "Typ",
-          "Datum"
-        ],
-        [
-          "Tabeller 2024",
-          "Tabell",
-          "2025-12-08"
-        ],
-        [
-          "Tabeller 2022",
-          "Tabell",
-          "2025-12-08"
-        ],
-        [
-          "Tabeller 2021",
-          "Tabell",
-          "2025-12-08"
-        ],
-        [
-          "Tabeller 2018–2019",
-          "Tabell",
-          "2020-10-07"
-        ],
-        [
-          "Tabeller 2016–2017",
-          "Excel-fil",
-          "2018-11-28"
-        ],
-        [
-          "Tabeller 2014–2015",
-          "Excel-fil",
-          "2018-11-28"
-        ],
-        [
-          "Tabeller 2008–2011",
-          "Excel-fil",
-          ""
         ]
       ]
     },
@@ -1693,6 +1570,264 @@
       "paragraphs": [],
       "links": [
         {
+          "text": "Statistik om personer med funktionsnedsättning",
+          "href": "Javascript:void(0)",
+          "url": "Javascript:void(0)"
+        }
+      ],
+      "table_headers": [],
+      "table_rows": []
+    },
+    {
+      "heading_path": [
+        {
+          "text": "Undersökningarna av levnadsförhållanden (ULF)",
+          "level": 1,
+          "anchor": "h1"
+        },
+        {
+          "text": "Tabeller i Statistikdatabasen",
+          "level": 2,
+          "anchor": "_TabelleriStatistikdatabasen"
+        }
+      ],
+      "paragraphs": [],
+      "links": [
+        {
+          "text": "Arbetsmiljö (förvärvsarbetande 16–74 år) efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKAM02N",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKAM02N"
+        },
+        {
+          "text": "Arbetsmiljö (anställda 16–74 år) efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKAM01",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKAM01"
+        },
+        {
+          "text": "Boende efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKB01",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKB01"
+        },
+        {
+          "text": "Ekonomiska svårigheter efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKE01",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKE01"
+        },
+        {
+          "text": "Fritid: Fritidsaktiviteter och semesterresande efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKF01",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKF01"
+        },
+        {
+          "text": "Fritid: Tillgång till dator och internet efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKF08",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKF08"
+        },
+        {
+          "text": "Hälsa: Hälsotillstånd, fysiska och psykiska besvär efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKH03N",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKH03N"
+        },
+        {
+          "text": "Hälsa: Värk efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKH04",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKH04"
+        },
+        {
+          "text": "Hälsa: Sömnbesvär efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKH07",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKH07"
+        },
+        {
+          "text": "Hälsa: Rökning och snusning efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKH06",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKH06"
+        },
+        {
+          "text": "Hälsa: Body Mass Index (BMI) efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKH01N",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKH01N"
+        },
+        {
+          "text": "Hälsa: Ej fått vård trots behov efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKH05",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKH05"
+        },
+        {
+          "text": "Medborgerliga aktiviteter: Politik efter indikator, funktionsnedsättning, kön, ålder och bakgrund.  År 2022 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKM01",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKM01"
+        },
+        {
+          "text": "Medborgerliga aktiviteter: Facklig organisation (anställda 16–74 år) efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKM02",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKM02"
+        },
+        {
+          "text": "Medborgerliga aktiviteter: Föreningar efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2023",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKM03",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKM03"
+        },
+        {
+          "text": "Medborgerliga aktiviteter: Pensionärsförening (personer 65+ år) efter indikator, funktionsnedsättning, kön och bakgrund.  År 2023",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKM04",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKM04"
+        },
+        {
+          "text": "Sociala relationer efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKSR02",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKSR02"
+        },
+        {
+          "text": "Sysselsättning: Huvudsaklig sysselsättning (personer 16–74 år) efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKS01",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKS01"
+        },
+        {
+          "text": "Sysselsättning (förvärvsarbetande 16–74 år) efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKS10",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKS10"
+        },
+        {
+          "text": "Sysselsättning (anställda 16–74 år) efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKS11",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKS11"
+        },
+        {
+          "text": "Trygghet efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKT01",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKT01"
+        },
+        {
+          "text": "Trygghet (förvärvsarbetande 16–74 år) efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2024",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKT02",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKT02"
+        },
+        {
+          "text": "Välbefinnande och tillit efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKV2",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LE0101FUNKV2"
+        }
+      ],
+      "table_headers": [
+        "Namn",
+        "Datum"
+      ],
+      "table_rows": [
+        [
+          "Namn",
+          "Datum"
+        ],
+        [
+          "Arbetsmiljö (förvärvsarbetande 16–74 år) efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "2026-12-09"
+        ],
+        [
+          "Arbetsmiljö (anställda 16–74 år) efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "2026-12-09"
+        ],
+        [
+          "Boende efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "2026-12-09"
+        ],
+        [
+          "Ekonomiska svårigheter efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "2026-12-09"
+        ],
+        [
+          "Fritid: Fritidsaktiviteter och semesterresande efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "2026-12-09"
+        ],
+        [
+          "Fritid: Tillgång till dator och internet efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "2026-12-09"
+        ],
+        [
+          "Hälsa: Hälsotillstånd, fysiska och psykiska besvär efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "2026-12-09"
+        ],
+        [
+          "Hälsa: Värk efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "2026-12-09"
+        ],
+        [
+          "Hälsa: Sömnbesvär efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "2026-12-09"
+        ],
+        [
+          "Hälsa: Rökning och snusning efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "2026-12-09"
+        ],
+        [
+          "Hälsa: Body Mass Index (BMI) efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "2026-12-09"
+        ],
+        [
+          "Hälsa: Ej fått vård trots behov efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "2026-12-09"
+        ],
+        [
+          "Medborgerliga aktiviteter: Politik efter indikator, funktionsnedsättning, kön, ålder och bakgrund.  År 2022 - 2025",
+          "2026-12-09"
+        ],
+        [
+          "Medborgerliga aktiviteter: Facklig organisation (anställda 16–74 år) efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "2026-12-09"
+        ],
+        [
+          "Medborgerliga aktiviteter: Föreningar efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2023",
+          "2026-12-09"
+        ],
+        [
+          "Medborgerliga aktiviteter: Pensionärsförening (personer 65+ år) efter indikator, funktionsnedsättning, kön och bakgrund.  År 2023",
+          "2026-12-09"
+        ],
+        [
+          "Sociala relationer efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "2026-12-09"
+        ],
+        [
+          "Sysselsättning: Huvudsaklig sysselsättning (personer 16–74 år) efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "2026-12-09"
+        ],
+        [
+          "Sysselsättning (förvärvsarbetande 16–74 år) efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "2026-12-09"
+        ],
+        [
+          "Sysselsättning (anställda 16–74 år) efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "2026-12-09"
+        ],
+        [
+          "Trygghet efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "2026-12-09"
+        ],
+        [
+          "Trygghet (förvärvsarbetande 16–74 år) efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2024",
+          "2026-12-09"
+        ],
+        [
+          "Välbefinnande och tillit efter indikator, funktionsnedsättning, kön, ålder och bakgrund. År 2022 - 2025",
+          "2026-12-09"
+        ]
+      ]
+    },
+    {
+      "heading_path": [
+        {
+          "text": "Undersökningarna av levnadsförhållanden (ULF)",
+          "level": 1,
+          "anchor": "h1"
+        },
+        {
+          "text": "Tabeller i Statistikdatabasen",
+          "level": 2,
+          "anchor": "_TabelleriStatistikdatabasen"
+        }
+      ],
+      "paragraphs": [],
+      "links": [
+        {
           "text": "Nyckeltal",
           "href": "Javascript:void(0)",
           "url": "Javascript:void(0)"
@@ -1752,6 +1887,11 @@
       ],
       "paragraphs": [],
       "links": [
+        {
+          "text": "Levnadsförhållanden bland personer med funktionsnedsättning - ett urval av resultat",
+          "href": "/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/levnadsforhallanden/undersokningarna-av-levnadsforhallanden-ulf-silc/pong/publikationer/levnadsforhallanden-bland-personer-med-funktionsnedsattning---ett-urval-av-resultat/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/levnadsforhallanden/undersokningarna-av-levnadsforhallanden-ulf-silc/pong/publikationer/levnadsforhallanden-bland-personer-med-funktionsnedsattning---ett-urval-av-resultat/"
+        },
         {
           "text": "Mått på ekonomiska svårigheter och utsatthet inom ULF",
           "href": "/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/levnadsforhallanden/undersokningarna-av-levnadsforhallanden-ulf-silc/pong/publikationer/matt-pa-ekonomiska-svarigheter-och-utsatthet-inom-ulf/",
@@ -1868,6 +2008,11 @@
           "Titel",
           "",
           "Datum"
+        ],
+        [
+          "Levnadsförhållanden bland personer med funktionsnedsättning - ett urval av resultat",
+          "",
+          "2026-12-09"
         ],
         [
           "Mått på ekonomiska svårigheter och utsatthet inom ULF",
@@ -2468,6 +2613,7 @@
       "paragraphs": [
         "ULF-formulär",
         "ULF-indikatorer och redovisningsgrupper i Statistikdatabasen (pdf)",
+        "Redovisningsgrupper i ULF om funktionsnedsättning i Statistikdatabasen (pdf)",
         "ULF-baserade värdefulla datamängder (pdf)",
         "Tolkning av felmarginaler (pdf)",
         "Antal svarande ULF 1980-2025 (xlsx)",

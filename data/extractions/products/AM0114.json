@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/AM0114",
     "response_url": "https://www.scb.se/AM0114",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/arbetsmarknad/loner-och-arbetskostnader/labour-cost-index-lci/",
-    "fetched_at": "2026-12-07T03:30:12.706011Z",
+    "fetched_at": "2026-12-14T03:35:22.767243Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "8a5fb9cdf99e34cd76c472489d5794183d5b8464108279eff15a52b90b92feec",
+    "content_sha256": "cb5d2b171b8b65694b9d7b8249efda516f313ca8e742416891d335913668c214",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/am0114",
   "summary": "LCI visar kvartalsvis utvecklingen av den totala arbetskraftskostnaden per timme uppdelat på arbetare och tjänstemän, det vill säga lön inklusive rörliga lönetillägg, förmåner, sjuklön och arbetsgivaravgifter. I LCI ingår enbart privat sektor. LCI publiceras även på Eurostats webbplats där både privat och offentlig sektor ingår utan uppdelning mellan arbetare och tjänstemän, där ingår även bonus. Se länk under fördjupad information.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-12-09",
-  "next_publication_date": "2026-12-09",
+  "next_publication_text": "Nästa publicering: 2027-03-10",
+  "next_publication_date": "2027-03-10",
   "responsible_agency": {
     "label": "Medlingsinstitutet",
     "link": {
@@ -43,12 +43,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-12-09",
+        "Nästa publicering: 2027-03-10",
         "LCI visar kvartalsvis utvecklingen av den totala arbetskraftskostnaden per timme uppdelat på arbetare och tjänstemän, det vill säga lön inklusive rörliga lönetillägg, förmåner, sjuklön och arbetsgivaravgifter. I LCI ingår enbart privat sektor. LCI publiceras även på Eurostats webbplats där både privat och offentlig sektor ingår utan uppdelning mellan arbetare och tjänstemän, där ingår även bonus. Se länk under fördjupad information."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-12-09",
+          "text": "Nästa publicering: 2027-03-10",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=AM0114&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=AM0114&period=Forward1Year"
         }
@@ -117,12 +117,12 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Labour cost index för arbetare, privat sektor efter näringsgren SNI 2007. Kvartal 2008K1 - 2026K2",
+          "text": "Labour cost index för arbetare, privat sektor efter näringsgren SNI 2007. Kvartal 2008K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LCIArb",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LCIArb"
         },
         {
-          "text": "Labour cost index för tjänstemän, privat sektor efter näringsgren SNI 2007. Kvartal 2008K1 - 2026K2",
+          "text": "Labour cost index för tjänstemän, privat sektor efter näringsgren SNI 2007. Kvartal 2008K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LCItjm",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LCItjm"
         }
@@ -137,12 +137,12 @@
           "Datum"
         ],
         [
-          "Labour cost index för arbetare, privat sektor efter näringsgren SNI 2007. Kvartal 2008K1 - 2026K2",
-          "2026-09-09"
+          "Labour cost index för arbetare, privat sektor efter näringsgren SNI 2007. Kvartal 2008K1 - 2026K3",
+          "2026-12-09"
         ],
         [
-          "Labour cost index för tjänstemän, privat sektor efter näringsgren SNI 2007. Kvartal 2008K1 - 2026K2",
-          "2026-09-09"
+          "Labour cost index för tjänstemän, privat sektor efter näringsgren SNI 2007. Kvartal 2008K1 - 2026K3",
+          "2026-12-09"
         ]
       ]
     },
@@ -186,12 +186,12 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Lönekostnadsindex för arbetare, privat sektor efter näringsgren SNI 2007. Kvartal 2008K1 - 2026K2",
+          "text": "Lönekostnadsindex för arbetare, privat sektor efter näringsgren SNI 2007. Kvartal 2008K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/WAGArb",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/WAGArb"
         },
         {
-          "text": "Lönekostnadsindex för tjänstemän, privat sektor efter näringsgren SNI 2007. Kvartal 2008K1 - 2026K2",
+          "text": "Lönekostnadsindex för tjänstemän, privat sektor efter näringsgren SNI 2007. Kvartal 2008K1 - 2026K3",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/WAGtjm",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/WAGtjm"
         }
@@ -206,12 +206,12 @@
           "Datum"
         ],
         [
-          "Lönekostnadsindex för arbetare, privat sektor efter näringsgren SNI 2007. Kvartal 2008K1 - 2026K2",
-          "2026-09-09"
+          "Lönekostnadsindex för arbetare, privat sektor efter näringsgren SNI 2007. Kvartal 2008K1 - 2026K3",
+          "2026-12-09"
         ],
         [
-          "Lönekostnadsindex för tjänstemän, privat sektor efter näringsgren SNI 2007. Kvartal 2008K1 - 2026K2",
-          "2026-09-09"
+          "Lönekostnadsindex för tjänstemän, privat sektor efter näringsgren SNI 2007. Kvartal 2008K1 - 2026K3",
+          "2026-12-09"
         ]
       ]
     },

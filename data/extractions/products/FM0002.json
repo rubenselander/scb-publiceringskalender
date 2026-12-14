@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/FM0002",
     "response_url": "https://www.scb.se/FM0002",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/finansmarknad/krediter-till-foretag/kreditdatabas-krita/",
-    "fetched_at": "2026-12-07T03:30:56.204675Z",
+    "fetched_at": "2026-12-14T03:36:01.785322Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "a39e94a86059006cd7379934fdc7b2c45c140a216f45d1049f0da2aba071f3c5",
+    "content_sha256": "eeb261d4ad62f138f3b3dad29ea131838730770be95dc29c9af5dacdc65c3fbc",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/fm0002",
   "summary": "Statistiken innehåller uppgifter om krediter till svenska icke-finansiella företag från monetära finansinstitut (MFI) verksamma i Sverige. Uppgifterna omfattar utestående lånebelopp, räntesats, antal företag som är låntagare samt årlig tillväxttakt för utestående lånebelopp.",
   "official_statistics_marker": null,
-  "next_publication_text": "Nästa publicering: 2026-12-11",
-  "next_publication_date": "2026-12-11",
+  "next_publication_text": "Nästa publicering: 2027-01-18",
+  "next_publication_date": "2027-01-18",
   "responsible_agency": {
     "label": "Sveriges riksbank",
     "link": {
@@ -43,12 +43,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-12-11",
+        "Nästa publicering: 2027-01-18",
         "Statistiken innehåller uppgifter om krediter till svenska icke-finansiella företag från monetära finansinstitut (MFI) verksamma i Sverige. Uppgifterna omfattar utestående lånebelopp, räntesats, antal företag som är låntagare samt årlig tillväxttakt för utestående lånebelopp."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-12-11",
+          "text": "Nästa publicering: 2027-01-18",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=FM0002&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=FM0002&period=Forward1Year"
         }
@@ -91,14 +91,14 @@
         }
       ],
       "paragraphs": [
-        "2026-11-11",
-        "Utlåningsräntan var högre i sju av elva branscher i september jämfört med augusti. I tre av branscherna var räntan oförändrad och i en bransch var räntan lägre. Ett liknande mönster ses för utlåningsräntan per företagsstorlek där tre företagsstorlekar har högre ränta i september jämfört med augusti medans räntan var lägre i en företagsstorlek ."
+        "2026-12-11",
+        "Tillväxttakten för utlåning till företag visade på breda uppgångar i oktober jämfört med september. Ökningen syntes framförallt för stora företag som har den högsta tillväxttakten av alla företagsstorlekar på 5,5 procent.  Sett till tillväxttakt per bransch hade tio av elva branscher en positiv tillväxttakt där Handel var den enda med negativ tillväxttakt på -3,5 procent vilket dock är en ökning jämfört med september då den låg på -5,8 procent."
       ],
       "links": [
         {
-          "text": "Högre utlåningsränta i de flesta branscher",
-          "href": "/hitta-statistik/statistik-efter-amne/finansmarknad/krediter-till-foretag/kreditdatabas-krita/pong/statistiknyhet/kreditdatabas-krita-september-2026/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/finansmarknad/krediter-till-foretag/kreditdatabas-krita/pong/statistiknyhet/kreditdatabas-krita-september-2026/"
+          "text": "Bred uppgång i tillväxttakt för utlåning till företag",
+          "href": "/hitta-statistik/statistik-efter-amne/finansmarknad/krediter-till-foretag/kreditdatabas-krita/pong/statistiknyhet/kreditdatabas-krita-oktober-2026/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/finansmarknad/krediter-till-foretag/kreditdatabas-krita/pong/statistiknyhet/kreditdatabas-krita-oktober-2026/"
         },
         {
           "text": "Alla statistiknyheter för denna statistik",
@@ -152,12 +152,12 @@
         }
       ],
       "paragraphs": [
-        "Monetära finansinstitutens (MFI), utlåning till icke-finansiella företag efter bransch och storleksklass. Månad 2019M07 - 2026M09",
-        "2026-11-11"
+        "Monetära finansinstitutens (MFI), utlåning till icke-finansiella företag efter bransch och storleksklass. Månad 2019M07 - 2026M10",
+        "2026-12-11"
       ],
       "links": [
         {
-          "text": "Monetära finansinstitutens (MFI), utlåning till icke-finansiella företag efter bransch och storleksklass. Månad 2019M07 - 2026M09",
+          "text": "Monetära finansinstitutens (MFI), utlåning till icke-finansiella företag efter bransch och storleksklass. Månad 2019M07 - 2026M10",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KRITApubl1",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/KRITApubl1"
         }

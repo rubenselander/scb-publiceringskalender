@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/UF0212",
     "response_url": "https://www.scb.se/UF0212",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/hogskolevasende/hogskolenyborjare-och-doktorandnyborjare-efter-foraldrarnas-utbildningsniva/",
-    "fetched_at": "2026-12-07T03:34:52.100398Z",
+    "fetched_at": "2026-12-14T03:39:28.144216Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "51ce3b1477eb900af5939a3d999d27ad66b4788548600b97f65fd242becb2fba",
+    "content_sha256": "aac3f0d789db406331c6132222d08c38ccbc5131cb31d33a466d54ccb212b76d",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/uf0212",
   "summary": "Statistiken visar olika grupper av nybörjare i högskolan och övergångsfrekvensen till utbildning på forskarnivå, samt beskriver för vissa årskullar påbörjad svensk högskoleutbildning vid viss ålder efter föräldrarnas utbildningsnivå.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-12-10",
-  "next_publication_date": "2026-12-10",
+  "next_publication_text": "Nästa publicering: 2027-04-07",
+  "next_publication_date": "2027-04-07",
   "responsible_agency": {
     "label": "Universitetskanslersämbetet",
     "link": {
@@ -43,12 +43,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-12-10",
+        "Nästa publicering: 2027-04-07",
         "Statistiken visar olika grupper av nybörjare i högskolan och övergångsfrekvensen till utbildning på forskarnivå, samt beskriver för vissa årskullar påbörjad svensk högskoleutbildning vid viss ålder efter föräldrarnas utbildningsnivå."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-12-10",
+          "text": "Nästa publicering: 2027-04-07",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=UF0212&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=UF0212&period=Forward1Year"
         }
@@ -192,6 +192,11 @@
       "paragraphs": [],
       "links": [
         {
+          "text": "Universitet och högskolor Högskolenybörjare 2025/26 och doktorandnybörjare 2024/25 efter föräldrarnas utbildningsnivå",
+          "href": "/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/hogskolevasende/hogskolenyborjare-och-doktorandnyborjare-efter-foraldrarnas-utbildningsniva/pong/publikationer/universitet-och-hogskolor-hogskolenyborjare-202526-och-doktorandnyborjare-202425-efter-foraldrarnas-utbildningsniva/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/hogskolevasende/hogskolenyborjare-och-doktorandnyborjare-efter-foraldrarnas-utbildningsniva/pong/publikationer/universitet-och-hogskolor-hogskolenyborjare-202526-och-doktorandnyborjare-202425-efter-foraldrarnas-utbildningsniva/"
+        },
+        {
           "text": "Universitet och högskolor Högskolenybörjare 2023/24 och doktorandnybörjare 2022/23 efter föräldrarnas utbildningsnivå",
           "href": "/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/hogskolevasende/hogskolenyborjare-och-doktorandnyborjare-efter-foraldrarnas-utbildningsniva/pong/publikationer/universitet-och-hogskolor-hogskolenyborjare-202324-och-doktorandnyborjare-202223-efter-foraldrarnas-utbildningsniva/",
           "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/utbildning-samt-forskning-inom-hogskolan/hogskolevasende/hogskolenyborjare-och-doktorandnyborjare-efter-foraldrarnas-utbildningsniva/pong/publikationer/universitet-och-hogskolor-hogskolenyborjare-202324-och-doktorandnyborjare-202223-efter-foraldrarnas-utbildningsniva/"
@@ -232,6 +237,11 @@
           "Titel",
           "",
           "Datum"
+        ],
+        [
+          "Universitet och högskolor Högskolenybörjare 2025/26 och doktorandnybörjare 2024/25 efter föräldrarnas utbildningsnivå",
+          "",
+          "2026-12-10"
         ],
         [
           "Universitet och högskolor Högskolenybörjare 2023/24 och doktorandnybörjare 2022/23 efter föräldrarnas utbildningsnivå",

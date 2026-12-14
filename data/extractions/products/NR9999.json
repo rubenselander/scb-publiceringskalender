@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/NR9999",
     "response_url": "https://www.scb.se/NR9999",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/ovrigt/nationalrakenskaper-ovrigt/",
-    "fetched_at": "2026-12-07T03:33:09.038205Z",
+    "fetched_at": "2026-12-14T03:37:54.587381Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "7423a275aefe7b258f1531576ed12af12486ef6cfae9c770576ad892862d01d1",
+    "content_sha256": "c451dd181b3a2383927f2511caa35136106730731ed24bac4d611301e8c73153",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/nr9999",
   "summary": "Här publiceras statistik som har anknytning till nationalräkenskaperna, såsom den månadsvisa BNP-indikatorn, nationalförmögenheten, hushållsfördelningsräkenskaper och multifaktorproduktiviteten.",
   "official_statistics_marker": null,
-  "next_publication_text": "Nästa publicering: 2026-12-10",
-  "next_publication_date": "2026-12-10",
+  "next_publication_text": "Nästa publicering: 2026-12-17",
+  "next_publication_date": "2026-12-17",
   "responsible_agency": null,
   "notices": [
     "För närvarande är ingen uppdatering av statistiken över multifaktorproduktivitet planerad."
@@ -38,12 +38,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-12-10",
+        "Nästa publicering: 2026-12-17",
         "Här publiceras statistik som har anknytning till nationalräkenskaperna, såsom den månadsvisa BNP-indikatorn, nationalförmögenheten, hushållsfördelningsräkenskaper och multifaktorproduktiviteten."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-12-10",
+          "text": "Nästa publicering: 2026-12-17",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=NR9999&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=NR9999&period=Forward1Year"
         }
@@ -85,14 +85,14 @@
         }
       ],
       "paragraphs": [
-        "2026-10-29",
-        "Sveriges BNP minskade med 0,7 procent i september, säsongrensat och jämfört med föregående månad enligt BNP-indikatorns preliminära sammanställning. För det tredje kvartalet som helhet var BNP 0,4 procent högre än i föregående kvartal. Kalenderkorrigerad BNP för september var 2,1 procent högre än i motsvarande månad föregående år medan BNP för kvartalet som helhet var 2,8 procent högre än i tredje kvartalet 2025."
+        "2026-12-10",
+        "Sveriges BNP minskade med 0,4 procent i oktober, säsongrensat och jämfört med föregående månad enligt BNP-indikatorns preliminära sammanställning. Kalenderkorrigerad BNP var 1,2 procent högre än i motsvarande månad föregående år."
       ],
       "links": [
         {
-          "text": "Lägre BNP i september",
-          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/ovrigt/nationalrakenskaper-ovrigt/pong/statistiknyhet/nationalrakenskaper-ovrigt-bnp-indikator-manad-september-2026/",
-          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/ovrigt/nationalrakenskaper-ovrigt/pong/statistiknyhet/nationalrakenskaper-ovrigt-bnp-indikator-manad-september-2026/"
+          "text": "Lägre BNP i oktober",
+          "href": "/hitta-statistik/statistik-efter-amne/nationalrakenskaper/ovrigt/nationalrakenskaper-ovrigt/pong/statistiknyhet/nationalrakenskaper-ovrigt-bnp-indikator-manad-oktober-2026/",
+          "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/nationalrakenskaper/ovrigt/nationalrakenskaper-ovrigt/pong/statistiknyhet/nationalrakenskaper-ovrigt-bnp-indikator-manad-oktober-2026/"
         },
         {
           "text": "Alla statistiknyheter för denna statistik",
@@ -191,7 +191,7 @@
         [
           "BNP-indikator månad, tidsserier och revideringshistorik",
           "Excel-fil",
-          "2026-10-29"
+          "2026-12-10"
         ]
       ]
     },
@@ -361,7 +361,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Nationalräkenskaper, BNP-indikator (ENS2010). 2011=100 Månad 2000M01 - 2026M09",
+          "text": "Nationalräkenskaper, BNP-indikator (ENS2010). 2011=100 Månad 2000M01 - 2026M10",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR9999ENS2010BNPIndN",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/NR9999ENS2010BNPIndN"
         }
@@ -376,8 +376,8 @@
           "Datum"
         ],
         [
-          "Nationalräkenskaper, BNP-indikator (ENS2010). 2011=100 Månad 2000M01 - 2026M09",
-          "2026-10-29"
+          "Nationalräkenskaper, BNP-indikator (ENS2010). 2011=100 Månad 2000M01 - 2026M10",
+          "2026-12-10"
         ]
       ]
     },

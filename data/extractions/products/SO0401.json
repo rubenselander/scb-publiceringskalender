@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/SO0401",
     "response_url": "https://www.scb.se/SO0401",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/socialtjanst/insatser-till-aldre-och-personer-med-funktionsnedsattning/personer-med-funktionsnedsattning--insatser-enligt-lss/",
-    "fetched_at": "2026-12-07T03:34:14.090877Z",
+    "fetched_at": "2026-12-14T03:38:56.211992Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "473f158326412df9aa016626280d270bc2b109c43e2690ec4d44b945de52b977",
+    "content_sha256": "8e47ab13eeb6bafde3cb49cf40ad1fc5d7a43358e718f60b71ca3b5dc48eeaac",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/so0401",
   "summary": "Statistiken visar personer med insatser enligt lagen om stöd och service till vissa funktionshindrade som ges av kommuner och regioner.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: Ingen planerad",
-  "next_publication_date": null,
+  "next_publication_text": "Nästa publicering: 2027-04-27",
+  "next_publication_date": "2027-04-27",
   "responsible_agency": {
     "label": "Socialstyrelsen (SoS)",
     "link": {
@@ -43,10 +43,16 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: Ingen planerad",
+        "Nästa publicering: 2027-04-27",
         "Statistiken visar personer med insatser enligt lagen om stöd och service till vissa funktionshindrade som ges av kommuner och regioner."
       ],
-      "links": [],
+      "links": [
+        {
+          "text": "Nästa publicering: 2027-04-27",
+          "href": "/hitta-statistik/publiceringskalendern/?prodKod=SO0401&period=Forward1Year",
+          "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=SO0401&period=Forward1Year"
+        }
+      ],
       "table_headers": [],
       "table_rows": []
     },

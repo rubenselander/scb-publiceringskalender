@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/NV0116",
     "response_url": "https://www.scb.se/NV0116",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/forskning-och-det-digitala-samhallet/det-digitala-samhallet/it-anvandning-i-foretag/",
-    "fetched_at": "2026-12-07T03:33:12.892644Z",
+    "fetched_at": "2026-12-14T03:37:58.938813Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "4a0f1d051a77b1caa49603722e8d5df6c620317fa3f97bc8327c23550cc51773",
+    "content_sha256": "189932c35c5c61081a2d14ab88161e25601f29b9ef579b0114a100ce05fe7d14",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -2495,14 +2495,14 @@
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ASISInkopSNI"
         },
         {
-          "text": "Företaget utför dataanalys efter typ av utförare och region, storleksklass eller näringsgren. Andel företag med 10 eller fler anställda. År 2023 - 2025",
-          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ElektroAffarTab04",
-          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ElektroAffarTab04"
-        },
-        {
           "text": "Använder automatiserat informationsutbyte inom företaget vid inköp efter typ av information och näringsgren SNI 2007. Andel företag. År 2009 - 2012",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ASISInkopSNI07",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ASISInkopSNI07"
+        },
+        {
+          "text": "Företaget utför dataanalys efter typ av utförare och region, storleksklass eller näringsgren. Andel företag med 10 eller fler anställda. År 2023 - 2025",
+          "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ElektroAffarTab04",
+          "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ElektroAffarTab04"
         },
         {
           "text": "Använder automatiserat informationsutbyte inom företaget vid inköp efter typ av information och storleksklass (3 grupper). Andel företag. År 2008 - 2012",
@@ -3003,12 +3003,12 @@
           "2009-11-02"
         ],
         [
-          "Företaget utför dataanalys efter typ av utförare och region, storleksklass eller näringsgren. Andel företag med 10 eller fler anställda. År 2023 - 2025",
-          "2025-11-06"
-        ],
-        [
           "Använder automatiserat informationsutbyte inom företaget vid inköp efter typ av information och näringsgren SNI 2007. Andel företag. År 2009 - 2012",
           "2012-10-30"
+        ],
+        [
+          "Företaget utför dataanalys efter typ av utförare och region, storleksklass eller näringsgren. Andel företag med 10 eller fler anställda. År 2023 - 2025",
+          "2025-11-06"
         ],
         [
           "Använder automatiserat informationsutbyte inom företaget vid inköp efter typ av information och storleksklass (3 grupper). Andel företag. År 2008 - 2012",

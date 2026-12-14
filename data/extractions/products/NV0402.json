@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/NV0402",
     "response_url": "https://www.scb.se/NV0402",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/naringsverksamhet-och-utrikeshandel/foretagens-produktion-forsaljning-och-ekonomi--kortperiodisk-statistik/industriproduktionsindex-ipi/",
-    "fetched_at": "2026-12-07T03:33:16.638283Z",
+    "fetched_at": "2026-12-14T03:38:02.445336Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "d3e34844610cd86f4c66a127cd101ad4f9d99f7c9c6192cf620a8b5b0e2ea61d",
+    "content_sha256": "3eac58515384feb54ddc6ecbe2b5ab351279a95aff38a621e489ddd9bc0e7906",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/nv0402",
   "summary": "Statistiken mäter månadsvis utvecklingen av den svenska industriproduktionen. Undersökningen är samordnad med andra konjunkturbaserade undersökningar.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-12-10",
-  "next_publication_date": "2026-12-10",
+  "next_publication_text": "Nästa publicering: 2027-01-08",
+  "next_publication_date": "2027-01-08",
   "responsible_agency": null,
   "notices": [
     "Statistiknyheter publiceras ej längre för Industriproduktionsindex. Statistiken finns dock tillgänglig i Statistikdatabasen. För statistiknyheter gällande näringslivets produktion hänvisas till Produktionsvärdeindex.",
@@ -39,12 +39,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-12-10",
+        "Nästa publicering: 2027-01-08",
         "Statistiken mäter månadsvis utvecklingen av den svenska industriproduktionen. Undersökningen är samordnad med andra konjunkturbaserade undersökningar."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-12-10",
+          "text": "Nästa publicering: 2027-01-08",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=NV0402&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=NV0402&period=Forward1Year"
         }
@@ -114,7 +114,7 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Industriproduktionsindex (IPI), kedjeindex, 2021=100, efter näringsgren SNI2007. Månad 2000M01 - 2026M09",
+          "text": "Industriproduktionsindex (IPI), kedjeindex, 2021=100, efter näringsgren SNI2007. Månad 2000M01 - 2026M10",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/IPI2010KedjM",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/IPI2010KedjM"
         }
@@ -129,8 +129,8 @@
           "Datum"
         ],
         [
-          "Industriproduktionsindex (IPI), kedjeindex, 2021=100, efter näringsgren SNI2007. Månad 2000M01 - 2026M09",
-          "2026-11-10"
+          "Industriproduktionsindex (IPI), kedjeindex, 2021=100, efter näringsgren SNI2007. Månad 2000M01 - 2026M10",
+          "2026-12-10"
         ]
       ]
     },

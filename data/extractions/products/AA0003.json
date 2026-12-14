@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/AA0003",
     "response_url": "https://www.scb.se/AA0003",
     "canonical_url": "https://www.scb.se/hitta-statistik/temaomraden/integration/regeringsuppdraget-registerdata-for-integration/",
-    "fetched_at": "2026-12-07T03:30:04.212339Z",
+    "fetched_at": "2026-12-14T03:35:16.355709Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "7d49a532edd782a9f33ff6bf4e856845dd6e5a4680ca0e8ed9f882bbddcbc37d",
+    "content_sha256": "ad9d5b113ce5788cb1b8b9f216647d2c2ea6396e69b446f8b5750b3fc2e3a46b",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -19,7 +19,7 @@
   "product_code_source": "calendar",
   "title": "Registerdata för integration",
   "short_address": null,
-  "summary": "På uppdrag av regeringen har SCB tidigare presenterat registerstatistik om integration. Det har gjorts i regeringsuppdraget Registerdata för integration (RegInt) inom områden som arbetsmarknad, boende, demokrati, ekonomi, hälsa och utbildning.",
+  "summary": "På uppdrag av regeringen har SCB redovisat registerstatistik om integration för perioden 1997–2024. Det har gjorts i regeringsuppdraget Registerdata för integration inom områden som arbetsmarknad, boende, demokrati, ekonomi, hälsa och utbildning.",
   "official_statistics_marker": null,
   "next_publication_text": null,
   "next_publication_date": null,
@@ -35,15 +35,22 @@
           "anchor": null
         },
         {
-          "text": "Ingen fortsatt redovisning av Registerdata för integration (RegInt)",
+          "text": "Registerdata för integration uppdateras inte längre",
           "level": 2,
           "anchor": null
         }
       ],
       "paragraphs": [
-        "Statistikproduktionen inom Registerdata för integration (RegInt) har avslutats. Den sista statistiken publicerades under 2025 och avser referensåret 2024. Vi hänvisar till den officiella statistiken om integration, Integration - statistik och analys. Från och med 2025 publiceras även det socioekonomiska indexet och områdestyper inom denna statistik. Statistiken finns tillgänglig på sidan Integration - statistik och analys ."
+        "Uppdraget Registerdata för integration har avslutats. Den sista statistiken publicerades under 2025 och avser referensåret 2024.",
+        "Hitta Registerdata för integration i Statistikdatabasen",
+        "För aktuell statistik hänvisar vi till den officiella statistiken om integration, Integration - statistik och analys . Från och med 2025 publiceras även det socioekonomiska indexet och områdestyper inom denna statistik."
       ],
       "links": [
+        {
+          "text": "Hitta Registerdata för integration i Statistikdatabasen",
+          "href": "/hitta-statistik/temaomraden/integration/regeringsuppdraget-registerdata-for-integration/hitta-statistiken-om-integration-i-statistikdatabasen/",
+          "url": "https://www.scb.se/hitta-statistik/temaomraden/integration/regeringsuppdraget-registerdata-for-integration/hitta-statistiken-om-integration-i-statistikdatabasen/"
+        },
         {
           "text": "Integration - statistik och analys",
           "href": "/hitta-statistik/statistik-efter-amne/befolkning-och-levnadsforhallanden/integration/integration--analys/",

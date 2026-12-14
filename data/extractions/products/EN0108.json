@@ -4,10 +4,10 @@
     "requested_url": "https://www.scb.se/EN0108",
     "response_url": "https://www.scb.se/EN0108",
     "canonical_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/energi/tillforsel-och-anvandning-av-energi/manatlig-elstatistik-och-byten-av-elleverantor/",
-    "fetched_at": "2026-12-07T03:30:39.709858Z",
+    "fetched_at": "2026-12-14T03:35:46.783430Z",
     "http_status": 200,
     "content_type": "text/html; charset=utf-8",
-    "content_sha256": "268e95acb34e8d7c536c17facc26484fa0c6bda5c56f5c3f945200857e31e4b7",
+    "content_sha256": "0e90b780c533ccae9c0383057afa800d9499cbbf248110522a1d92c03877c329",
     "request_method": "GET",
     "request_parameters": {},
     "request_json_body": null,
@@ -21,8 +21,8 @@
   "short_address": "https://www.scb.se/en0108",
   "summary": "Statistiken visar bland annat elanvändningen efter användningsområde, eltillförsel efter produktionsslag och byten av elleverantör efter kundkategori.",
   "official_statistics_marker": "Sveriges officiella statistik",
-  "next_publication_text": "Nästa publicering: 2026-12-10",
-  "next_publication_date": "2026-12-10",
+  "next_publication_text": "Nästa publicering: 2027-01-14",
+  "next_publication_date": "2027-01-14",
   "responsible_agency": {
     "label": "Energimyndigheten",
     "link": {
@@ -43,12 +43,12 @@
         }
       ],
       "paragraphs": [
-        "Nästa publicering: 2026-12-10",
+        "Nästa publicering: 2027-01-14",
         "Statistiken visar bland annat elanvändningen efter användningsområde, eltillförsel efter produktionsslag och byten av elleverantör efter kundkategori."
       ],
       "links": [
         {
-          "text": "Nästa publicering: 2026-12-10",
+          "text": "Nästa publicering: 2027-01-14",
           "href": "/hitta-statistik/publiceringskalendern/?prodKod=EN0108&period=Forward1Year",
           "url": "https://www.scb.se/hitta-statistik/publiceringskalendern/?prodKod=EN0108&period=Forward1Year"
         }
@@ -162,57 +162,57 @@
         [
           "Elförsörjning månadsvis",
           "Tabell",
-          "2026-11-12"
+          "2026-12-10"
         ],
         [
           "Elförsörjning 2026",
           "Tabell",
-          "2026-11-12"
+          "2026-12-10"
         ],
         [
           "Elförsörjning per elområde månadsvis",
           "Tabell",
-          "2026-11-12"
+          "2026-12-10"
         ],
         [
           "Elproduktion efter produktionsslag månadsvis",
           "Tabell",
-          "2026-11-12"
+          "2026-12-10"
         ],
         [
           "Elproduktion efter produktionsslag 2026",
           "Tabell",
-          "2026-11-12"
+          "2026-12-10"
         ],
         [
           "Industrins elanvändning månadsvis",
           "Tabell",
-          "2026-11-12"
+          "2026-12-10"
         ],
         [
           "Industrins elanvändning 2026",
           "Tabell",
-          "2026-11-12"
+          "2026-12-10"
         ],
         [
           "Import och export av el 2026",
           "Tabell",
-          "2026-11-12"
+          "2026-12-10"
         ],
         [
           "Import och export av el månadsvis",
           "Tabell",
-          "2026-11-12"
+          "2026-12-10"
         ],
         [
           "Byten av elleverantör (elhandelsföretag)",
           "Tabell",
-          "2026-11-12"
+          "2026-12-10"
         ],
         [
           "Byten av elleverantör (elhandelsföretag) månadsvis",
           "Diagram",
-          "2026-11-12"
+          "2026-12-10"
         ]
       ]
     },
@@ -256,37 +256,37 @@
       "paragraphs": [],
       "links": [
         {
-          "text": "Eltillförsel i Sverige efter produktionsslag. Månad 1974M01 - 2026M09",
+          "text": "Eltillförsel i Sverige efter produktionsslag. Månad 1974M01 - 2026M10",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/EltillfM",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/EltillfM"
         },
         {
-          "text": "Elanvändning inom utvinning av mineral, tillverkningsindustri efter näringsgren SNI2007. Månad 2009M01 - 2026M09",
+          "text": "Elanvändning inom utvinning av mineral, tillverkningsindustri efter näringsgren SNI2007. Månad 2009M01 - 2026M10",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ElForbr07M",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ElForbr07M"
         },
         {
-          "text": "Elproduktion och elanvändning efter elområde. Månad 2021M01 - 2026M09",
+          "text": "Elproduktion och elanvändning efter elområde. Månad 2021M01 - 2026M10",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ElEO",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ElEO"
         },
         {
-          "text": "Elproduktion efter produktionsslag. Månad 2017M01 - 2026M09",
+          "text": "Elproduktion efter produktionsslag. Månad 2017M01 - 2026M10",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/Elprod",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/Elprod"
         },
         {
-          "text": "Bruttoöverföring av el till och från andra länder. Månad 2019M01 - 2026M09",
+          "text": "Bruttoöverföring av el till och från andra länder. Månad 2019M01 - 2026M10",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ElimpexpM",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ElimpexpM"
         },
         {
-          "text": "Byten av elleverantör efter kundkategori.  Månad 2004M04 - 2026M09",
+          "text": "Byten av elleverantör efter kundkategori.  Månad 2004M04 - 2026M10",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LevbytAntalN",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/LevbytAntalN"
         },
         {
-          "text": "Elanvändning efter användningsområde.  Månad 1990M01 - 2026M09",
+          "text": "Elanvändning efter användningsområde.  Månad 1990M01 - 2026M10",
           "href": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ElanvMN",
           "url": "https://www.statistikdatabasen.scb.se/goto/sv/ssd/ElanvMN"
         }
@@ -301,32 +301,32 @@
           "Datum"
         ],
         [
-          "Eltillförsel i Sverige efter produktionsslag. Månad 1974M01 - 2026M09",
-          "2026-11-12"
+          "Eltillförsel i Sverige efter produktionsslag. Månad 1974M01 - 2026M10",
+          "2026-12-10"
         ],
         [
-          "Elanvändning inom utvinning av mineral, tillverkningsindustri efter näringsgren SNI2007. Månad 2009M01 - 2026M09",
-          "2026-11-12"
+          "Elanvändning inom utvinning av mineral, tillverkningsindustri efter näringsgren SNI2007. Månad 2009M01 - 2026M10",
+          "2026-12-10"
         ],
         [
-          "Elproduktion och elanvändning efter elområde. Månad 2021M01 - 2026M09",
-          "2026-11-12"
+          "Elproduktion och elanvändning efter elområde. Månad 2021M01 - 2026M10",
+          "2026-12-10"
         ],
         [
-          "Elproduktion efter produktionsslag. Månad 2017M01 - 2026M09",
-          "2026-11-12"
+          "Elproduktion efter produktionsslag. Månad 2017M01 - 2026M10",
+          "2026-12-10"
         ],
         [
-          "Bruttoöverföring av el till och från andra länder. Månad 2019M01 - 2026M09",
-          "2026-11-12"
+          "Bruttoöverföring av el till och från andra länder. Månad 2019M01 - 2026M10",
+          "2026-12-10"
         ],
         [
-          "Byten av elleverantör efter kundkategori.  Månad 2004M04 - 2026M09",
-          "2026-11-12"
+          "Byten av elleverantör efter kundkategori.  Månad 2004M04 - 2026M10",
+          "2026-12-10"
         ],
         [
-          "Elanvändning efter användningsområde.  Månad 1990M01 - 2026M09",
-          "2026-11-12"
+          "Elanvändning efter användningsområde.  Månad 1990M01 - 2026M10",
+          "2026-12-10"
         ]
       ]
     },
